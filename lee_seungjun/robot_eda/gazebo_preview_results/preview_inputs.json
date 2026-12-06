@@ -1,0 +1,8 @@
+{
+  "saved_trajectory_sha256": "f7c47da0cd8fb6eeae5620a5219bcff8ed1b6cba7298ecf78623fd8fdfc7043d",
+  "trajectories": 100,
+  "sample_rows": 28100,
+  "controller_commands": false,
+  "collision_geometry": false,
+  "purpose": "kinematic visualization"
+}

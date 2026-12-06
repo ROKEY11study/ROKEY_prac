@@ -60,4 +60,12 @@ __pycache__/
 /robot_eda/posture_generation_results/joint_distributions.csv
 /robot_eda/posture_generation_results/correlations.csv
 /robot_eda/posture_generation_quality_results/joint_diagnostics.csv
+/robot_eda/object_motion_results/selected_stages.csv
+/robot_eda/object_motion_results/trajectory_samples.csv.gz
+/robot_eda/object_motion_results/*_knn.png
+/robot_eda/object_motion_results/*_observed.png
+/robot_eda/gazebo_preview_results/*.log
+/robot_eda/gazebo_preview_results/mapping_used.json
+/robot_eda/gazebo_preview_results/metadata_audit.json
+/robot_eda/gazebo_preview_results/preview_world.sdf
 /robot_eda/*_rerun*/

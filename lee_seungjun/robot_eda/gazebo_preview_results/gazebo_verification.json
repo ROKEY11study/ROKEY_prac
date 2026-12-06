@@ -1,0 +1,92 @@
+{
+  "gui_requested": true,
+  "case_count": 10,
+  "cases": [
+    {
+      "object": "감시카메라",
+      "mode": "knn",
+      "frames_checked": 3,
+      "max_link_error_m": 2.237726045655905e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.4656172727628947
+    },
+    {
+      "object": "감시카메라",
+      "mode": "observed",
+      "frames_checked": 3,
+      "max_link_error_m": 1.1102230246251565e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.5222824872566116
+    },
+    {
+      "object": "마우스",
+      "mode": "knn",
+      "frames_checked": 3,
+      "max_link_error_m": 2.3551386880256624e-16,
+      "max_link_rotation_error_rad": 2.9802322387695312e-08,
+      "tip_model_travel_m": 0.0895479930809035
+    },
+    {
+      "object": "마우스",
+      "mode": "observed",
+      "frames_checked": 3,
+      "max_link_error_m": 2.498001805406602e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.4936134443740642
+    },
+    {
+      "object": "계란",
+      "mode": "knn",
+      "frames_checked": 3,
+      "max_link_error_m": 2.435541875787129e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.4924620230130001
+    },
+    {
+      "object": "계란",
+      "mode": "observed",
+      "frames_checked": 3,
+      "max_link_error_m": 2.2247786310271853e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.48888568950850414
+    },
+    {
+      "object": "휴대용에어펌프",
+      "mode": "knn",
+      "frames_checked": 3,
+      "max_link_error_m": 4.449557262054371e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.49176914121910054
+    },
+    {
+      "object": "휴대용에어펌프",
+      "mode": "observed",
+      "frames_checked": 3,
+      "max_link_error_m": 2.482534153247273e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.4918522967580577
+    },
+    {
+      "object": "헤어밴드",
+      "mode": "knn",
+      "frames_checked": 3,
+      "max_link_error_m": 2.498001805406602e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.4927164783260699
+    },
+    {
+      "object": "헤어밴드",
+      "mode": "observed",
+      "frames_checked": 3,
+      "max_link_error_m": 2.2900775348786286e-16,
+      "max_link_rotation_error_rad": 4.2146848510894035e-08,
+      "tip_model_travel_m": 0.49227194410046066
+    }
+  ],
+  "playback": "계란 / knn / quintic / 42",
+  "full_trajectory_frames": 301,
+  "full_trajectory_s": 6.0,
+  "final_link_error_m": 0.0,
+  "final_link_rotation_error_rad": 4.2146848510894035e-08,
+  "unacknowledged_attempts": 7
+}
