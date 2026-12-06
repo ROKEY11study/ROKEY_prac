@@ -1,0 +1,776 @@
+﻿role,product,frames,video_ids
+Training,감시카메라,831,480
+Training,누전차단기,480,363
+Training,데스크탑청소기,770,437
+Training,라벨프린터,697,397
+Training,마우스,750,430
+Training,스마트밴드,1328,756
+Training,망원경,747,425
+Training,보조배터리,404,323
+Training,보풀제거기,531,369
+Training,스위치,551,414
+Training,온습도계,938,655
+Training,탁상시계,1039,595
+Training,휴대폰거치대,856,479
+Training,글루건,697,416
+Training,잉크토너,552,312
+Training,휴대용에어펌프,1464,817
+Training,데스크탑스위치,804,479
+Training,이발기,207,113
+Training,체온계,114,73
+Training,충전기,472,367
+Training,멀티구리스,320,203
+Training,시계,386,310
+Training,전기면도기,61,60
+Training,충전케이블,859,503
+Training,다이어트보조제,152,89
+Training,도서,734,529
+Training,미니수첩,1019,629
+Training,음반(CD),771,435
+Training,여행용티슈,1334,801
+Training,돗자리,713,400
+Training,미니상자,226,127
+Training,불멍가루,818,464
+Training,일회용숟가락,553,391
+Training,종이접시,831,545
+Training,침낭,537,355
+Training,헤어밴드,1499,851
+Training,일회용젓가락,820,467
+Training,순간접착제,1420,795
+Training,스티커,683,475
+Training,양면테이프,999,651
+Training,연필,441,301
+Training,인주,1113,693
+Training,접착제,933,537
+Training,줄자,555,406
+Training,포스트잇,562,346
+Training,휴대용수첩,34,34
+Training,지점토,678,380
+Training,필통,701,399
+Training,강아지공룡알장난감,1204,677
+Training,고양이간식,1318,793
+Training,모래삽,876,526
+Training,간식(캔),685,399
+Training,반려견물통,518,343
+Training,반려동물껌,849,476
+Training,사료,1292,789
+Training,청결티슈,927,574
+Training,눈꽃빗,1136,725
+Training,마스크팩,1183,756
+Training,수분크림,670,386
+Training,썬크림,508,384
+Training,클렌징폼,527,389
+Training,발팩,175,120
+Training,아이크림,194,136
+Training,건티슈,64,44
+Training,마스크,613,444
+Training,물티슈,1371,799
+Training,샴푸리필,5,4
+Training,습기제거제,1293,789
+Training,우비,1272,722
+Training,건전지,933,526
+Training,바퀴,1443,830
+Training,변기클리너,1076,699
+Training,볼파우치,185,128
+Training,부채,1232,684
+Training,칫솔걸이,330,249
+Training,케이블,700,510
+Training,기저귀,657,440
+Training,다용도청소도구,779,443
+Training,목욕타올,591,327
+Training,박스테이프커터기,794,443
+Training,샤워타올,611,427
+Training,안대,715,399
+Training,양치컵,1012,578
+Training,장갑,1303,745
+Training,치실,1,1
+Training,보온병,1244,786
+Training,비누,941,686
+Training,비누대,285,163
+Training,비누홀더,781,604
+Training,살충제,843,497
+Training,수평자,690,464
+Training,시계수납함,847,530
+Training,안경닦이,1247,802
+Training,여행용파우치,961,542
+Training,연필깎이,820,468
+Training,유리흡착기,770,440
+Training,의류압축팩,170,101
+Training,정수기필터,881,506
+Training,정전기청소포,368,274
+Training,팔걸이패드,815,495
+Training,화장실탈취제,780,582
+Training,샤워기,1264,788
+Training,휴지케이스,101,78
+Training,모기향,485,362
+Training,테이프디스펜서,1146,668
+Training,포장봉투,1351,813
+Training,생리대,815,544
+Training,하수구트랩,784,578
+Training,화장솜,1124,704
+Training,닭가슴살,542,415
+Training,소시지,1179,753
+Training,팩음료,1157,760
+Training,만두피,842,486
+Training,오렌지,1013,601
+Training,계란,1450,812
+Training,고구마말랭이,1085,601
+Training,머스타드,1219,722
+Training,바나나칩,508,386
+Training,사과,855,563
+Training,자른다시마,616,345
+Training,김치,887,512
+Training,김,1075,708
+Training,초콜릿,473,338
+Training,고추장,1284,788
+Training,고춧가루,766,448
+Training,과자(봉지),1195,763
+Training,라면,1094,652
+Training,분유,741,445
+Training,소고기,780,443
+Training,스프,1185,740
+Training,양갱,1071,796
+Training,영양제,1014,661
+Training,잡곡,851,643
+Training,젤리,1049,597
+Training,즉석밥,835,480
+Training,견과류,70,56
+Training,과자(상자),71,62
+Training,컵라면,1260,850
+Training,햄,543,431
+Training,손소독제,104,80
+Training,사각큐브,1071,727
+Training,뜨개실,1,1
+Training,수모,434,271
+Training,인형,449,348
+Training,버스,58,57
+Training,라켓(탁구),267,232
+Training,색종이셋트,37,32
+Training,테니스공,87,49
+Training,햇빛가리개,398,326
+Training,유막제거제,1389,802
+Training,세차용품(병)컴파운드,508,297
+Training,스폰지도어가드,655,388
+Training,청소타월,1135,738
+Training,도시락통,41,37
+Training,빨대,14,13
+Training,수세미,637,484
+Training,고무장갑,765,433
+Training,수영복(래쉬가드),534,380
+Training,블록,751,518
+Training,앞치마,1045,701
+Training,양말,1016,713
+Training,골프장갑,1134,737
+Training,안경케이스,423,254
+Training,위생모자,1000,596
+Training,힙색,218,169
+Training,수영가방,444,360
+Training,,1,1
+Training,가디건(겨울용),1067,597
+Training,가디건(하계용),1071,699
+Training,레깅스스판바지,408,295
+Training,롤업암링,985,576
+Training,머리띠,510,347
+Training,상하의세트(하계),843,486
+Training,유아용맨투맨,1003,581
+Training,체어삭스,757,542
+Training,바람막이,1167,766
+Training,발레타이즈,727,408
+Training,벨트,1028,642
+Training,상처밴드,943,550
+Training,소형파우치,511,378
+Training,아동용청바지,620,381
+Training,조끼,449,336
+Training,조리복세트,1122,711
+Training,티셔츠(하계),649,390
+Training,발레슈즈,56,55
+Training,선스틱,719,414
+Training,속바지,681,523
+Training,에코백,743,516
+Training,트레이닝팬츠,673,382
+Training,화장품,143,83
+Training,쉐이크통,536,305
+Training,헬스장갑,783,461
+Training,근력세라밴드,740,444
+Training,무릎보호대,765,432
+Training,손목아대,618,372
+Training,스포츠마스크,1428,822
+Training,정강이보호대,764,431
+Training,허리보호대,1104,733
+Validation tune,감시카메라,28,26
+Validation check,감시카메라,28,26
+Validation tune,누전차단기,12,12
+Validation check,누전차단기,17,17
+Validation check,데스크탑청소기,35,34
+Validation tune,데스크탑청소기,41,40
+Validation check,라벨프린터,25,25
+Validation tune,라벨프린터,37,35
+Validation tune,마우스,25,23
+Validation check,마우스,25,24
+Validation tune,스마트밴드,43,41
+Validation check,스마트밴드,42,38
+Validation check,망원경,22,22
+Validation tune,망원경,32,30
+Validation check,보조배터리,16,15
+Validation tune,보조배터리,19,19
+Validation check,보풀제거기,21,19
+Validation tune,보풀제거기,24,21
+Validation check,스위치,26,24
+Validation tune,스위치,24,21
+Validation check,온습도계,30,29
+Validation tune,온습도계,34,34
+Validation check,탁상시계,35,35
+Validation tune,탁상시계,38,38
+Validation tune,휴대폰거치대,38,35
+Validation check,휴대폰거치대,25,23
+Validation check,글루건,23,20
+Validation tune,글루건,17,17
+Validation tune,잉크토너,21,20
+Validation check,잉크토너,17,16
+Validation tune,휴대용에어펌프,44,42
+Validation check,휴대용에어펌프,45,44
+Validation check,데스크탑스위치,27,25
+Validation tune,데스크탑스위치,21,21
+Validation check,이발기,4,4
+Validation tune,이발기,3,3
+Validation check,체온계,4,4
+Validation tune,체온계,7,7
+Validation check,충전기,18,18
+Validation tune,충전기,14,14
+Validation tune,멀티구리스,9,9
+Validation check,멀티구리스,11,10
+Validation check,시계,15,15
+Validation tune,시계,15,14
+Validation tune,전기면도기,3,3
+Validation check,전기면도기,3,3
+Validation tune,충전케이블,24,23
+Validation check,충전케이블,26,25
+Validation check,다이어트보조제,5,5
+Validation tune,다이어트보조제,10,8
+Validation tune,도서,23,22
+Validation check,도서,22,22
+Validation tune,미니수첩,36,33
+Validation check,미니수첩,35,34
+Validation tune,음반(CD),35,32
+Validation check,음반(CD),26,25
+Validation tune,여행용티슈,46,44
+Validation check,여행용티슈,51,50
+Validation check,돗자리,27,24
+Validation tune,돗자리,13,13
+Validation check,미니상자,7,7
+Validation tune,미니상자,3,3
+Validation tune,불멍가루,30,27
+Validation check,불멍가루,29,27
+Validation check,일회용숟가락,18,18
+Validation tune,일회용숟가락,33,32
+Validation tune,종이접시,31,29
+Validation check,종이접시,28,28
+Validation check,침낭,30,28
+Validation tune,침낭,20,18
+Validation check,헤어밴드,43,42
+Validation tune,헤어밴드,42,42
+Validation check,일회용젓가락,30,27
+Validation tune,일회용젓가락,30,28
+Validation check,순간접착제,30,29
+Validation tune,순간접착제,46,44
+Validation check,스티커,23,20
+Validation tune,스티커,26,25
+Validation check,양면테이프,30,29
+Validation tune,양면테이프,32,31
+Validation check,연필,14,14
+Validation tune,연필,13,12
+Validation tune,인주,39,39
+Validation check,인주,26,26
+Validation tune,접착제,36,33
+Validation check,접착제,32,31
+Validation check,줄자,22,22
+Validation tune,줄자,27,26
+Validation check,포스트잇,21,21
+Validation tune,포스트잇,22,22
+Validation check,휴대용수첩,1,1
+Validation check,지점토,24,22
+Validation tune,지점토,24,24
+Validation check,필통,22,21
+Validation tune,필통,28,28
+Validation tune,강아지공룡알장난감,55,49
+Validation check,강아지공룡알장난감,48,44
+Validation tune,고양이간식,42,41
+Validation check,고양이간식,39,37
+Validation check,모래삽,33,31
+Validation tune,모래삽,32,31
+Validation tune,간식(캔),27,27
+Validation check,간식(캔),18,18
+Validation check,반려견물통,10,10
+Validation tune,반려견물통,17,17
+Validation check,반려동물껌,30,28
+Validation tune,반려동물껌,39,36
+Validation check,사료,47,41
+Validation tune,사료,33,31
+Validation tune,청결티슈,27,26
+Validation check,청결티슈,39,38
+Validation tune,눈꽃빗,34,31
+Validation check,눈꽃빗,38,38
+Validation tune,마스크팩,46,42
+Validation check,마스크팩,39,38
+Validation check,수분크림,24,22
+Validation tune,수분크림,27,26
+Validation tune,썬크림,13,13
+Validation check,썬크림,11,10
+Validation tune,클렌징폼,17,16
+Validation check,클렌징폼,16,16
+Validation tune,발팩,12,11
+Validation check,발팩,11,10
+Validation check,아이크림,9,9
+Validation tune,아이크림,8,8
+Validation tune,마스크,18,17
+Validation check,마스크,23,21
+Validation check,물티슈,45,43
+Validation tune,물티슈,62,58
+Validation tune,샴푸리필,1,1
+Validation check,습기제거제,46,45
+Validation tune,습기제거제,49,46
+Validation check,우비,47,43
+Validation tune,우비,44,42
+Validation tune,건전지,27,26
+Validation check,건전지,25,24
+Validation check,건티슈,2,2
+Validation tune,건티슈,1,1
+Validation tune,바퀴,45,44
+Validation check,바퀴,35,35
+Validation tune,변기클리너,37,37
+Validation check,변기클리너,40,40
+Validation check,부채,54,50
+Validation tune,부채,34,34
+Validation check,칫솔걸이,11,11
+Validation tune,칫솔걸이,13,12
+Validation check,케이블,21,21
+Validation tune,케이블,22,21
+Validation check,기저귀,24,23
+Validation tune,기저귀,17,14
+Validation check,다용도청소도구,23,23
+Validation tune,다용도청소도구,21,20
+Validation tune,목욕타올,25,25
+Validation check,목욕타올,16,14
+Validation check,박스테이프커터기,30,30
+Validation tune,박스테이프커터기,14,14
+Validation tune,샤워타올,20,20
+Validation check,샤워타올,23,23
+Validation tune,안대,20,18
+Validation check,안대,30,30
+Validation tune,양치컵,36,34
+Validation check,양치컵,32,30
+Validation tune,장갑,47,46
+Validation check,장갑,41,39
+Validation tune,보온병,36,35
+Validation check,보온병,49,46
+Validation tune,비누,34,33
+Validation check,비누,21,21
+Validation tune,비누대,16,14
+Validation check,비누대,14,13
+Validation tune,비누홀더,29,29
+Validation check,비누홀더,25,24
+Validation tune,살충제,33,31
+Validation check,살충제,30,29
+Validation tune,수평자,23,23
+Validation check,수평자,21,20
+Validation tune,안경닦이,48,47
+Validation check,안경닦이,48,48
+Validation tune,여행용파우치,41,39
+Validation check,여행용파우치,36,34
+Validation tune,연필깎이,23,22
+Validation check,연필깎이,27,26
+Validation tune,유리흡착기,26,25
+Validation check,유리흡착기,25,24
+Validation check,의류압축팩,6,5
+Validation tune,의류압축팩,5,4
+Validation check,정수기필터,40,37
+Validation tune,정수기필터,26,26
+Validation check,정전기청소포,11,11
+Validation tune,정전기청소포,13,12
+Validation check,팔걸이패드,27,27
+Validation tune,팔걸이패드,35,32
+Validation check,화장실탈취제,24,24
+Validation tune,화장실탈취제,25,24
+Validation tune,볼파우치,6,5
+Validation check,볼파우치,2,2
+Validation check,샤워기,48,44
+Validation tune,샤워기,27,27
+Validation check,시계수납함,30,30
+Validation tune,시계수납함,28,27
+Validation check,휴지케이스,6,6
+Validation tune,휴지케이스,5,5
+Validation check,모기향,15,15
+Validation tune,모기향,14,13
+Validation tune,테이프디스펜서,41,36
+Validation check,테이프디스펜서,31,30
+Validation check,포장봉투,52,51
+Validation tune,포장봉투,56,53
+Validation tune,생리대,23,23
+Validation check,생리대,19,19
+Validation check,하수구트랩,26,26
+Validation tune,하수구트랩,19,19
+Validation tune,화장솜,31,30
+Validation check,화장솜,40,35
+Validation check,닭가슴살,18,17
+Validation tune,닭가슴살,19,19
+Validation tune,소시지,35,33
+Validation check,소시지,42,41
+Validation tune,팩음료,37,33
+Validation check,팩음료,41,40
+Validation tune,만두피,33,31
+Validation check,만두피,41,39
+Validation tune,오렌지,32,29
+Validation check,오렌지,38,37
+Validation check,계란,52,50
+Validation tune,계란,52,50
+Validation check,고구마말랭이,34,31
+Validation tune,고구마말랭이,35,33
+Validation check,머스타드,58,55
+Validation tune,머스타드,53,51
+Validation check,바나나칩,18,15
+Validation tune,바나나칩,11,11
+Validation tune,사과,18,17
+Validation check,사과,33,33
+Validation check,자른다시마,29,26
+Validation tune,자른다시마,28,26
+Validation tune,김치,24,24
+Validation check,김치,36,33
+Validation check,김,49,45
+Validation tune,김,34,33
+Validation check,초콜릿,15,15
+Validation tune,초콜릿,9,9
+Validation check,고추장,55,51
+Validation tune,고추장,47,43
+Validation check,고춧가루,18,16
+Validation tune,고춧가루,36,32
+Validation tune,과자(봉지),41,41
+Validation check,과자(봉지),43,43
+Validation check,라면,43,41
+Validation tune,라면,37,36
+Validation tune,분유,20,20
+Validation check,분유,28,26
+Validation tune,소고기,24,24
+Validation check,소고기,26,22
+Validation tune,스프,44,40
+Validation check,스프,38,35
+Validation check,양갱,35,33
+Validation tune,양갱,40,39
+Validation tune,영양제,36,35
+Validation check,영양제,33,31
+Validation tune,잡곡,31,29
+Validation check,잡곡,22,22
+Validation tune,젤리,42,39
+Validation check,젤리,36,35
+Validation tune,즉석밥,24,23
+Validation check,즉석밥,28,27
+Validation check,견과류,4,4
+Validation check,과자(상자),3,3
+Validation tune,과자(상자),3,2
+Validation check,컵라면,38,36
+Validation tune,컵라면,41,40
+Validation tune,햄,17,16
+Validation check,햄,15,15
+Validation check,손소독제,5,5
+Validation tune,손소독제,2,2
+Validation tune,사각큐브,36,35
+Validation check,사각큐브,39,37
+Validation check,수모,11,11
+Validation tune,수모,16,16
+Validation check,인형,20,20
+Validation tune,인형,17,15
+Validation tune,버스,1,1
+Validation check,버스,2,2
+Validation check,라켓(탁구),5,5
+Validation tune,라켓(탁구),9,9
+Validation check,색종이셋트,2,2
+Validation check,테니스공,2,2
+Validation tune,테니스공,1,1
+Validation check,햇빛가리개,13,13
+Validation tune,햇빛가리개,9,8
+Validation check,유막제거제,47,46
+Validation tune,유막제거제,48,47
+Validation tune,세차용품(병)컴파운드,19,18
+Validation check,세차용품(병)컴파운드,17,17
+Validation tune,스폰지도어가드,20,20
+Validation check,스폰지도어가드,27,26
+Validation check,청소타월,48,45
+Validation tune,청소타월,29,27
+Validation check,도시락통,2,2
+Validation tune,수세미,33,32
+Validation check,수세미,21,21
+Validation check,고무장갑,33,31
+Validation tune,고무장갑,15,15
+Validation tune,수영복(래쉬가드),12,11
+Validation check,수영복(래쉬가드),21,20
+Validation tune,블록,18,18
+Validation check,블록,24,24
+Validation tune,앞치마,38,37
+Validation check,앞치마,37,36
+Validation check,양말,35,34
+Validation tune,양말,40,40
+Validation tune,골프장갑,54,51
+Validation check,골프장갑,36,36
+Validation tune,안경케이스,12,12
+Validation check,안경케이스,11,11
+Validation check,위생모자,39,35
+Validation tune,위생모자,37,36
+Validation tune,힙색,7,7
+Validation check,힙색,4,4
+Validation tune,수영가방,17,16
+Validation check,수영가방,12,12
+Validation check,가디건(겨울용),38,35
+Validation tune,가디건(겨울용),50,49
+Validation tune,가디건(하계용),43,42
+Validation check,가디건(하계용),34,32
+Validation tune,레깅스스판바지,8,7
+Validation check,레깅스스판바지,16,16
+Validation tune,롤업암링,35,33
+Validation check,롤업암링,36,36
+Validation tune,머리띠,17,16
+Validation check,머리띠,19,16
+Validation tune,상하의세트(하계),28,28
+Validation check,상하의세트(하계),20,20
+Validation tune,유아용맨투맨,38,36
+Validation check,유아용맨투맨,42,39
+Validation tune,체어삭스,33,32
+Validation check,체어삭스,31,31
+Validation tune,바람막이,45,45
+Validation check,바람막이,47,45
+Validation check,발레타이즈,25,24
+Validation tune,발레타이즈,19,17
+Validation tune,벨트,34,33
+Validation check,벨트,28,26
+Validation check,상처밴드,33,31
+Validation tune,상처밴드,35,34
+Validation tune,소형파우치,14,14
+Validation check,소형파우치,14,14
+Validation check,아동용청바지,18,18
+Validation tune,아동용청바지,20,18
+Validation check,조끼,15,15
+Validation tune,조끼,15,15
+Validation check,조리복세트,31,30
+Validation tune,조리복세트,24,24
+Validation check,티셔츠(하계),19,18
+Validation tune,티셔츠(하계),19,18
+Validation check,발레슈즈,4,4
+Validation tune,발레슈즈,1,1
+Validation tune,선스틱,25,24
+Validation check,선스틱,31,28
+Validation tune,속바지,22,20
+Validation check,속바지,11,11
+Validation check,에코백,14,12
+Validation tune,에코백,23,22
+Validation tune,트레이닝팬츠,14,14
+Validation check,트레이닝팬츠,27,26
+Validation tune,화장품,7,7
+Validation check,화장품,8,7
+Validation check,쉐이크통,17,16
+Validation tune,쉐이크통,15,14
+Validation check,헬스장갑,25,24
+Validation tune,헬스장갑,26,24
+Validation tune,근력세라밴드,28,28
+Validation check,근력세라밴드,27,26
+Validation check,무릎보호대,33,31
+Validation tune,무릎보호대,20,20
+Validation check,손목아대,13,12
+Validation tune,손목아대,20,20
+Validation tune,스포츠마스크,42,40
+Validation check,스포츠마스크,34,33
+Validation check,정강이보호대,29,29
+Validation tune,정강이보호대,38,34
+Validation check,허리보호대,28,26
+Validation tune,허리보호대,23,23
+Test,감시카메라,56,55
+Test,누전차단기,34,33
+Test,데스크탑청소기,54,52
+Test,라벨프린터,61,54
+Test,마우스,51,48
+Test,스마트밴드,79,77
+Test,망원경,74,66
+Test,보조배터리,30,29
+Test,보풀제거기,47,45
+Test,스위치,32,31
+Test,온습도계,59,58
+Test,탁상시계,80,76
+Test,휴대폰거치대,62,57
+Test,글루건,47,47
+Test,잉크토너,45,42
+Test,휴대용에어펌프,109,105
+Test,데스크탑스위치,48,46
+Test,이발기,10,10
+Test,체온계,8,8
+Test,충전기,23,23
+Test,멀티구리스,17,17
+Test,시계,25,25
+Test,전기면도기,5,5
+Test,충전케이블,66,62
+Test,다이어트보조제,14,14
+Test,도서,44,43
+Test,미니수첩,75,69
+Test,음반(CD),45,44
+Test,여행용티슈,94,88
+Test,돗자리,46,42
+Test,미니상자,17,16
+Test,불멍가루,63,62
+Test,일회용숟가락,38,35
+Test,종이접시,59,56
+Test,침낭,24,24
+Test,헤어밴드,87,81
+Test,일회용젓가락,64,57
+Test,순간접착제,89,85
+Test,스티커,37,36
+Test,양면테이프,64,64
+Test,연필,35,33
+Test,인주,71,66
+Test,접착제,62,58
+Test,줄자,40,40
+Test,포스트잇,53,50
+Test,휴대용수첩,4,4
+Test,지점토,56,55
+Test,필통,48,43
+Test,강아지공룡알장난감,74,69
+Test,고양이간식,88,86
+Test,모래삽,73,70
+Test,간식(캔),52,47
+Test,반려견물통,22,20
+Test,반려동물껌,51,49
+Test,사료,87,83
+Test,청결티슈,68,67
+Test,눈꽃빗,67,66
+Test,마스크팩,71,68
+Test,수분크림,46,42
+Test,썬크림,36,35
+Test,클렌징폼,40,39
+Test,발팩,16,16
+Test,아이크림,10,10
+Test,마스크,42,42
+Test,물티슈,101,99
+Test,습기제거제,89,83
+Test,우비,89,87
+Test,건전지,65,60
+Test,건티슈,1,1
+Test,바퀴,89,84
+Test,변기클리너,70,65
+Test,부채,98,92
+Test,칫솔걸이,21,20
+Test,케이블,44,43
+Test,기저귀,49,46
+Test,다용도청소도구,44,43
+Test,목욕타올,50,48
+Test,박스테이프커터기,51,49
+Test,샤워타올,44,41
+Test,안대,51,49
+Test,양치컵,78,76
+Test,장갑,91,86
+Test,보온병,85,84
+Test,비누,54,54
+Test,비누대,21,19
+Test,비누홀더,51,50
+Test,살충제,56,52
+Test,수평자,49,45
+Test,안경닦이,91,86
+Test,여행용파우치,54,51
+Test,연필깎이,51,47
+Test,유리흡착기,63,61
+Test,의류압축팩,14,13
+Test,정수기필터,63,58
+Test,정전기청소포,29,27
+Test,팔걸이패드,64,61
+Test,화장실탈취제,44,44
+Test,볼파우치,6,6
+Test,샤워기,85,81
+Test,시계수납함,57,55
+Test,,1,1
+Test,휴지케이스,6,6
+Test,모기향,41,38
+Test,테이프디스펜서,77,72
+Test,포장봉투,78,76
+Test,생리대,49,48
+Test,하수구트랩,54,52
+Test,화장솜,77,74
+Test,닭가슴살,43,42
+Test,소시지,89,84
+Test,팩음료,75,71
+Test,만두피,45,44
+Test,오렌지,57,54
+Test,계란,116,107
+Test,고구마말랭이,89,84
+Test,머스타드,89,87
+Test,바나나칩,28,28
+Test,사과,54,50
+Test,자른다시마,41,40
+Test,김치,59,56
+Test,김,75,72
+Test,초콜릿,30,30
+Test,고추장,85,81
+Test,고춧가루,44,44
+Test,과자(봉지),81,76
+Test,라면,80,79
+Test,분유,42,39
+Test,소고기,75,71
+Test,스프,82,78
+Test,양갱,90,85
+Test,영양제,74,73
+Test,잡곡,63,61
+Test,젤리,68,64
+Test,즉석밥,55,52
+Test,견과류,8,8
+Test,과자(상자),2,2
+Test,컵라면,83,79
+Test,햄,38,37
+Test,손소독제,3,3
+Test,사각큐브,79,78
+Test,수모,28,24
+Test,인형,31,31
+Test,버스,2,2
+Test,라켓(탁구),20,17
+Test,색종이셋트,1,1
+Test,테니스공,6,5
+Test,햇빛가리개,29,28
+Test,유막제거제,82,79
+Test,세차용품(병)컴파운드,31,31
+Test,스폰지도어가드,46,45
+Test,청소타월,78,74
+Test,도시락통,1,1
+Test,수세미,32,31
+Test,고무장갑,52,48
+Test,수영복(래쉬가드),30,30
+Test,블록,60,57
+Test,앞치마,82,80
+Test,양말,65,65
+Test,골프장갑,82,78
+Test,안경케이스,26,24
+Test,위생모자,55,54
+Test,힙색,10,9
+Test,수영가방,32,32
+Test,가디건(겨울용),83,79
+Test,가디건(하계용),66,65
+Test,레깅스스판바지,24,24
+Test,롤업암링,63,60
+Test,머리띠,37,36
+Test,상하의세트(하계),58,58
+Test,유아용맨투맨,64,63
+Test,체어삭스,44,43
+Test,바람막이,84,82
+Test,발레타이즈,43,39
+Test,벨트,68,64
+Test,상처밴드,65,61
+Test,소형파우치,42,40
+Test,아동용청바지,44,43
+Test,조끼,31,30
+Test,조리복세트,83,81
+Test,티셔츠(하계),36,36
+Test,발레슈즈,4,4
+Test,선스틱,53,50
+Test,속바지,47,43
+Test,에코백,56,54
+Test,트레이닝팬츠,44,43
+Test,화장품,5,5
+Test,쉐이크통,40,38
+Test,헬스장갑,52,48
+Test,근력세라밴드,50,47
+Test,무릎보호대,44,43
+Test,손목아대,39,37
+Test,스포츠마스크,124,116
+Test,정강이보호대,57,55
+Test,허리보호대,64,61

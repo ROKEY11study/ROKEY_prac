@@ -1,0 +1,541 @@
+﻿cluster,behavior,frames,share,scope,algorithm,split
+4,상품 파지,115,0.7371794871794872,다섯 객체 통합,K-means,Training
+6,상품 파지,256,0.6109785202863962,다섯 객체 통합,K-means,Training
+1,상품 이송,371,0.16555109326193662,다섯 객체 통합,K-means,Training
+7,상품 파지,162,0.6506024096385542,다섯 객체 통합,K-means,Training
+0,이송 위치로 이동,618,0.9983844911147012,다섯 객체 통합,K-means,Training
+1,이송 위치로 이동,869,0.38777331548415883,다섯 객체 통합,K-means,Training
+1,상품 파지,567,0.25301204819277107,다섯 객체 통합,K-means,Training
+3,상품 파지,456,0.7378640776699029,다섯 객체 통합,K-means,Training
+7,상품 이송,26,0.10441767068273092,다섯 객체 통합,K-means,Training
+5,상품 파지,187,0.7056603773584905,다섯 객체 통합,K-means,Training
+3,파지 실패,92,0.1488673139158576,다섯 객체 통합,K-means,Training
+1,파지 실패,432,0.1927710843373494,다섯 객체 통합,K-means,Training
+8,상품 파지,122,0.7577639751552795,다섯 객체 통합,K-means,Training
+4,파지 실패,31,0.1987179487179487,다섯 객체 통합,K-means,Training
+2,상품 이송,754,0.5955766192733017,다섯 객체 통합,K-means,Training
+2,상품 하역,507,0.4004739336492891,다섯 객체 통합,K-means,Training
+6,상품 이송,79,0.18854415274463007,다섯 객체 통합,K-means,Training
+6,파지 실패,49,0.11694510739856802,다섯 객체 통합,K-means,Training
+3,상품 이송,23,0.0372168284789644,다섯 객체 통합,K-means,Training
+5,상품 이송,10,0.03773584905660377,다섯 객체 통합,K-means,Training
+5,파지 실패,63,0.23773584905660378,다섯 객체 통합,K-means,Training
+7,파지 실패,48,0.1927710843373494,다섯 객체 통합,K-means,Training
+8,파지 실패,29,0.18012422360248448,다섯 객체 통합,K-means,Training
+0,상품 파지,1,0.0016155088852988692,다섯 객체 통합,K-means,Training
+6,상품 이송 실패,8,0.01909307875894988,다섯 객체 통합,K-means,Training
+7,상품 이송 실패,3,0.012048192771084338,다섯 객체 통합,K-means,Training
+6,이송 위치로 이동,27,0.06443914081145585,다섯 객체 통합,K-means,Training
+8,이송 위치로 이동,9,0.055900621118012424,다섯 객체 통합,K-means,Training
+3,이송 위치로 이동,46,0.0744336569579288,다섯 객체 통합,K-means,Training
+5,이송 위치로 이동,4,0.01509433962264151,다섯 객체 통합,K-means,Training
+4,이송 위치로 이동,10,0.0641025641025641,다섯 객체 통합,K-means,Training
+2,상품 이송 실패,5,0.0039494470774091624,다섯 객체 통합,K-means,Training
+1,상품 이송 실패,1,0.0004462293618920125,다섯 객체 통합,K-means,Training
+3,상품 이송 실패,1,0.0016181229773462784,다섯 객체 통합,K-means,Training
+7,이송 위치로 이동,10,0.040160642570281124,다섯 객체 통합,K-means,Training
+5,상품 하역,1,0.0037735849056603774,다섯 객체 통합,K-means,Training
+1,상품 하역,1,0.0004462293618920125,다섯 객체 통합,K-means,Training
+8,상품 이송,1,0.006211180124223602,다섯 객체 통합,K-means,Training
+8,상품 파지,5,0.7142857142857143,다섯 객체 통합,K-means,Validation check
+3,파지 실패,2,0.11764705882352941,다섯 객체 통합,K-means,Validation check
+1,이송 위치로 이동,21,0.31343283582089554,다섯 객체 통합,K-means,Validation check
+3,상품 파지,14,0.8235294117647058,다섯 객체 통합,K-means,Validation check
+1,상품 파지,21,0.31343283582089554,다섯 객체 통합,K-means,Validation check
+2,상품 이송,25,0.5952380952380952,다섯 객체 통합,K-means,Validation check
+5,파지 실패,2,0.2857142857142857,다섯 객체 통합,K-means,Validation check
+0,이송 위치로 이동,20,1.0,다섯 객체 통합,K-means,Validation check
+5,상품 파지,5,0.7142857142857143,다섯 객체 통합,K-means,Validation check
+7,상품 파지,3,0.42857142857142855,다섯 객체 통합,K-means,Validation check
+1,파지 실패,12,0.1791044776119403,다섯 객체 통합,K-means,Validation check
+7,파지 실패,3,0.42857142857142855,다섯 객체 통합,K-means,Validation check
+6,상품 이송,1,0.058823529411764705,다섯 객체 통합,K-means,Validation check
+8,파지 실패,2,0.2857142857142857,다섯 객체 통합,K-means,Validation check
+4,상품 파지,7,0.7777777777777778,다섯 객체 통합,K-means,Validation check
+1,상품 이송,13,0.19402985074626866,다섯 객체 통합,K-means,Validation check
+6,상품 파지,15,0.8823529411764706,다섯 객체 통합,K-means,Validation check
+2,상품 하역,17,0.40476190476190477,다섯 객체 통합,K-means,Validation check
+3,이송 위치로 이동,1,0.058823529411764705,다섯 객체 통합,K-means,Validation check
+7,상품 이송 실패,1,0.14285714285714285,다섯 객체 통합,K-means,Validation check
+6,이송 위치로 이동,1,0.058823529411764705,다섯 객체 통합,K-means,Validation check
+4,파지 실패,2,0.2222222222222222,다섯 객체 통합,K-means,Validation check
+0,상품 파지,1616,0.28867452661664883,다섯 객체 통합,DBSCAN,Training
+0,상품 이송,1226,0.21900678813862093,다섯 객체 통합,DBSCAN,Training
+0,이송 위치로 이동,1586,0.28331546981064665,다섯 객체 통합,DBSCAN,Training
+-1,상품 이송,32,0.0960960960960961,다섯 객체 통합,DBSCAN,Training
+0,파지 실패,649,0.11593426223651304,다섯 객체 통합,DBSCAN,Training
+1,상품 파지,26,0.8125,다섯 객체 통합,DBSCAN,Training
+1,파지 실패,5,0.15625,다섯 객체 통합,DBSCAN,Training
+0,상품 하역,508,0.09074669524830296,다섯 객체 통합,DBSCAN,Training
+-1,파지 실패,86,0.25825825825825827,다섯 객체 통합,DBSCAN,Training
+-1,상품 파지,203,0.6096096096096096,다섯 객체 통합,DBSCAN,Training
+4,상품 파지,5,1.0,다섯 객체 통합,DBSCAN,Training
+2,상품 파지,6,0.75,다섯 객체 통합,DBSCAN,Training
+5,상품 파지,8,0.8,다섯 객체 통합,DBSCAN,Training
+2,파지 실패,2,0.25,다섯 객체 통합,DBSCAN,Training
+3,상품 이송,6,1.0,다섯 객체 통합,DBSCAN,Training
+0,상품 이송 실패,13,0.0023222579492675954,다섯 객체 통합,DBSCAN,Training
+-1,상품 이송 실패,5,0.015015015015015015,다섯 객체 통합,DBSCAN,Training
+-1,이송 위치로 이동,6,0.018018018018018018,다섯 객체 통합,DBSCAN,Training
+1,이송 위치로 이동,1,0.03125,다섯 객체 통합,DBSCAN,Training
+5,파지 실패,2,0.2,다섯 객체 통합,DBSCAN,Training
+6,상품 파지,2,1.0,다섯 객체 통합,DBSCAN,Training
+-1,상품 하역,1,0.003003003003003003,다섯 객체 통합,DBSCAN,Training
+-1,상품 파지,12,0.8,다섯 객체 통합,DBSCAN,Validation check
+0,파지 실패,19,0.10795454545454546,다섯 객체 통합,DBSCAN,Validation check
+0,이송 위치로 이동,43,0.24431818181818182,다섯 객체 통합,DBSCAN,Validation check
+0,상품 파지,57,0.32386363636363635,다섯 객체 통합,DBSCAN,Validation check
+0,상품 이송,39,0.2215909090909091,다섯 객체 통합,DBSCAN,Validation check
+-1,파지 실패,3,0.2,다섯 객체 통합,DBSCAN,Validation check
+1,상품 파지,1,0.5,다섯 객체 통합,DBSCAN,Validation check
+0,상품 하역,17,0.09659090909090909,다섯 객체 통합,DBSCAN,Validation check
+0,상품 이송 실패,1,0.005681818181818182,다섯 객체 통합,DBSCAN,Validation check
+1,파지 실패,1,0.5,다섯 객체 통합,DBSCAN,Validation check
+5,상품 파지,131,0.13877118644067796,다섯 객체 통합,GMM,Training
+1,상품 파지,1492,0.7328094302554028,다섯 객체 통합,GMM,Training
+0,상품 이송,108,0.08517350157728706,다섯 객체 통합,GMM,Training
+2,이송 위치로 이동,571,1.0,다섯 객체 통합,GMM,Training
+4,이송 위치로 이동,142,0.3219954648526077,다섯 객체 통합,GMM,Training
+4,상품 파지,85,0.1927437641723356,다섯 객체 통합,GMM,Training
+5,상품 이송,739,0.7828389830508474,다섯 객체 통합,GMM,Training
+0,상품 파지,158,0.12460567823343849,다섯 객체 통합,GMM,Training
+1,파지 실패,338,0.16601178781925344,다섯 객체 통합,GMM,Training
+0,파지 실패,328,0.2586750788643533,다섯 객체 통합,GMM,Training
+0,이송 위치로 이동,674,0.5315457413249212,다섯 객체 통합,GMM,Training
+5,파지 실패,36,0.038135593220338986,다섯 객체 통합,GMM,Training
+3,상품 이송,233,0.31743869209809267,다섯 객체 통합,GMM,Training
+3,상품 하역,497,0.6771117166212534,다섯 객체 통합,GMM,Training
+4,파지 실패,42,0.09523809523809523,다섯 객체 통합,GMM,Training
+4,상품 이송,172,0.3900226757369615,다섯 객체 통합,GMM,Training
+1,상품 이송,12,0.005893909626719057,다섯 객체 통합,GMM,Training
+5,상품 이송 실패,14,0.014830508474576272,다섯 객체 통합,GMM,Training
+5,상품 하역,12,0.012711864406779662,다섯 객체 통합,GMM,Training
+1,이송 위치로 이동,194,0.09528487229862476,다섯 객체 통합,GMM,Training
+5,이송 위치로 이동,12,0.012711864406779662,다섯 객체 통합,GMM,Training
+3,상품 이송 실패,4,0.005449591280653951,다섯 객체 통합,GMM,Training
+1,상품 파지,56,0.8,다섯 객체 통합,GMM,Validation check
+1,파지 실패,9,0.12857142857142856,다섯 객체 통합,GMM,Validation check
+0,이송 위치로 이동,17,0.4594594594594595,다섯 객체 통합,GMM,Validation check
+5,상품 이송,24,0.7272727272727273,다섯 객체 통합,GMM,Validation check
+2,이송 위치로 이동,18,1.0,다섯 객체 통합,GMM,Validation check
+0,상품 파지,4,0.10810810810810811,다섯 객체 통합,GMM,Validation check
+0,파지 실패,12,0.32432432432432434,다섯 객체 통합,GMM,Validation check
+3,상품 이송,6,0.2608695652173913,다섯 객체 통합,GMM,Validation check
+5,상품 파지,6,0.18181818181818182,다섯 객체 통합,GMM,Validation check
+3,상품 하역,17,0.7391304347826086,다섯 객체 통합,GMM,Validation check
+0,상품 이송,4,0.10810810810810811,다섯 객체 통합,GMM,Validation check
+1,이송 위치로 이동,5,0.07142857142857142,다섯 객체 통합,GMM,Validation check
+4,상품 파지,4,0.3333333333333333,다섯 객체 통합,GMM,Validation check
+4,상품 이송,5,0.4166666666666667,다섯 객체 통합,GMM,Validation check
+5,상품 이송 실패,1,0.030303030303030304,다섯 객체 통합,GMM,Validation check
+4,이송 위치로 이동,3,0.25,다섯 객체 통합,GMM,Validation check
+5,파지 실패,2,0.06060606060606061,다섯 객체 통합,GMM,Validation check
+2,상품 파지,48,0.8275862068965517,감시카메라,K-means,Training
+0,상품 파지,220,0.38596491228070173,감시카메라,K-means,Training
+0,상품 이송,103,0.18070175438596492,감시카메라,K-means,Training
+1,이송 위치로 이동,152,0.7487684729064039,감시카메라,K-means,Training
+0,이송 위치로 이동,146,0.256140350877193,감시카메라,K-means,Training
+0,파지 실패,91,0.15964912280701754,감시카메라,K-means,Training
+2,파지 실패,8,0.13793103448275862,감시카메라,K-means,Training
+0,상품 하역,10,0.017543859649122806,감시카메라,K-means,Training
+1,상품 파지,34,0.16748768472906403,감시카메라,K-means,Training
+1,파지 실패,17,0.08374384236453201,감시카메라,K-means,Training
+2,상품 이송,2,0.034482758620689655,감시카메라,K-means,Training
+0,상품 파지,9,0.4090909090909091,감시카메라,K-means,Validation check
+0,파지 실패,4,0.18181818181818182,감시카메라,K-means,Validation check
+0,이송 위치로 이동,5,0.22727272727272727,감시카메라,K-means,Validation check
+0,상품 이송,4,0.18181818181818182,감시카메라,K-means,Validation check
+1,파지 실패,1,0.16666666666666666,감시카메라,K-means,Validation check
+1,이송 위치로 이동,3,0.5,감시카메라,K-means,Validation check
+1,상품 파지,2,0.3333333333333333,감시카메라,K-means,Validation check
+-1,상품 파지,81,0.6428571428571429,감시카메라,DBSCAN,Training
+0,상품 파지,221,0.42996108949416345,감시카메라,DBSCAN,Training
+0,상품 이송,53,0.10311284046692606,감시카메라,DBSCAN,Training
+1,이송 위치로 이동,152,1.0,감시카메라,DBSCAN,Training
+0,이송 위치로 이동,146,0.2840466926070039,감시카메라,DBSCAN,Training
+-1,상품 이송,23,0.18253968253968253,감시카메라,DBSCAN,Training
+0,파지 실패,94,0.1828793774319066,감시카메라,DBSCAN,Training
+-1,파지 실패,22,0.1746031746031746,감시카메라,DBSCAN,Training
+2,상품 이송,29,0.7435897435897436,감시카메라,DBSCAN,Training
+2,상품 하역,10,0.2564102564102564,감시카메라,DBSCAN,Training
+-1,상품 파지,2,0.5,감시카메라,DBSCAN,Validation check
+0,파지 실패,4,0.2222222222222222,감시카메라,DBSCAN,Validation check
+0,이송 위치로 이동,5,0.2777777777777778,감시카메라,DBSCAN,Validation check
+0,상품 파지,9,0.5,감시카메라,DBSCAN,Validation check
+2,상품 이송,3,1.0,감시카메라,DBSCAN,Validation check
+-1,파지 실패,1,0.25,감시카메라,DBSCAN,Validation check
+1,이송 위치로 이동,3,1.0,감시카메라,DBSCAN,Validation check
+-1,상품 이송,1,0.25,감시카메라,DBSCAN,Validation check
+5,상품 파지,87,0.8969072164948454,감시카메라,GMM,Training
+0,상품 이송,12,0.05172413793103448,감시카메라,GMM,Training
+1,상품 파지,126,0.72,감시카메라,GMM,Training
+3,이송 위치로 이동,152,1.0,감시카메라,GMM,Training
+0,이송 위치로 이동,145,0.625,감시카메라,GMM,Training
+4,상품 파지,44,0.5057471264367817,감시카메라,GMM,Training
+1,이송 위치로 이동,1,0.005714285714285714,감시카메라,GMM,Training
+2,상품 이송,78,0.8863636363636364,감시카메라,GMM,Training
+0,상품 파지,45,0.1939655172413793,감시카메라,GMM,Training
+1,파지 실패,45,0.2571428571428571,감시카메라,GMM,Training
+0,파지 실패,30,0.12931034482758622,감시카메라,GMM,Training
+5,파지 실패,10,0.10309278350515463,감시카메라,GMM,Training
+2,상품 하역,10,0.11363636363636363,감시카메라,GMM,Training
+1,상품 이송,3,0.017142857142857144,감시카메라,GMM,Training
+4,파지 실패,31,0.3563218390804598,감시카메라,GMM,Training
+4,상품 이송,12,0.13793103448275862,감시카메라,GMM,Training
+1,상품 파지,7,0.875,감시카메라,GMM,Validation check
+4,파지 실패,1,0.5,감시카메라,GMM,Validation check
+0,이송 위치로 이동,5,0.625,감시카메라,GMM,Validation check
+2,상품 이송,4,1.0,감시카메라,GMM,Validation check
+1,파지 실패,1,0.125,감시카메라,GMM,Validation check
+4,상품 파지,1,0.5,감시카메라,GMM,Validation check
+5,파지 실패,2,0.6666666666666666,감시카메라,GMM,Validation check
+3,이송 위치로 이동,3,1.0,감시카메라,GMM,Validation check
+0,상품 파지,2,0.25,감시카메라,GMM,Validation check
+0,파지 실패,1,0.125,감시카메라,GMM,Validation check
+5,상품 파지,1,0.3333333333333333,감시카메라,GMM,Validation check
+2,파지 실패,87,0.20422535211267606,마우스,K-means,Training
+3,이송 위치로 이동,127,0.9921875,마우스,K-means,Training
+2,이송 위치로 이동,132,0.30985915492957744,마우스,K-means,Training
+2,상품 이송,37,0.08685446009389672,마우스,K-means,Training
+0,상품 이송,46,0.8363636363636363,마우스,K-means,Training
+1,상품 파지,92,0.6524822695035462,마우스,K-means,Training
+2,상품 파지,170,0.39906103286384975,마우스,K-means,Training
+1,파지 실패,46,0.3262411347517731,마우스,K-means,Training
+0,상품 하역,8,0.14545454545454545,마우스,K-means,Training
+1,상품 이송,2,0.014184397163120567,마우스,K-means,Training
+3,상품 파지,1,0.0078125,마우스,K-means,Training
+0,상품 이송 실패,1,0.01818181818181818,마우스,K-means,Training
+1,상품 이송 실패,1,0.0070921985815602835,마우스,K-means,Training
+3,이송 위치로 이동,6,1.0,마우스,K-means,Validation check
+1,상품 파지,6,0.8571428571428571,마우스,K-means,Validation check
+2,파지 실패,2,0.2222222222222222,마우스,K-means,Validation check
+0,상품 이송,3,1.0,마우스,K-means,Validation check
+2,상품 파지,4,0.4444444444444444,마우스,K-means,Validation check
+1,파지 실패,1,0.14285714285714285,마우스,K-means,Validation check
+2,이송 위치로 이동,3,0.3333333333333333,마우스,K-means,Validation check
+0,파지 실패,119,0.2073170731707317,마우스,DBSCAN,Training
+1,이송 위치로 이동,127,1.0,마우스,DBSCAN,Training
+0,이송 위치로 이동,132,0.22996515679442509,마우스,DBSCAN,Training
+0,상품 이송,78,0.13588850174216027,마우스,DBSCAN,Training
+0,상품 파지,236,0.41114982578397213,마우스,DBSCAN,Training
+-1,상품 파지,19,0.48717948717948717,마우스,DBSCAN,Training
+-1,상품 이송,7,0.1794871794871795,마우스,DBSCAN,Training
+-1,파지 실패,12,0.3076923076923077,마우스,DBSCAN,Training
+3,상품 파지,3,0.75,마우스,DBSCAN,Training
+2,상품 파지,5,0.8333333333333334,마우스,DBSCAN,Training
+0,상품 하역,8,0.013937282229965157,마우스,DBSCAN,Training
+3,파지 실패,1,0.25,마우스,DBSCAN,Training
+0,상품 이송 실패,1,0.0017421602787456446,마우스,DBSCAN,Training
+-1,상품 이송 실패,1,0.02564102564102564,마우스,DBSCAN,Training
+2,파지 실패,1,0.16666666666666666,마우스,DBSCAN,Training
+1,이송 위치로 이동,6,1.0,마우스,DBSCAN,Validation check
+0,상품 파지,9,0.5294117647058824,마우스,DBSCAN,Validation check
+0,파지 실패,3,0.17647058823529413,마우스,DBSCAN,Validation check
+0,상품 이송,2,0.11764705882352941,마우스,DBSCAN,Validation check
+-1,상품 파지,1,0.5,마우스,DBSCAN,Validation check
+-1,상품 이송,1,0.5,마우스,DBSCAN,Validation check
+0,이송 위치로 이동,3,0.17647058823529413,마우스,DBSCAN,Validation check
+2,파지 실패,75,0.2964426877470356,마우스,GMM,Training
+3,파지 실패,28,0.13793103448275862,마우스,GMM,Training
+1,이송 위치로 이동,127,1.0,마우스,GMM,Training
+0,이송 위치로 이동,2,0.017241379310344827,마우스,GMM,Training
+3,상품 이송,7,0.034482758620689655,마우스,GMM,Training
+3,이송 위치로 이동,130,0.6403940886699507,마우스,GMM,Training
+0,상품 이송,78,0.6724137931034483,마우스,GMM,Training
+2,상품 파지,178,0.7035573122529645,마우스,GMM,Training
+0,파지 실패,17,0.14655172413793102,마우스,GMM,Training
+0,상품 파지,9,0.07758620689655173,마우스,GMM,Training
+3,상품 파지,38,0.18719211822660098,마우스,GMM,Training
+4,파지 실패,13,0.2549019607843137,마우스,GMM,Training
+4,상품 파지,38,0.7450980392156863,마우스,GMM,Training
+0,상품 하역,8,0.06896551724137931,마우스,GMM,Training
+0,상품 이송 실패,2,0.017241379310344827,마우스,GMM,Training
+1,이송 위치로 이동,6,1.0,마우스,GMM,Validation check
+2,상품 파지,8,0.7272727272727273,마우스,GMM,Validation check
+2,파지 실패,3,0.2727272727272727,마우스,GMM,Validation check
+0,상품 이송,3,1.0,마우스,GMM,Validation check
+3,상품 파지,1,0.25,마우스,GMM,Validation check
+4,상품 파지,1,1.0,마우스,GMM,Validation check
+3,이송 위치로 이동,3,0.75,마우스,GMM,Validation check
+1,파지 실패,10,0.08403361344537816,계란,K-means,Training
+3,파지 실패,84,0.15555555555555556,계란,K-means,Training
+6,상품 파지,59,0.5267857142857143,계란,K-means,Training
+0,상품 파지,62,0.6739130434782609,계란,K-means,Training
+3,상품 이송,106,0.1962962962962963,계란,K-means,Training
+3,상품 파지,128,0.23703703703703705,계란,K-means,Training
+4,이송 위치로 이동,123,0.9919354838709677,계란,K-means,Training
+3,이송 위치로 이동,221,0.40925925925925927,계란,K-means,Training
+5,파지 실패,7,0.22580645161290322,계란,K-means,Training
+6,파지 실패,18,0.16071428571428573,계란,K-means,Training
+7,상품 하역,132,0.3963963963963964,계란,K-means,Training
+1,상품 이송,28,0.23529411764705882,계란,K-means,Training
+7,상품 이송,201,0.6036036036036037,계란,K-means,Training
+0,이송 위치로 이동,3,0.03260869565217391,계란,K-means,Training
+1,이송 위치로 이동,10,0.08403361344537816,계란,K-means,Training
+0,파지 실패,22,0.2391304347826087,계란,K-means,Training
+2,상품 파지,67,0.6767676767676768,계란,K-means,Training
+1,상품 파지,71,0.5966386554621849,계란,K-means,Training
+0,상품 하역,1,0.010869565217391304,계란,K-means,Training
+6,상품 이송,19,0.16964285714285715,계란,K-means,Training
+5,이송 위치로 이동,1,0.03225806451612903,계란,K-means,Training
+2,이송 위치로 이동,16,0.16161616161616163,계란,K-means,Training
+5,상품 파지,23,0.7419354838709677,계란,K-means,Training
+3,상품 하역,1,0.001851851851851852,계란,K-means,Training
+6,이송 위치로 이동,15,0.13392857142857142,계란,K-means,Training
+2,파지 실패,16,0.16161616161616163,계란,K-means,Training
+0,상품 이송,4,0.043478260869565216,계란,K-means,Training
+6,상품 하역,1,0.008928571428571428,계란,K-means,Training
+4,상품 파지,1,0.008064516129032258,계란,K-means,Training
+1,상품 파지,7,0.875,계란,K-means,Validation check
+3,상품 파지,9,0.5294117647058824,계란,K-means,Validation check
+7,상품 이송,9,0.6428571428571429,계란,K-means,Validation check
+2,상품 파지,3,1.0,계란,K-means,Validation check
+3,이송 위치로 이동,4,0.23529411764705882,계란,K-means,Validation check
+1,이송 위치로 이동,1,0.125,계란,K-means,Validation check
+7,상품 하역,5,0.35714285714285715,계란,K-means,Validation check
+3,파지 실패,2,0.11764705882352941,계란,K-means,Validation check
+5,파지 실패,2,0.5,계란,K-means,Validation check
+6,상품 파지,3,1.0,계란,K-means,Validation check
+3,상품 이송,2,0.11764705882352941,계란,K-means,Validation check
+4,이송 위치로 이동,3,1.0,계란,K-means,Validation check
+5,상품 파지,2,0.5,계란,K-means,Validation check
+-1,파지 실패,60,0.22813688212927757,계란,DBSCAN,Training
+0,파지 실패,91,0.07858376511226252,계란,DBSCAN,Training
+0,상품 파지,248,0.2141623488773748,계란,DBSCAN,Training
+0,상품 이송,311,0.26856649395509496,계란,DBSCAN,Training
+0,이송 위치로 이동,375,0.3238341968911917,계란,DBSCAN,Training
+1,파지 실패,2,0.2857142857142857,계란,DBSCAN,Training
+0,상품 하역,133,0.114853195164076,계란,DBSCAN,Training
+-1,상품 파지,142,0.5399239543726235,계란,DBSCAN,Training
+-1,상품 이송,47,0.17870722433460076,계란,DBSCAN,Training
+-1,이송 위치로 이동,12,0.045627376425855515,계란,DBSCAN,Training
+2,이송 위치로 이동,1,0.2,계란,DBSCAN,Training
+-1,상품 하역,2,0.0076045627376425855,계란,DBSCAN,Training
+1,상품 파지,4,0.5714285714285714,계란,DBSCAN,Training
+3,상품 파지,4,0.8,계란,DBSCAN,Training
+2,상품 파지,2,0.4,계란,DBSCAN,Training
+4,상품 파지,5,0.8333333333333334,계란,DBSCAN,Training
+3,파지 실패,1,0.2,계란,DBSCAN,Training
+2,파지 실패,2,0.4,계란,DBSCAN,Training
+5,상품 파지,6,1.0,계란,DBSCAN,Training
+4,파지 실패,1,0.16666666666666666,계란,DBSCAN,Training
+1,이송 위치로 이동,1,0.14285714285714285,계란,DBSCAN,Training
+0,상품 파지,11,0.3142857142857143,계란,DBSCAN,Validation check
+-1,상품 파지,12,0.75,계란,DBSCAN,Validation check
+0,상품 이송,10,0.2857142857142857,계란,DBSCAN,Validation check
+0,이송 위치로 이동,7,0.2,계란,DBSCAN,Validation check
+-1,이송 위치로 이동,1,0.0625,계란,DBSCAN,Validation check
+0,상품 하역,5,0.14285714285714285,계란,DBSCAN,Validation check
+-1,상품 이송,1,0.0625,계란,DBSCAN,Validation check
+0,파지 실패,2,0.05714285714285714,계란,DBSCAN,Validation check
+-1,파지 실패,2,0.125,계란,DBSCAN,Validation check
+5,상품 파지,1,1.0,계란,DBSCAN,Validation check
+4,파지 실패,76,0.0914560770156438,계란,GMM,Training
+3,파지 실패,66,0.4342105263157895,계란,GMM,Training
+4,상품 파지,342,0.41155234657039713,계란,GMM,Training
+4,상품 이송,249,0.2996389891696751,계란,GMM,Training
+0,상품 파지,49,0.21777777777777776,계란,GMM,Training
+2,이송 위치로 이동,85,1.0,계란,GMM,Training
+0,이송 위치로 이동,106,0.4711111111111111,계란,GMM,Training
+0,파지 실패,15,0.06666666666666667,계란,GMM,Training
+4,상품 하역,11,0.013237063778580024,계란,GMM,Training
+4,이송 위치로 이동,153,0.18411552346570398,계란,GMM,Training
+3,상품 이송,21,0.13815789473684212,계란,GMM,Training
+0,상품 이송,55,0.24444444444444444,계란,GMM,Training
+1,상품 이송,33,0.21019108280254778,계란,GMM,Training
+3,상품 파지,20,0.13157894736842105,계란,GMM,Training
+1,상품 하역,124,0.7898089171974523,계란,GMM,Training
+3,이송 위치로 이동,45,0.29605263157894735,계란,GMM,Training
+4,상품 파지,20,0.6060606060606061,계란,GMM,Validation check
+0,상품 파지,3,0.5,계란,GMM,Validation check
+1,상품 이송,1,0.16666666666666666,계란,GMM,Validation check
+4,상품 이송,9,0.2727272727272727,계란,GMM,Validation check
+0,이송 위치로 이동,2,0.3333333333333333,계란,GMM,Validation check
+4,이송 위치로 이동,2,0.06060606060606061,계란,GMM,Validation check
+1,상품 하역,5,0.8333333333333334,계란,GMM,Validation check
+3,파지 실패,2,0.5,계란,GMM,Validation check
+4,파지 실패,2,0.06060606060606061,계란,GMM,Validation check
+0,상품 이송,1,0.16666666666666666,계란,GMM,Validation check
+2,이송 위치로 이동,3,1.0,계란,GMM,Validation check
+3,이송 위치로 이동,1,0.25,계란,GMM,Validation check
+3,상품 파지,1,0.25,계란,GMM,Validation check
+8,상품 이송,6,0.11320754716981132,휴대용에어펌프,K-means,Training
+2,상품 하역,193,0.5761194029850746,휴대용에어펌프,K-means,Training
+7,상품 이송,123,1.0,휴대용에어펌프,K-means,Training
+6,이송 위치로 이동,87,1.0,휴대용에어펌프,K-means,Training
+5,이송 위치로 이동,125,0.24801587301587302,휴대용에어펌프,K-means,Training
+1,상품 파지,32,0.8,휴대용에어펌프,K-means,Training
+5,파지 실패,135,0.26785714285714285,휴대용에어펌프,K-means,Training
+2,상품 이송,137,0.408955223880597,휴대용에어펌프,K-means,Training
+8,상품 파지,37,0.6981132075471698,휴대용에어펌프,K-means,Training
+9,상품 파지,36,0.6428571428571429,휴대용에어펌프,K-means,Training
+9,이송 위치로 이동,5,0.08928571428571429,휴대용에어펌프,K-means,Training
+1,파지 실패,3,0.075,휴대용에어펌프,K-means,Training
+3,이송 위치로 이동,18,0.12244897959183673,휴대용에어펌프,K-means,Training
+0,상품 파지,37,0.7551020408163265,휴대용에어펌프,K-means,Training
+3,상품 파지,115,0.782312925170068,휴대용에어펌프,K-means,Training
+5,상품 파지,124,0.24603174603174602,휴대용에어펌프,K-means,Training
+5,상품 이송,120,0.23809523809523808,휴대용에어펌프,K-means,Training
+9,상품 이송,9,0.16071428571428573,휴대용에어펌프,K-means,Training
+8,상품 이송 실패,2,0.03773584905660377,휴대용에어펌프,K-means,Training
+4,상품 파지,43,0.6142857142857143,휴대용에어펌프,K-means,Training
+0,이송 위치로 이동,2,0.04081632653061224,휴대용에어펌프,K-means,Training
+1,이송 위치로 이동,5,0.125,휴대용에어펌프,K-means,Training
+3,파지 실패,7,0.047619047619047616,휴대용에어펌프,K-means,Training
+4,파지 실패,11,0.15714285714285714,휴대용에어펌프,K-means,Training
+2,상품 이송 실패,5,0.014925373134328358,휴대용에어펌프,K-means,Training
+4,상품 이송 실패,7,0.1,휴대용에어펌프,K-means,Training
+0,상품 이송,2,0.04081632653061224,휴대용에어펌프,K-means,Training
+4,상품 이송,6,0.08571428571428572,휴대용에어펌프,K-means,Training
+9,파지 실패,4,0.07142857142857142,휴대용에어펌프,K-means,Training
+8,파지 실패,7,0.1320754716981132,휴대용에어펌프,K-means,Training
+0,파지 실패,8,0.16326530612244897,휴대용에어펌프,K-means,Training
+3,상품 이송,7,0.047619047619047616,휴대용에어펌프,K-means,Training
+9,상품 이송 실패,2,0.03571428571428571,휴대용에어펌프,K-means,Training
+8,이송 위치로 이동,1,0.018867924528301886,휴대용에어펌프,K-means,Training
+4,이송 위치로 이동,3,0.04285714285714286,휴대용에어펌프,K-means,Training
+5,이송 위치로 이동,2,0.1,휴대용에어펌프,K-means,Validation check
+2,상품 하역,4,0.5,휴대용에어펌프,K-means,Validation check
+5,상품 파지,2,0.1,휴대용에어펌프,K-means,Validation check
+8,파지 실패,1,1.0,휴대용에어펌프,K-means,Validation check
+0,파지 실패,1,0.5,휴대용에어펌프,K-means,Validation check
+5,상품 이송,7,0.35,휴대용에어펌프,K-means,Validation check
+2,상품 이송,4,0.5,휴대용에어펌프,K-means,Validation check
+5,파지 실패,9,0.45,휴대용에어펌프,K-means,Validation check
+6,이송 위치로 이동,2,1.0,휴대용에어펌프,K-means,Validation check
+3,이송 위치로 이동,1,0.25,휴대용에어펌프,K-means,Validation check
+3,상품 파지,3,0.75,휴대용에어펌프,K-means,Validation check
+9,상품 파지,2,0.6666666666666666,휴대용에어펌프,K-means,Validation check
+9,상품 이송,1,0.3333333333333333,휴대용에어펌프,K-means,Validation check
+0,상품 파지,1,0.5,휴대용에어펌프,K-means,Validation check
+7,상품 이송,2,1.0,휴대용에어펌프,K-means,Validation check
+4,상품 이송 실패,1,0.3333333333333333,휴대용에어펌프,K-means,Validation check
+4,상품 파지,2,0.6666666666666666,휴대용에어펌프,K-means,Validation check
+-1,상품 이송,7,0.08139534883720931,휴대용에어펌프,DBSCAN,Training
+0,상품 하역,193,0.14056809905316825,휴대용에어펌프,DBSCAN,Training
+0,상품 이송,403,0.29351784413692644,휴대용에어펌프,DBSCAN,Training
+0,이송 위치로 이동,242,0.17625637290604515,휴대용에어펌프,DBSCAN,Training
+0,상품 파지,362,0.2636562272396213,휴대용에어펌프,DBSCAN,Training
+0,파지 실패,157,0.1143481427530954,휴대용에어펌프,DBSCAN,Training
+-1,상품 파지,58,0.6744186046511628,휴대용에어펌프,DBSCAN,Training
+0,상품 이송 실패,16,0.011653313911143482,휴대용에어펌프,DBSCAN,Training
+1,이송 위치로 이동,1,0.2,휴대용에어펌프,DBSCAN,Training
+-1,이송 위치로 이동,3,0.03488372093023256,휴대용에어펌프,DBSCAN,Training
+-1,파지 실패,18,0.20930232558139536,휴대용에어펌프,DBSCAN,Training
+1,상품 파지,4,0.8,휴대용에어펌프,DBSCAN,Training
+0,이송 위치로 이동,5,0.11627906976744186,휴대용에어펌프,DBSCAN,Validation check
+0,상품 하역,4,0.09302325581395349,휴대용에어펌프,DBSCAN,Validation check
+0,상품 파지,10,0.23255813953488372,휴대용에어펌프,DBSCAN,Validation check
+-1,파지 실패,1,0.5,휴대용에어펌프,DBSCAN,Validation check
+0,파지 실패,10,0.23255813953488372,휴대용에어펌프,DBSCAN,Validation check
+0,상품 이송,13,0.3023255813953488,휴대용에어펌프,DBSCAN,Validation check
+-1,상품 이송,1,0.5,휴대용에어펌프,DBSCAN,Validation check
+0,상품 이송 실패,1,0.023255813953488372,휴대용에어펌프,DBSCAN,Validation check
+0,상품 이송,210,0.9459459459459459,휴대용에어펌프,GMM,Training
+5,상품 하역,193,0.6655172413793103,휴대용에어펌프,GMM,Training
+4,이송 위치로 이동,87,1.0,휴대용에어펌프,GMM,Training
+1,이송 위치로 이동,89,0.26253687315634217,휴대용에어펌프,GMM,Training
+2,상품 파지,200,0.7272727272727273,휴대용에어펌프,GMM,Training
+1,파지 실패,128,0.3775811209439528,휴대용에어펌프,GMM,Training
+3,상품 파지,196,0.7808764940239044,휴대용에어펌프,GMM,Training
+3,이송 위치로 이동,12,0.04780876494023904,휴대용에어펌프,GMM,Training
+3,파지 실패,38,0.15139442231075698,휴대용에어펌프,GMM,Training
+2,이송 위치로 이동,58,0.2109090909090909,휴대용에어펌프,GMM,Training
+5,상품 이송,93,0.32068965517241377,휴대용에어펌프,GMM,Training
+1,상품 이송,94,0.27728613569321536,휴대용에어펌프,GMM,Training
+2,상품 이송,8,0.02909090909090909,휴대용에어펌프,GMM,Training
+0,상품 이송 실패,12,0.05405405405405406,휴대용에어펌프,GMM,Training
+1,상품 파지,28,0.08259587020648967,휴대용에어펌프,GMM,Training
+3,상품 이송,5,0.0199203187250996,휴대용에어펌프,GMM,Training
+5,상품 이송 실패,4,0.013793103448275862,휴대용에어펌프,GMM,Training
+2,파지 실패,9,0.03272727272727273,휴대용에어펌프,GMM,Training
+2,이송 위치로 이동,2,0.3333333333333333,휴대용에어펌프,GMM,Validation check
+5,상품 하역,4,0.5714285714285714,휴대용에어펌프,GMM,Validation check
+2,상품 파지,4,0.6666666666666666,휴대용에어펌프,GMM,Validation check
+3,파지 실패,2,0.2222222222222222,휴대용에어펌프,GMM,Validation check
+1,상품 이송,6,0.4,휴대용에어펌프,GMM,Validation check
+0,상품 이송,5,0.8333333333333334,휴대용에어펌프,GMM,Validation check
+1,파지 실패,9,0.6,휴대용에어펌프,GMM,Validation check
+4,이송 위치로 이동,2,1.0,휴대용에어펌프,GMM,Validation check
+3,이송 위치로 이동,1,0.1111111111111111,휴대용에어펌프,GMM,Validation check
+5,상품 이송,3,0.42857142857142855,휴대용에어펌프,GMM,Validation check
+3,상품 파지,6,0.6666666666666666,휴대용에어펌프,GMM,Validation check
+0,상품 이송 실패,1,0.16666666666666666,휴대용에어펌프,GMM,Validation check
+1,상품 이송,86,0.1121251629726206,헤어밴드,K-means,Training
+2,상품 이송,215,0.5687830687830688,헤어밴드,K-means,Training
+1,파지 실패,133,0.17340286831812254,헤어밴드,K-means,Training
+2,상품 하역,163,0.4312169312169312,헤어밴드,K-means,Training
+1,상품 파지,289,0.3767926988265971,헤어밴드,K-means,Training
+0,상품 파지,177,0.8009049773755657,헤어밴드,K-means,Training
+3,이송 위치로 이동,133,1.0,헤어밴드,K-means,Training
+1,이송 위치로 이동,259,0.3376792698826597,헤어밴드,K-means,Training
+0,파지 실패,30,0.13574660633484162,헤어밴드,K-means,Training
+0,상품 이송,5,0.02262443438914027,헤어밴드,K-means,Training
+0,이송 위치로 이동,9,0.04072398190045249,헤어밴드,K-means,Training
+2,상품 하역,8,0.5714285714285714,헤어밴드,K-means,Validation check
+1,상품 파지,10,0.5555555555555556,헤어밴드,K-means,Validation check
+3,이송 위치로 이동,6,1.0,헤어밴드,K-means,Validation check
+0,상품 파지,5,1.0,헤어밴드,K-means,Validation check
+2,상품 이송,6,0.42857142857142855,헤어밴드,K-means,Validation check
+1,상품 이송,1,0.05555555555555555,헤어밴드,K-means,Validation check
+1,이송 위치로 이동,7,0.3888888888888889,헤어밴드,K-means,Validation check
+0,상품 이송,51,0.06288532675709001,헤어밴드,DBSCAN,Training
+1,상품 이송,199,0.5497237569060773,헤어밴드,DBSCAN,Training
+0,파지 실패,111,0.13686806411837238,헤어밴드,DBSCAN,Training
+1,상품 하역,163,0.45027624309392267,헤어밴드,DBSCAN,Training
+-1,파지 실패,46,0.16727272727272727,헤어밴드,DBSCAN,Training
+-1,상품 파지,161,0.5854545454545454,헤어밴드,DBSCAN,Training
+0,이송 위치로 이동,387,0.47718865598027127,헤어밴드,DBSCAN,Training
+0,상품 파지,262,0.32305795314426633,헤어밴드,DBSCAN,Training
+-1,상품 이송,56,0.20363636363636364,헤어밴드,DBSCAN,Training
+4,파지 실패,1,0.2,헤어밴드,DBSCAN,Training
+2,상품 파지,3,0.6,헤어밴드,DBSCAN,Training
+3,상품 파지,8,0.8888888888888888,헤어밴드,DBSCAN,Training
+-1,이송 위치로 이동,12,0.04363636363636364,헤어밴드,DBSCAN,Training
+4,상품 파지,3,0.6,헤어밴드,DBSCAN,Training
+5,상품 파지,14,0.9333333333333333,헤어밴드,DBSCAN,Training
+6,상품 파지,3,1.0,헤어밴드,DBSCAN,Training
+2,이송 위치로 이동,1,0.2,헤어밴드,DBSCAN,Training
+2,파지 실패,1,0.2,헤어밴드,DBSCAN,Training
+8,상품 파지,5,1.0,헤어밴드,DBSCAN,Training
+7,상품 파지,4,0.6666666666666666,헤어밴드,DBSCAN,Training
+7,파지 실패,2,0.3333333333333333,헤어밴드,DBSCAN,Training
+9,상품 파지,3,1.0,헤어밴드,DBSCAN,Training
+3,파지 실패,1,0.1111111111111111,헤어밴드,DBSCAN,Training
+5,파지 실패,1,0.06666666666666667,헤어밴드,DBSCAN,Training
+4,이송 위치로 이동,1,0.2,헤어밴드,DBSCAN,Training
+1,상품 하역,8,0.5714285714285714,헤어밴드,DBSCAN,Validation check
+0,상품 파지,6,0.3,헤어밴드,DBSCAN,Validation check
+0,이송 위치로 이동,13,0.65,헤어밴드,DBSCAN,Validation check
+-1,상품 파지,7,1.0,헤어밴드,DBSCAN,Validation check
+1,상품 이송,6,0.42857142857142855,헤어밴드,DBSCAN,Validation check
+0,상품 이송,1,0.05,헤어밴드,DBSCAN,Validation check
+5,상품 파지,1,1.0,헤어밴드,DBSCAN,Validation check
+7,상품 파지,1,1.0,헤어밴드,DBSCAN,Validation check
+5,상품 이송,253,0.7354651162790697,헤어밴드,GMM,Training
+0,상품 이송,33,0.1683673469387755,헤어밴드,GMM,Training
+4,파지 실패,64,0.13473684210526315,헤어밴드,GMM,Training
+2,파지 실패,73,0.24092409240924093,헤어밴드,GMM,Training
+0,상품 하역,163,0.8316326530612245,헤어밴드,GMM,Training
+3,파지 실패,16,0.3137254901960784,헤어밴드,GMM,Training
+3,상품 파지,27,0.5294117647058824,헤어밴드,GMM,Training
+4,상품 파지,357,0.751578947368421,헤어밴드,GMM,Training
+1,이송 위치로 이동,130,1.0,헤어밴드,GMM,Training
+2,이송 위치로 이동,182,0.6006600660066007,헤어밴드,GMM,Training
+5,상품 파지,53,0.15406976744186046,헤어밴드,GMM,Training
+2,상품 이송,19,0.0627062706270627,헤어밴드,GMM,Training
+5,파지 실패,10,0.029069767441860465,헤어밴드,GMM,Training
+2,상품 파지,29,0.09570957095709572,헤어밴드,GMM,Training
+5,이송 위치로 이동,28,0.08139534883720931,헤어밴드,GMM,Training
+4,이송 위치로 이동,53,0.11157894736842106,헤어밴드,GMM,Training
+3,이송 위치로 이동,8,0.1568627450980392,헤어밴드,GMM,Training
+4,상품 이송,1,0.002105263157894737,헤어밴드,GMM,Training
+0,상품 하역,8,1.0,헤어밴드,GMM,Validation check
+4,상품 파지,10,0.9090909090909091,헤어밴드,GMM,Validation check
+1,이송 위치로 이동,6,1.0,헤어밴드,GMM,Validation check
+3,상품 파지,3,1.0,헤어밴드,GMM,Validation check
+5,상품 이송,7,0.7,헤어밴드,GMM,Validation check
+2,이송 위치로 이동,5,1.0,헤어밴드,GMM,Validation check
+5,이송 위치로 이동,1,0.1,헤어밴드,GMM,Validation check
+4,이송 위치로 이동,1,0.09090909090909091,헤어밴드,GMM,Validation check
+5,상품 파지,2,0.2,헤어밴드,GMM,Validation check

@@ -1,0 +1,3 @@
+﻿seconds,peak_cuda_mib,samples_per_epoch,optimizer_steps,model,feature,seed,nonlinear,balancing,learning_rate,batch_size,threshold,tune_macro_f1,minimum_validation_loss_epoch
+5.3177628020002885,44.19140625,147477,4350,mlp_polynomial,polynomial,42,True,none,0.005,1024,0.5,0.015688820587650143,27
+5.320874932000152,44.19140625,147477,4350,mlp_polynomial,polynomial,43,True,none,0.005,1024,0.5,0.012871722602661737,30

@@ -1,0 +1,73 @@
+﻿model,class_name,precision,recall,f1,support,split
+training_majority,상품 이송,0.0,0.0,0.0,1175,Validation tune
+training_majority,상품 이송 실패,0.0,0.0,0.0,15,Validation tune
+training_majority,상품 파지,0.2934286281516776,1.0,0.45372217958557176,1478,Validation tune
+training_majority,상품 하역,0.0,0.0,0.0,464,Validation tune
+training_majority,이송 위치로 이동,0.0,0.0,0.0,1304,Validation tune
+training_majority,파지 실패,0.0,0.0,0.0,601,Validation tune
+training_class_frequency,상품 이송,0.2452504317789292,0.24170212765957447,0.24346335190741533,1175,Validation tune
+training_class_frequency,상품 이송 실패,0.0,0.0,0.0,15,Validation tune
+training_class_frequency,상품 파지,0.3006896551724138,0.29499323410013534,0.2978142076502732,1478,Validation tune
+training_class_frequency,상품 하역,0.08849557522123894,0.08620689655172414,0.08733624454148471,464,Validation tune
+training_class_frequency,이송 위치로 이동,0.27301092043681746,0.2684049079754601,0.27068832173240526,1304,Validation tune
+training_class_frequency,파지 실패,0.1337295690936107,0.1497504159733777,0.141287284144427,601,Validation tune
+softmax_default,상품 이송,0.9209486166007905,0.5948936170212766,0.7228541882109617,1175,Validation tune
+softmax_default,상품 이송 실패,0.0,0.0,0.0,15,Validation tune
+softmax_default,상품 파지,0.6878276062900408,0.7990527740189445,0.7392801251956181,1478,Validation tune
+softmax_default,상품 하역,0.7184115523465704,0.8577586206896551,0.7819253438113949,464,Validation tune
+softmax_default,이송 위치로 이동,0.6023916292974589,0.9271472392638037,0.7302929628511023,1304,Validation tune
+softmax_default,파지 실패,0.0,0.0,0.0,601,Validation tune
+softmax_tuned,상품 이송,0.9471544715447154,0.5948936170212766,0.7307893361212755,1175,Validation tune
+softmax_tuned,상품 이송 실패,0.0,0.0,0.0,15,Validation tune
+softmax_tuned,상품 파지,0.683997689196996,0.8010825439783491,0.7379245870987847,1478,Validation tune
+softmax_tuned,상품 하역,0.7467166979362101,0.8577586206896551,0.79839518555667,464,Validation tune
+softmax_tuned,이송 위치로 이동,0.5965601965601965,0.9309815950920245,0.7271638215034442,1304,Validation tune
+softmax_tuned,파지 실패,0.0,0.0,0.0,601,Validation tune
+training_majority,상품 이송,0.0,0.0,0.0,1182,Validation check
+training_majority,상품 이송 실패,0.0,0.0,0.0,22,Validation check
+training_majority,상품 파지,0.3034934497816594,1.0,0.4656616415410385,1529,Validation check
+training_majority,상품 하역,0.0,0.0,0.0,389,Validation check
+training_majority,이송 위치로 이동,0.0,0.0,0.0,1283,Validation check
+training_majority,파지 실패,0.0,0.0,0.0,633,Validation check
+training_class_frequency,상품 이송,0.24956822107081175,0.24450084602368866,0.24700854700854702,1182,Validation check
+training_class_frequency,상품 이송 실패,0.0,0.0,0.0,22,Validation check
+training_class_frequency,상품 파지,0.3025499655410062,0.2871157619359058,0.29463087248322145,1529,Validation check
+training_class_frequency,상품 하역,0.07300884955752213,0.08483290488431877,0.07847800237812129,389,Validation check
+training_class_frequency,이송 위치로 이동,0.2675507020280811,0.2673421667965705,0.2674463937621832,1283,Validation check
+training_class_frequency,파지 실패,0.1352154531946508,0.14375987361769352,0.13935681470137826,633,Validation check
+softmax_default,상품 이송,0.9223803363518758,0.6032148900169205,0.7294117647058823,1182,Validation check
+softmax_default,상품 이송 실패,0.0,0.0,0.0,22,Validation check
+softmax_default,상품 파지,0.6910016977928692,0.7985611510791367,0.7408980582524272,1529,Validation check
+softmax_default,상품 하역,0.6819085487077535,0.8817480719794345,0.7690582959641256,389,Validation check
+softmax_default,이송 위치로 이동,0.5964912280701754,0.9275136399064692,0.726052471018914,1283,Validation check
+softmax_default,파지 실패,0.0,0.0,0.0,633,Validation check
+softmax_tuned,상품 이송,0.9518716577540107,0.6023688663282571,0.7378238341968912,1182,Validation check
+softmax_tuned,상품 이송 실패,0.0,0.0,0.0,22,Validation check
+softmax_tuned,상품 파지,0.6885890949971895,0.8011772400261609,0.7406287787182587,1529,Validation check
+softmax_tuned,상품 하역,0.7008196721311475,0.8791773778920309,0.7799315849486887,389,Validation check
+softmax_tuned,이송 위치로 이동,0.5892239248640633,0.9290724863600935,0.721113127646703,1283,Validation check
+softmax_tuned,파지 실패,0.0,0.0,0.0,633,Validation check
+training_majority,상품 이송,0.0,0.0,0.0,2357,Test
+training_majority,상품 이송 실패,0.0,0.0,0.0,37,Test
+training_majority,상품 파지,0.2984319174275506,1.0,0.45968050141404876,3007,Test
+training_majority,상품 하역,0.0,0.0,0.0,853,Test
+training_majority,이송 위치로 이동,0.0,0.0,0.0,2587,Test
+training_majority,파지 실패,0.0,0.0,0.0,1235,Test
+training_class_frequency,상품 이송,0.22516835016835016,0.22698345354263894,0.22607225860976124,2357,Test
+training_class_frequency,상품 이송 실패,0.0,0.0,0.0,37,Test
+training_class_frequency,상품 파지,0.2925642807505212,0.2800133022946458,0.2861512319456245,3007,Test
+training_class_frequency,상품 하역,0.07233065442020666,0.0738569753810082,0.07308584686774942,853,Test
+training_class_frequency,이송 위치로 이동,0.253548139624089,0.2555083107846927,0.25452445128994994,2587,Test
+training_class_frequency,파지 실패,0.1217457886676876,0.12874493927125505,0.12514757969303425,1235,Test
+softmax_default,상품 이송,0.9245283018867925,0.6236741620704285,0.7448695211553078,2357,Test
+softmax_default,상품 이송 실패,0.0,0.0,0.0,37,Test
+softmax_default,상품 파지,0.6978686635944701,0.8057864981709345,0.7479549313165612,3007,Test
+softmax_default,상품 하역,0.723404255319149,0.876905041031653,0.7927927927927928,853,Test
+softmax_default,이송 위치로 이동,0.6015075376884422,0.9253962118283726,0.7291000456829603,2587,Test
+softmax_default,파지 실패,0.0,0.0,0.0,1235,Test
+softmax_tuned,상품 이송,0.9483204134366925,0.6228256257955027,0.7518565941101152,2357,Test
+softmax_tuned,상품 이송 실패,0.0,0.0,0.0,37,Test
+softmax_tuned,상품 파지,0.6960503720663995,0.8087795144662454,0.7481925857560375,3007,Test
+softmax_tuned,상품 하역,0.7388724035608308,0.8757327080890973,0.8015021459227468,853,Test
+softmax_tuned,이송 위치로 이동,0.5975640069599801,0.9292616930807885,0.7273827534039334,2587,Test
+softmax_tuned,파지 실패,0.0,0.0,0.0,1235,Test

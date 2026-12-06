@@ -1,0 +1,19 @@
+﻿scope,algorithm,seed,status,params,pca_components,fit_seconds
+다섯 객체 통합,K-means,42,selected,"{""n_clusters"": 9, ""init"": ""k-means++"", ""n_init"": 10}",,0.10051460300019244
+다섯 객체 통합,DBSCAN,42,selected,"{""eps"": 0.6927417445418619, ""min_samples"": 5}",5.0,0.143836882999949
+다섯 객체 통합,GMM,42,selected,"{""n_components"": 6, ""covariance_type"": ""full"", ""reg_covar"": 1e-06}",5.0,0.29836485900023035
+감시카메라,K-means,42,selected,"{""n_clusters"": 3, ""init"": ""k-means++"", ""n_init"": 10}",,0.008681127000272681
+감시카메라,DBSCAN,42,selected,"{""eps"": 0.8484979319752736, ""min_samples"": 10}",4.0,0.0069220929999573855
+감시카메라,GMM,42,selected,"{""n_components"": 6, ""covariance_type"": ""full"", ""reg_covar"": 1e-06}",4.0,0.05971592800005965
+마우스,K-means,42,selected,"{""n_clusters"": 4, ""init"": ""k-means++"", ""n_init"": 1}",,0.0017485349999333266
+마우스,DBSCAN,42,selected,"{""eps"": 1.0925617377127925, ""min_samples"": 5}",5.0,0.007795878000251832
+마우스,GMM,42,selected,"{""n_components"": 5, ""covariance_type"": ""full"", ""reg_covar"": 1e-06}",5.0,0.01988308700038033
+계란,K-means,42,selected,"{""n_clusters"": 8, ""init"": ""k-means++"", ""n_init"": 1}",,0.0032716509999772825
+계란,DBSCAN,42,selected,"{""eps"": 0.68249053163971, ""min_samples"": 5}",5.0,0.017038835000221297
+계란,GMM,42,selected,"{""n_components"": 5, ""covariance_type"": ""diag"", ""reg_covar"": 1e-06}",5.0,0.05627442099967084
+휴대용에어펌프,K-means,42,selected,"{""n_clusters"": 10, ""init"": ""random"", ""n_init"": 1}",,0.0025998249998337997
+휴대용에어펌프,DBSCAN,42,baseline_only_no_valid_score,"{""eps"": 1.0849976666498984, ""min_samples"": 5}",5.0,0.023082197999883647
+휴대용에어펌프,GMM,42,selected,"{""n_components"": 6, ""covariance_type"": ""full"", ""reg_covar"": 1e-06}",5.0,0.045386083999801485
+헤어밴드,K-means,42,selected,"{""n_clusters"": 4, ""init"": ""random"", ""n_init"": 1}",,0.001939458999913768
+헤어밴드,DBSCAN,42,selected,"{""eps"": 0.6517569165971544, ""min_samples"": 5}",5.0,0.015498708999984956
+헤어밴드,GMM,42,selected,"{""n_components"": 6, ""covariance_type"": ""full"", ""reg_covar"": 1e-06}",5.0,0.0362000079999234

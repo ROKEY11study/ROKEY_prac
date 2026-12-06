@@ -1,0 +1,121 @@
+﻿product,role,joint,missing,invalid
+감시카메라,Training,j1,0,0
+감시카메라,Training,j2,0,0
+감시카메라,Training,j3,0,0
+감시카메라,Training,j4,0,0
+감시카메라,Training,j5,0,0
+감시카메라,Training,j6,0,0
+마우스,Training,j1,0,0
+마우스,Training,j2,0,0
+마우스,Training,j3,0,0
+마우스,Training,j4,0,0
+마우스,Training,j5,0,0
+마우스,Training,j6,0,0
+휴대용에어펌프,Training,j1,0,0
+휴대용에어펌프,Training,j2,0,0
+휴대용에어펌프,Training,j3,0,0
+휴대용에어펌프,Training,j4,0,0
+휴대용에어펌프,Training,j5,0,0
+휴대용에어펌프,Training,j6,0,0
+헤어밴드,Training,j1,0,0
+헤어밴드,Training,j2,0,0
+헤어밴드,Training,j3,0,0
+헤어밴드,Training,j4,0,0
+헤어밴드,Training,j5,0,0
+헤어밴드,Training,j6,0,0
+계란,Training,j1,0,0
+계란,Training,j2,0,0
+계란,Training,j3,0,0
+계란,Training,j4,0,0
+계란,Training,j5,0,0
+계란,Training,j6,0,0
+감시카메라,Validation tune,j1,0,0
+감시카메라,Validation tune,j2,0,0
+감시카메라,Validation tune,j3,0,0
+감시카메라,Validation tune,j4,0,0
+감시카메라,Validation tune,j5,0,0
+감시카메라,Validation tune,j6,0,0
+감시카메라,Validation check,j1,0,0
+감시카메라,Validation check,j2,0,0
+감시카메라,Validation check,j3,0,0
+감시카메라,Validation check,j4,0,0
+감시카메라,Validation check,j5,0,0
+감시카메라,Validation check,j6,0,0
+마우스,Validation tune,j1,0,0
+마우스,Validation tune,j2,0,0
+마우스,Validation tune,j3,0,0
+마우스,Validation tune,j4,0,0
+마우스,Validation tune,j5,0,0
+마우스,Validation tune,j6,0,0
+마우스,Validation check,j1,0,0
+마우스,Validation check,j2,0,0
+마우스,Validation check,j3,0,0
+마우스,Validation check,j4,0,0
+마우스,Validation check,j5,0,0
+마우스,Validation check,j6,0,0
+휴대용에어펌프,Validation tune,j1,0,0
+휴대용에어펌프,Validation tune,j2,0,0
+휴대용에어펌프,Validation tune,j3,0,0
+휴대용에어펌프,Validation tune,j4,0,0
+휴대용에어펌프,Validation tune,j5,0,0
+휴대용에어펌프,Validation tune,j6,0,0
+휴대용에어펌프,Validation check,j1,0,0
+휴대용에어펌프,Validation check,j2,0,0
+휴대용에어펌프,Validation check,j3,0,0
+휴대용에어펌프,Validation check,j4,0,0
+휴대용에어펌프,Validation check,j5,0,0
+휴대용에어펌프,Validation check,j6,0,0
+헤어밴드,Validation check,j1,0,0
+헤어밴드,Validation check,j2,0,0
+헤어밴드,Validation check,j3,0,0
+헤어밴드,Validation check,j4,0,0
+헤어밴드,Validation check,j5,0,0
+헤어밴드,Validation check,j6,0,0
+헤어밴드,Validation tune,j1,0,0
+헤어밴드,Validation tune,j2,0,0
+헤어밴드,Validation tune,j3,0,0
+헤어밴드,Validation tune,j4,0,0
+헤어밴드,Validation tune,j5,0,0
+헤어밴드,Validation tune,j6,0,0
+계란,Validation check,j1,0,0
+계란,Validation check,j2,0,0
+계란,Validation check,j3,0,0
+계란,Validation check,j4,0,0
+계란,Validation check,j5,0,0
+계란,Validation check,j6,0,0
+계란,Validation tune,j1,0,0
+계란,Validation tune,j2,0,0
+계란,Validation tune,j3,0,0
+계란,Validation tune,j4,0,0
+계란,Validation tune,j5,0,0
+계란,Validation tune,j6,0,0
+감시카메라,Test,j1,0,0
+감시카메라,Test,j2,0,0
+감시카메라,Test,j3,0,0
+감시카메라,Test,j4,0,0
+감시카메라,Test,j5,0,0
+감시카메라,Test,j6,0,0
+마우스,Test,j1,0,0
+마우스,Test,j2,0,0
+마우스,Test,j3,0,0
+마우스,Test,j4,0,0
+마우스,Test,j5,0,0
+마우스,Test,j6,0,0
+휴대용에어펌프,Test,j1,0,0
+휴대용에어펌프,Test,j2,0,0
+휴대용에어펌프,Test,j3,0,0
+휴대용에어펌프,Test,j4,0,0
+휴대용에어펌프,Test,j5,0,0
+휴대용에어펌프,Test,j6,0,0
+헤어밴드,Test,j1,0,0
+헤어밴드,Test,j2,0,0
+헤어밴드,Test,j3,0,0
+헤어밴드,Test,j4,0,0
+헤어밴드,Test,j5,0,0
+헤어밴드,Test,j6,0,0
+계란,Test,j1,0,0
+계란,Test,j2,0,0
+계란,Test,j3,0,0
+계란,Test,j4,0,0
+계란,Test,j5,0,0
+계란,Test,j6,0,0

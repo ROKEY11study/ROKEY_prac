@@ -1,0 +1,12 @@
+﻿check,max_abs_error,passed
+mean,0.0,True
+variance_ddof0,0.0,True
+std_ddof0,0.0,True
+covariance_ddof0,5.684341886080802e-14,True
+pearson,4.3298697960381105e-15,True
+scaler_mean,0.0,True
+scaler_variance_ddof0,0.0,True
+scaler_z_scores,0.0,True
+z_mean,7.997175945133776e-16,True
+z_variance,3.3306690738754696e-16,True
+z_covariance_equals_pearson,6.661338147750939e-16,True

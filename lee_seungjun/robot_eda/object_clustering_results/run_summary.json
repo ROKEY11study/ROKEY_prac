@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "dbscan_stability_seeds": [
+    43,
+    44
+  ],
+  "joint_order": [
+    "j1",
+    "j2",
+    "j3",
+    "j4",
+    "j5",
+    "j6"
+  ],
+  "joint_unit": "unverified; no conversion or wrapping",
+  "pca_tune_mse_limit": 0.05,
+  "scope": "five individual objects and the same five objects pooled",
+  "prior_test_exposure": "Original Validation, including current Test, was used in previous EDA and evaluation.",
+  "trial_count": 390,
+  "elapsed_seconds": 42.13538977799999
+}
