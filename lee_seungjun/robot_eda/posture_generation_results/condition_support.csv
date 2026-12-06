@@ -1,0 +1,31 @@
+﻿product,behavior,selection,Training_rows,Training_videos,Validation tune_rows,Validation tune_videos,Validation check_rows,Validation check_videos,Test_rows,Test_videos
+감시카메라,상품 이송,validation_w1,105,66,5,5,4,4,5,5
+감시카메라,상품 이송 실패,insufficient_training,0,0,0,0,0,0,0,0
+감시카메라,상품 파지,validation_w1,302,172,6,6,11,9,21,21
+감시카메라,상품 하역,insufficient_training,10,10,0,0,0,0,0,0
+감시카메라,이송 위치로 이동,validation_w1,298,172,12,10,8,8,22,21
+감시카메라,파지 실패,validation_w1,116,67,5,5,5,5,8,8
+마우스,상품 이송,validation_w1,85,53,8,7,3,3,5,4
+마우스,상품 이송 실패,insufficient_training,2,2,0,0,0,0,0,0
+마우스,상품 파지,fixed_one_component,263,151,3,3,10,9,15,15
+마우스,상품 하역,insufficient_training,8,8,0,0,0,0,1,1
+마우스,이송 위치로 이동,validation_w1,259,145,10,10,9,9,25,23
+마우스,파지 실패,fixed_one_component,133,79,4,3,3,3,5,5
+계란,상품 이송,validation_w1,358,251,12,12,11,11,34,30
+계란,상품 이송 실패,insufficient_training,0,0,0,0,0,0,0,0
+계란,상품 파지,validation_w1,411,226,16,16,24,22,32,32
+계란,상품 하역,validation_w1,135,127,11,11,5,5,14,14
+계란,이송 위치로 이동,validation_w1,389,221,8,8,8,8,24,21
+계란,파지 실패,fixed_one_component,157,90,5,4,4,4,12,12
+휴대용에어펌프,상품 이송,validation_w1,410,321,10,10,14,14,27,27
+휴대용에어펌프,상품 이송 실패,insufficient_training,16,16,0,0,1,1,0,0
+휴대용에어펌프,상품 파지,validation_w1,424,279,14,14,10,10,37,36
+휴대용에어펌프,상품 하역,fixed_one_component,193,193,2,2,4,4,11,11
+휴대용에어펌프,이송 위치로 이동,validation_w1,246,137,9,8,5,5,23,22
+휴대용에어펌프,파지 실패,validation_w1,175,138,9,9,11,11,11,11
+헤어밴드,상품 이송,validation_w1,306,249,6,6,7,7,23,22
+헤어밴드,상품 이송 실패,insufficient_training,0,0,0,0,0,0,0,0
+헤어밴드,상품 파지,validation_w1,466,270,15,15,15,15,25,24
+헤어밴드,상품 하역,fixed_one_component,163,163,2,2,8,8,11,11
+헤어밴드,이송 위치로 이동,validation_w1,401,231,14,14,13,13,20,18
+헤어밴드,파지 실패,validation_w1,163,88,5,5,0,0,8,8

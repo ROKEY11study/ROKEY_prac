@@ -1,0 +1,93 @@
+﻿product,behavior,method,parameter,selection,k,covariance,reg_covar
+감시카메라,상품 이송,scaled_gmm,0.75,condition_validation_tune,,,
+감시카메라,상품 이송,kde,0.2,condition_validation_tune,,,
+감시카메라,상품 이송,knn_local,8.0,condition_validation_tune,,,
+감시카메라,상품 이송,refit_gmm,,condition_validation_tune,2.0,tied,0.0001
+감시카메라,상품 파지,scaled_gmm,0.25,condition_validation_tune,,,
+감시카메라,상품 파지,kde,0.01,condition_validation_tune,,,
+감시카메라,상품 파지,knn_local,16.0,condition_validation_tune,,,
+감시카메라,상품 파지,refit_gmm,,condition_validation_tune,3.0,diag,0.0001
+감시카메라,이송 위치로 이동,scaled_gmm,1.25,condition_validation_tune,,,
+감시카메라,이송 위치로 이동,kde,0.01,condition_validation_tune,,,
+감시카메라,이송 위치로 이동,knn_local,2.0,condition_validation_tune,,,
+감시카메라,이송 위치로 이동,refit_gmm,,condition_validation_tune,3.0,full,0.0001
+감시카메라,파지 실패,scaled_gmm,0.25,condition_validation_tune,,,
+감시카메라,파지 실패,kde,0.01,condition_validation_tune,,,
+감시카메라,파지 실패,knn_local,16.0,condition_validation_tune,,,
+감시카메라,파지 실패,refit_gmm,,condition_validation_tune,4.0,full,0.0001
+마우스,상품 이송,scaled_gmm,0.75,condition_validation_tune,,,
+마우스,상품 이송,kde,0.06,condition_validation_tune,,,
+마우스,상품 이송,knn_local,8.0,condition_validation_tune,,,
+마우스,상품 이송,refit_gmm,,condition_validation_tune,4.0,tied,0.01
+마우스,상품 파지,scaled_gmm,0.5,pooled_validation_tune,,,
+마우스,상품 파지,kde,0.01,pooled_validation_tune,,,
+마우스,상품 파지,knn_local,16.0,pooled_validation_tune,,,
+마우스,상품 파지,refit_gmm,,previous_model,1.0,full,0.001
+마우스,이송 위치로 이동,scaled_gmm,0.25,condition_validation_tune,,,
+마우스,이송 위치로 이동,kde,0.01,condition_validation_tune,,,
+마우스,이송 위치로 이동,knn_local,16.0,condition_validation_tune,,,
+마우스,이송 위치로 이동,refit_gmm,,condition_validation_tune,4.0,full,0.0001
+마우스,파지 실패,scaled_gmm,0.5,pooled_validation_tune,,,
+마우스,파지 실패,kde,0.01,pooled_validation_tune,,,
+마우스,파지 실패,knn_local,16.0,pooled_validation_tune,,,
+마우스,파지 실패,refit_gmm,,previous_model,1.0,full,0.001
+계란,상품 이송,scaled_gmm,0.75,condition_validation_tune,,,
+계란,상품 이송,kde,0.01,condition_validation_tune,,,
+계란,상품 이송,knn_local,16.0,condition_validation_tune,,,
+계란,상품 이송,refit_gmm,,condition_validation_tune,2.0,full,0.001
+계란,상품 파지,scaled_gmm,1.0,condition_validation_tune,,,
+계란,상품 파지,kde,0.1,condition_validation_tune,,,
+계란,상품 파지,knn_local,8.0,condition_validation_tune,,,
+계란,상품 파지,refit_gmm,,condition_validation_tune,4.0,tied,0.0001
+계란,상품 하역,scaled_gmm,0.25,condition_validation_tune,,,
+계란,상품 하역,kde,0.01,condition_validation_tune,,,
+계란,상품 하역,knn_local,2.0,condition_validation_tune,,,
+계란,상품 하역,refit_gmm,,condition_validation_tune,4.0,diag,0.0001
+계란,이송 위치로 이동,scaled_gmm,0.5,condition_validation_tune,,,
+계란,이송 위치로 이동,kde,0.01,condition_validation_tune,,,
+계란,이송 위치로 이동,knn_local,16.0,condition_validation_tune,,,
+계란,이송 위치로 이동,refit_gmm,,condition_validation_tune,4.0,tied,0.0001
+계란,파지 실패,scaled_gmm,0.5,pooled_validation_tune,,,
+계란,파지 실패,kde,0.01,pooled_validation_tune,,,
+계란,파지 실패,knn_local,16.0,pooled_validation_tune,,,
+계란,파지 실패,refit_gmm,,previous_model,1.0,full,0.001
+휴대용에어펌프,상품 이송,scaled_gmm,0.5,condition_validation_tune,,,
+휴대용에어펌프,상품 이송,kde,0.01,condition_validation_tune,,,
+휴대용에어펌프,상품 이송,knn_local,16.0,condition_validation_tune,,,
+휴대용에어펌프,상품 이송,refit_gmm,,condition_validation_tune,3.0,full,0.001
+휴대용에어펌프,상품 파지,scaled_gmm,1.0,condition_validation_tune,,,
+휴대용에어펌프,상품 파지,kde,0.03,condition_validation_tune,,,
+휴대용에어펌프,상품 파지,knn_local,2.0,condition_validation_tune,,,
+휴대용에어펌프,상품 파지,refit_gmm,,condition_validation_tune,4.0,tied,0.001
+휴대용에어펌프,상품 하역,scaled_gmm,0.5,pooled_validation_tune,,,
+휴대용에어펌프,상품 하역,kde,0.01,pooled_validation_tune,,,
+휴대용에어펌프,상품 하역,knn_local,16.0,pooled_validation_tune,,,
+휴대용에어펌프,상품 하역,refit_gmm,,previous_model,1.0,full,0.001
+휴대용에어펌프,이송 위치로 이동,scaled_gmm,0.25,condition_validation_tune,,,
+휴대용에어펌프,이송 위치로 이동,kde,0.01,condition_validation_tune,,,
+휴대용에어펌프,이송 위치로 이동,knn_local,16.0,condition_validation_tune,,,
+휴대용에어펌프,이송 위치로 이동,refit_gmm,,condition_validation_tune,3.0,diag,0.001
+휴대용에어펌프,파지 실패,scaled_gmm,0.75,condition_validation_tune,,,
+휴대용에어펌프,파지 실패,kde,0.01,condition_validation_tune,,,
+휴대용에어펌프,파지 실패,knn_local,2.0,condition_validation_tune,,,
+휴대용에어펌프,파지 실패,refit_gmm,,condition_validation_tune,4.0,full,0.0001
+헤어밴드,상품 이송,scaled_gmm,0.75,condition_validation_tune,,,
+헤어밴드,상품 이송,kde,0.1,condition_validation_tune,,,
+헤어밴드,상품 이송,knn_local,16.0,condition_validation_tune,,,
+헤어밴드,상품 이송,refit_gmm,,condition_validation_tune,3.0,spherical,0.01
+헤어밴드,상품 파지,scaled_gmm,0.75,condition_validation_tune,,,
+헤어밴드,상품 파지,kde,0.06,condition_validation_tune,,,
+헤어밴드,상품 파지,knn_local,16.0,condition_validation_tune,,,
+헤어밴드,상품 파지,refit_gmm,,condition_validation_tune,3.0,full,0.0001
+헤어밴드,상품 하역,scaled_gmm,0.5,pooled_validation_tune,,,
+헤어밴드,상품 하역,kde,0.01,pooled_validation_tune,,,
+헤어밴드,상품 하역,knn_local,16.0,pooled_validation_tune,,,
+헤어밴드,상품 하역,refit_gmm,,previous_model,1.0,full,0.001
+헤어밴드,이송 위치로 이동,scaled_gmm,0.5,condition_validation_tune,,,
+헤어밴드,이송 위치로 이동,kde,0.01,condition_validation_tune,,,
+헤어밴드,이송 위치로 이동,knn_local,16.0,condition_validation_tune,,,
+헤어밴드,이송 위치로 이동,refit_gmm,,condition_validation_tune,2.0,diag,0.0001
+헤어밴드,파지 실패,scaled_gmm,0.25,condition_validation_tune,,,
+헤어밴드,파지 실패,kde,0.01,condition_validation_tune,,,
+헤어밴드,파지 실패,knn_local,16.0,condition_validation_tune,,,
+헤어밴드,파지 실패,refit_gmm,,condition_validation_tune,3.0,full,0.0001

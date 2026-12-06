@@ -56,4 +56,8 @@ __pycache__/
 /robot_eda/autoencoder_results/evaluation/latent_2d.png
 /robot_eda/autoencoder_results/evaluation/latent_3d.png
 /robot_eda/autoencoder_results/evaluation/latent_cluster_centers.png
+/robot_eda/**/generated_postures.csv.gz
+/robot_eda/posture_generation_results/joint_distributions.csv
+/robot_eda/posture_generation_results/correlations.csv
+/robot_eda/posture_generation_quality_results/joint_diagnostics.csv
 /robot_eda/*_rerun*/

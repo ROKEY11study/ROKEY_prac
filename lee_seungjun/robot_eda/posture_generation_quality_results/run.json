@@ -1,0 +1,23 @@
+{
+  "started_at": "2026-12-06T17:52:49.307768+09:00",
+  "seconds": 13.13967989899993,
+  "conditions": 23,
+  "generated_rows": 188416,
+  "samples_per_method_condition_seed": 512,
+  "seeds": [
+    42,
+    43
+  ],
+  "method_count": 8,
+  "validation_configurations": 1134,
+  "gmm_grid_rows": 864,
+  "benchmark_repeats": 5,
+  "resumed_evaluation": true,
+  "split_selection": "Validation tune only; Test exploratory reuse",
+  "versions": {
+    "posture_generation_results/conditional_models.joblib": "82a8072dcfab71902a893405b598c7759257514f0fb009999ed54c54764226a9",
+    "posture_generation_results/validation_grid.csv": "dcdb6434555ce0093b2bb6a09065b96cea3f892e38bb30911c3973318ba6eade",
+    "model_splits/split_manifest.csv": "a2801690c9dfc33f0af9b69954bc3f340e2cae83d9acf2078b2dee3c9c8109a1",
+    "object_clustering_results/validation_role_manifest.csv": "c01b97e911e95926fbc09b3454d1e666145623152b1124c3a272cc4339902bb9"
+  }
+}
