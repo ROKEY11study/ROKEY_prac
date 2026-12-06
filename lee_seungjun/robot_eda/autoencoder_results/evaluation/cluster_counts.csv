@@ -1,0 +1,677 @@
+﻿product,view,model,split,cluster,frames
+감시카메라,raw,K-means,Training,0,501
+감시카메라,raw,K-means,Training,1,203
+감시카메라,raw,K-means,Training,2,53
+감시카메라,raw,K-means,Training,3,74
+감시카메라,raw,K-means,Validation tune,0,19
+감시카메라,raw,K-means,Validation tune,1,4
+감시카메라,raw,K-means,Validation tune,2,2
+감시카메라,raw,K-means,Validation tune,3,3
+감시카메라,raw,K-means,Validation check,0,18
+감시카메라,raw,K-means,Validation check,1,6
+감시카메라,raw,K-means,Validation check,3,4
+감시카메라,raw,K-means,Test,0,40
+감시카메라,raw,K-means,Test,1,14
+감시카메라,raw,K-means,Test,2,1
+감시카메라,raw,K-means,Test,3,1
+감시카메라,raw,GMM,Training,0,130
+감시카메라,raw,GMM,Training,1,152
+감시카메라,raw,GMM,Training,2,296
+감시카메라,raw,GMM,Training,3,253
+감시카메라,raw,GMM,Validation tune,0,7
+감시카메라,raw,GMM,Validation tune,1,4
+감시카메라,raw,GMM,Validation tune,2,7
+감시카메라,raw,GMM,Validation tune,3,10
+감시카메라,raw,GMM,Validation check,0,6
+감시카메라,raw,GMM,Validation check,1,3
+감시카메라,raw,GMM,Validation check,2,11
+감시카메라,raw,GMM,Validation check,3,8
+감시카메라,raw,GMM,Test,0,6
+감시카메라,raw,GMM,Test,1,11
+감시카메라,raw,GMM,Test,2,23
+감시카메라,raw,GMM,Test,3,16
+감시카메라,raw,DBSCAN,Training,-1,40
+감시카메라,raw,DBSCAN,Training,0,632
+감시카메라,raw,DBSCAN,Training,1,152
+감시카메라,raw,DBSCAN,Training,2,7
+감시카메라,raw,DBSCAN,Validation tune,-1,2
+감시카메라,raw,DBSCAN,Validation tune,0,22
+감시카메라,raw,DBSCAN,Validation tune,1,4
+감시카메라,raw,DBSCAN,Validation check,-1,3
+감시카메라,raw,DBSCAN,Validation check,0,22
+감시카메라,raw,DBSCAN,Validation check,1,3
+감시카메라,raw,DBSCAN,Test,0,45
+감시카메라,raw,DBSCAN,Test,1,11
+감시카메라,pca3,K-means,Training,0,448
+감시카메라,pca3,K-means,Training,1,60
+감시카메라,pca3,K-means,Training,2,152
+감시카메라,pca3,K-means,Training,3,171
+감시카메라,pca3,K-means,Validation tune,0,18
+감시카메라,pca3,K-means,Validation tune,1,2
+감시카메라,pca3,K-means,Validation tune,2,4
+감시카메라,pca3,K-means,Validation tune,3,4
+감시카메라,pca3,K-means,Validation check,0,17
+감시카메라,pca3,K-means,Validation check,2,3
+감시카메라,pca3,K-means,Validation check,3,8
+감시카메라,pca3,K-means,Test,0,34
+감시카메라,pca3,K-means,Test,1,2
+감시카메라,pca3,K-means,Test,2,11
+감시카메라,pca3,K-means,Test,3,9
+감시카메라,pca3,GMM,Training,0,253
+감시카메라,pca3,GMM,Training,1,224
+감시카메라,pca3,GMM,Training,2,152
+감시카메라,pca3,GMM,Training,3,202
+감시카메라,pca3,GMM,Validation tune,0,11
+감시카메라,pca3,GMM,Validation tune,1,7
+감시카메라,pca3,GMM,Validation tune,2,4
+감시카메라,pca3,GMM,Validation tune,3,6
+감시카메라,pca3,GMM,Validation check,0,8
+감시카메라,pca3,GMM,Validation check,1,7
+감시카메라,pca3,GMM,Validation check,2,3
+감시카메라,pca3,GMM,Validation check,3,10
+감시카메라,pca3,GMM,Test,0,16
+감시카메라,pca3,GMM,Test,1,15
+감시카메라,pca3,GMM,Test,2,11
+감시카메라,pca3,GMM,Test,3,14
+감시카메라,pca3,DBSCAN,Training,-1,49
+감시카메라,pca3,DBSCAN,Training,0,601
+감시카메라,pca3,DBSCAN,Training,1,152
+감시카메라,pca3,DBSCAN,Training,2,9
+감시카메라,pca3,DBSCAN,Training,3,9
+감시카메라,pca3,DBSCAN,Training,4,6
+감시카메라,pca3,DBSCAN,Training,5,5
+감시카메라,pca3,DBSCAN,Validation tune,-1,3
+감시카메라,pca3,DBSCAN,Validation tune,0,21
+감시카메라,pca3,DBSCAN,Validation tune,1,4
+감시카메라,pca3,DBSCAN,Validation check,-1,3
+감시카메라,pca3,DBSCAN,Validation check,0,22
+감시카메라,pca3,DBSCAN,Validation check,1,3
+감시카메라,pca3,DBSCAN,Test,-1,2
+감시카메라,pca3,DBSCAN,Test,0,43
+감시카메라,pca3,DBSCAN,Test,1,11
+감시카메라,ae3,K-means,Training,0,507
+감시카메라,ae3,K-means,Training,1,56
+감시카메라,ae3,K-means,Training,2,107
+감시카메라,ae3,K-means,Training,3,161
+감시카메라,ae3,K-means,Validation tune,0,21
+감시카메라,ae3,K-means,Validation tune,1,2
+감시카메라,ae3,K-means,Validation tune,2,1
+감시카메라,ae3,K-means,Validation tune,3,4
+감시카메라,ae3,K-means,Validation check,0,19
+감시카메라,ae3,K-means,Validation check,2,5
+감시카메라,ae3,K-means,Validation check,3,4
+감시카메라,ae3,K-means,Test,0,37
+감시카메라,ae3,K-means,Test,1,2
+감시카메라,ae3,K-means,Test,2,6
+감시카메라,ae3,K-means,Test,3,11
+감시카메라,ae3,GMM,Training,0,257
+감시카메라,ae3,GMM,Training,1,213
+감시카메라,ae3,GMM,Training,2,209
+감시카메라,ae3,GMM,Training,3,152
+감시카메라,ae3,GMM,Validation tune,0,12
+감시카메라,ae3,GMM,Validation tune,1,4
+감시카메라,ae3,GMM,Validation tune,2,8
+감시카메라,ae3,GMM,Validation tune,3,4
+감시카메라,ae3,GMM,Validation check,0,8
+감시카메라,ae3,GMM,Validation check,1,5
+감시카메라,ae3,GMM,Validation check,2,12
+감시카메라,ae3,GMM,Validation check,3,3
+감시카메라,ae3,GMM,Test,0,17
+감시카메라,ae3,GMM,Test,1,13
+감시카메라,ae3,GMM,Test,2,15
+감시카메라,ae3,GMM,Test,3,11
+감시카메라,ae3,DBSCAN,Training,-1,48
+감시카메라,ae3,DBSCAN,Training,0,600
+감시카메라,ae3,DBSCAN,Training,1,152
+감시카메라,ae3,DBSCAN,Training,2,17
+감시카메라,ae3,DBSCAN,Training,3,9
+감시카메라,ae3,DBSCAN,Training,4,5
+감시카메라,ae3,DBSCAN,Validation tune,-1,2
+감시카메라,ae3,DBSCAN,Validation tune,0,21
+감시카메라,ae3,DBSCAN,Validation tune,1,4
+감시카메라,ae3,DBSCAN,Validation tune,2,1
+감시카메라,ae3,DBSCAN,Validation check,-1,2
+감시카메라,ae3,DBSCAN,Validation check,0,22
+감시카메라,ae3,DBSCAN,Validation check,1,3
+감시카메라,ae3,DBSCAN,Validation check,3,1
+감시카메라,ae3,DBSCAN,Test,0,43
+감시카메라,ae3,DBSCAN,Test,1,11
+감시카메라,ae3,DBSCAN,Test,2,1
+감시카메라,ae3,DBSCAN,Test,4,1
+마우스,raw,K-means,Training,0,462
+마우스,raw,K-means,Training,1,128
+마우스,raw,K-means,Training,2,24
+마우스,raw,K-means,Training,3,136
+마우스,raw,K-means,Validation tune,0,18
+마우스,raw,K-means,Validation tune,1,5
+마우스,raw,K-means,Validation tune,3,2
+마우스,raw,K-means,Validation check,0,12
+마우스,raw,K-means,Validation check,1,6
+마우스,raw,K-means,Validation check,2,1
+마우스,raw,K-means,Validation check,3,6
+마우스,raw,K-means,Test,0,21
+마우스,raw,K-means,Test,1,17
+마우스,raw,K-means,Test,2,3
+마우스,raw,K-means,Test,3,10
+마우스,raw,GMM,Training,0,292
+마우스,raw,GMM,Training,1,127
+마우스,raw,GMM,Training,2,228
+마우스,raw,GMM,Training,3,103
+마우스,raw,GMM,Validation tune,0,5
+마우스,raw,GMM,Validation tune,1,5
+마우스,raw,GMM,Validation tune,2,6
+마우스,raw,GMM,Validation tune,3,9
+마우스,raw,GMM,Validation check,0,12
+마우스,raw,GMM,Validation check,1,6
+마우스,raw,GMM,Validation check,2,4
+마우스,raw,GMM,Validation check,3,3
+마우스,raw,GMM,Test,0,19
+마우스,raw,GMM,Test,1,17
+마우스,raw,GMM,Test,2,10
+마우스,raw,GMM,Test,3,5
+마우스,raw,DBSCAN,Training,-1,48
+마우스,raw,DBSCAN,Training,0,575
+마우스,raw,DBSCAN,Training,1,127
+마우스,raw,DBSCAN,Validation tune,-1,1
+마우스,raw,DBSCAN,Validation tune,0,19
+마우스,raw,DBSCAN,Validation tune,1,5
+마우스,raw,DBSCAN,Validation check,-1,2
+마우스,raw,DBSCAN,Validation check,0,17
+마우스,raw,DBSCAN,Validation check,1,6
+마우스,raw,DBSCAN,Test,-1,3
+마우스,raw,DBSCAN,Test,0,31
+마우스,raw,DBSCAN,Test,1,17
+마우스,pca3,K-means,Training,0,28
+마우스,pca3,K-means,Training,1,432
+마우스,pca3,K-means,Training,2,162
+마우스,pca3,K-means,Training,3,128
+마우스,pca3,K-means,Validation tune,1,13
+마우스,pca3,K-means,Validation tune,2,7
+마우스,pca3,K-means,Validation tune,3,5
+마우스,pca3,K-means,Validation check,0,1
+마우스,pca3,K-means,Validation check,1,11
+마우스,pca3,K-means,Validation check,2,7
+마우스,pca3,K-means,Validation check,3,6
+마우스,pca3,K-means,Test,0,3
+마우스,pca3,K-means,Test,1,18
+마우스,pca3,K-means,Test,2,13
+마우스,pca3,K-means,Test,3,17
+마우스,pca3,GMM,Training,0,318
+마우스,pca3,GMM,Training,1,127
+마우스,pca3,GMM,Training,2,80
+마우스,pca3,GMM,Training,3,225
+마우스,pca3,GMM,Validation tune,0,14
+마우스,pca3,GMM,Validation tune,1,5
+마우스,pca3,GMM,Validation tune,2,1
+마우스,pca3,GMM,Validation tune,3,5
+마우스,pca3,GMM,Validation check,0,13
+마우스,pca3,GMM,Validation check,1,6
+마우스,pca3,GMM,Validation check,2,2
+마우스,pca3,GMM,Validation check,3,4
+마우스,pca3,GMM,Test,0,18
+마우스,pca3,GMM,Test,1,17
+마우스,pca3,GMM,Test,2,6
+마우스,pca3,GMM,Test,3,10
+마우스,pca3,DBSCAN,Training,-1,53
+마우스,pca3,DBSCAN,Training,0,570
+마우스,pca3,DBSCAN,Training,1,127
+마우스,pca3,DBSCAN,Validation tune,0,20
+마우스,pca3,DBSCAN,Validation tune,1,5
+마우스,pca3,DBSCAN,Validation check,-1,2
+마우스,pca3,DBSCAN,Validation check,0,17
+마우스,pca3,DBSCAN,Validation check,1,6
+마우스,pca3,DBSCAN,Test,-1,6
+마우스,pca3,DBSCAN,Test,0,28
+마우스,pca3,DBSCAN,Test,1,17
+마우스,ae3,K-means,Training,0,418
+마우스,ae3,K-means,Training,1,60
+마우스,ae3,K-means,Training,2,131
+마우스,ae3,K-means,Training,3,141
+마우스,ae3,K-means,Validation tune,0,17
+마우스,ae3,K-means,Validation tune,1,1
+마우스,ae3,K-means,Validation tune,2,5
+마우스,ae3,K-means,Validation tune,3,2
+마우스,ae3,K-means,Validation check,0,9
+마우스,ae3,K-means,Validation check,1,2
+마우스,ae3,K-means,Validation check,2,7
+마우스,ae3,K-means,Validation check,3,7
+마우스,ae3,K-means,Test,0,20
+마우스,ae3,K-means,Test,1,6
+마우스,ae3,K-means,Test,2,17
+마우스,ae3,K-means,Test,3,8
+마우스,ae3,GMM,Training,0,117
+마우스,ae3,GMM,Training,1,227
+마우스,ae3,GMM,Training,2,279
+마우스,ae3,GMM,Training,3,127
+마우스,ae3,GMM,Validation tune,0,2
+마우스,ae3,GMM,Validation tune,1,5
+마우스,ae3,GMM,Validation tune,2,13
+마우스,ae3,GMM,Validation tune,3,5
+마우스,ae3,GMM,Validation check,0,5
+마우스,ae3,GMM,Validation check,1,4
+마우스,ae3,GMM,Validation check,2,10
+마우스,ae3,GMM,Validation check,3,6
+마우스,ae3,GMM,Test,0,9
+마우스,ae3,GMM,Test,1,10
+마우스,ae3,GMM,Test,2,15
+마우스,ae3,GMM,Test,3,17
+마우스,ae3,DBSCAN,Training,-1,51
+마우스,ae3,DBSCAN,Training,0,548
+마우스,ae3,DBSCAN,Training,1,127
+마우스,ae3,DBSCAN,Training,2,7
+마우스,ae3,DBSCAN,Training,3,17
+마우스,ae3,DBSCAN,Validation tune,-1,1
+마우스,ae3,DBSCAN,Validation tune,0,18
+마우스,ae3,DBSCAN,Validation tune,1,5
+마우스,ae3,DBSCAN,Validation tune,3,1
+마우스,ae3,DBSCAN,Validation check,-1,3
+마우스,ae3,DBSCAN,Validation check,0,16
+마우스,ae3,DBSCAN,Validation check,1,6
+마우스,ae3,DBSCAN,Test,-1,5
+마우스,ae3,DBSCAN,Test,0,28
+마우스,ae3,DBSCAN,Test,1,17
+마우스,ae3,DBSCAN,Test,3,1
+계란,raw,K-means,Training,0,724
+계란,raw,K-means,Training,1,55
+계란,raw,K-means,Training,2,378
+계란,raw,K-means,Training,3,293
+계란,raw,K-means,Validation tune,0,29
+계란,raw,K-means,Validation tune,1,1
+계란,raw,K-means,Validation tune,2,16
+계란,raw,K-means,Validation tune,3,6
+계란,raw,K-means,Validation check,0,26
+계란,raw,K-means,Validation check,1,8
+계란,raw,K-means,Validation check,2,14
+계란,raw,K-means,Validation check,3,4
+계란,raw,K-means,Test,0,60
+계란,raw,K-means,Test,1,2
+계란,raw,K-means,Test,2,40
+계란,raw,K-means,Test,3,14
+계란,raw,GMM,Training,0,171
+계란,raw,GMM,Training,1,259
+계란,raw,GMM,Training,2,622
+계란,raw,GMM,Training,3,398
+계란,raw,GMM,Validation tune,0,6
+계란,raw,GMM,Validation tune,1,10
+계란,raw,GMM,Validation tune,2,20
+계란,raw,GMM,Validation tune,3,16
+계란,raw,GMM,Validation check,0,3
+계란,raw,GMM,Validation check,1,13
+계란,raw,GMM,Validation check,2,23
+계란,raw,GMM,Validation check,3,13
+계란,raw,GMM,Test,0,16
+계란,raw,GMM,Test,1,23
+계란,raw,GMM,Test,2,39
+계란,raw,GMM,Test,3,38
+계란,raw,DBSCAN,Training,-1,76
+계란,raw,DBSCAN,Training,0,1357
+계란,raw,DBSCAN,Training,1,5
+계란,raw,DBSCAN,Training,2,9
+계란,raw,DBSCAN,Training,3,3
+계란,raw,DBSCAN,Validation tune,-1,4
+계란,raw,DBSCAN,Validation tune,0,48
+계란,raw,DBSCAN,Validation check,-1,7
+계란,raw,DBSCAN,Validation check,0,44
+계란,raw,DBSCAN,Validation check,2,1
+계란,raw,DBSCAN,Test,-1,6
+계란,raw,DBSCAN,Test,0,110
+계란,pca3,K-means,Training,0,693
+계란,pca3,K-means,Training,1,579
+계란,pca3,K-means,Training,2,130
+계란,pca3,K-means,Training,3,48
+계란,pca3,K-means,Validation tune,0,24
+계란,pca3,K-means,Validation tune,1,26
+계란,pca3,K-means,Validation tune,2,1
+계란,pca3,K-means,Validation tune,3,1
+계란,pca3,K-means,Validation check,0,28
+계란,pca3,K-means,Validation check,1,17
+계란,pca3,K-means,Validation check,2,3
+계란,pca3,K-means,Validation check,3,4
+계란,pca3,K-means,Test,0,57
+계란,pca3,K-means,Test,1,51
+계란,pca3,K-means,Test,2,6
+계란,pca3,K-means,Test,3,2
+계란,pca3,GMM,Training,0,827
+계란,pca3,GMM,Training,1,315
+계란,pca3,GMM,Training,2,132
+계란,pca3,GMM,Training,3,176
+계란,pca3,GMM,Validation tune,0,32
+계란,pca3,GMM,Validation tune,1,11
+계란,pca3,GMM,Validation tune,2,1
+계란,pca3,GMM,Validation tune,3,8
+계란,pca3,GMM,Validation check,0,35
+계란,pca3,GMM,Validation check,1,7
+계란,pca3,GMM,Validation check,2,3
+계란,pca3,GMM,Validation check,3,7
+계란,pca3,GMM,Test,0,65
+계란,pca3,GMM,Test,1,28
+계란,pca3,GMM,Test,2,6
+계란,pca3,GMM,Test,3,17
+계란,pca3,DBSCAN,Training,-1,97
+계란,pca3,DBSCAN,Training,0,1344
+계란,pca3,DBSCAN,Training,1,5
+계란,pca3,DBSCAN,Training,2,4
+계란,pca3,DBSCAN,Validation tune,-1,7
+계란,pca3,DBSCAN,Validation tune,0,45
+계란,pca3,DBSCAN,Validation check,-1,6
+계란,pca3,DBSCAN,Validation check,0,45
+계란,pca3,DBSCAN,Validation check,1,1
+계란,pca3,DBSCAN,Test,-1,6
+계란,pca3,DBSCAN,Test,0,109
+계란,pca3,DBSCAN,Test,2,1
+계란,ae3,K-means,Training,0,225
+계란,ae3,K-means,Training,1,422
+계란,ae3,K-means,Training,2,743
+계란,ae3,K-means,Training,3,60
+계란,ae3,K-means,Validation tune,0,12
+계란,ae3,K-means,Validation tune,1,16
+계란,ae3,K-means,Validation tune,2,23
+계란,ae3,K-means,Validation tune,3,1
+계란,ae3,K-means,Validation check,0,5
+계란,ae3,K-means,Validation check,1,15
+계란,ae3,K-means,Validation check,2,24
+계란,ae3,K-means,Validation check,3,8
+계란,ae3,K-means,Test,0,12
+계란,ae3,K-means,Test,1,42
+계란,ae3,K-means,Test,2,58
+계란,ae3,K-means,Test,3,4
+계란,ae3,GMM,Training,0,505
+계란,ae3,GMM,Training,1,177
+계란,ae3,GMM,Training,2,249
+계란,ae3,GMM,Training,3,519
+계란,ae3,GMM,Validation tune,0,16
+계란,ae3,GMM,Validation tune,1,8
+계란,ae3,GMM,Validation tune,2,13
+계란,ae3,GMM,Validation tune,3,15
+계란,ae3,GMM,Validation check,0,10
+계란,ae3,GMM,Validation check,1,8
+계란,ae3,GMM,Validation check,2,13
+계란,ae3,GMM,Validation check,3,21
+계란,ae3,GMM,Test,0,37
+계란,ae3,GMM,Test,1,17
+계란,ae3,GMM,Test,2,12
+계란,ae3,GMM,Test,3,50
+계란,ae3,DBSCAN,Training,-1,96
+계란,ae3,DBSCAN,Training,0,1311
+계란,ae3,DBSCAN,Training,1,5
+계란,ae3,DBSCAN,Training,2,7
+계란,ae3,DBSCAN,Training,3,12
+계란,ae3,DBSCAN,Training,4,6
+계란,ae3,DBSCAN,Training,5,7
+계란,ae3,DBSCAN,Training,6,6
+계란,ae3,DBSCAN,Validation tune,-1,6
+계란,ae3,DBSCAN,Validation tune,0,45
+계란,ae3,DBSCAN,Validation tune,6,1
+계란,ae3,DBSCAN,Validation check,-1,6
+계란,ae3,DBSCAN,Validation check,0,44
+계란,ae3,DBSCAN,Validation check,2,1
+계란,ae3,DBSCAN,Validation check,4,1
+계란,ae3,DBSCAN,Test,-1,6
+계란,ae3,DBSCAN,Test,0,108
+계란,ae3,DBSCAN,Test,2,1
+계란,ae3,DBSCAN,Test,4,1
+휴대용에어펌프,raw,K-means,Training,0,215
+휴대용에어펌프,raw,K-means,Training,1,64
+휴대용에어펌프,raw,K-means,Training,2,504
+휴대용에어펌프,raw,K-means,Training,3,681
+휴대용에어펌프,raw,K-means,Validation tune,0,8
+휴대용에어펌프,raw,K-means,Validation tune,1,3
+휴대용에어펌프,raw,K-means,Validation tune,2,7
+휴대용에어펌프,raw,K-means,Validation tune,3,26
+휴대용에어펌프,raw,K-means,Validation check,0,6
+휴대용에어펌프,raw,K-means,Validation check,2,12
+휴대용에어펌프,raw,K-means,Validation check,3,27
+휴대용에어펌프,raw,K-means,Test,0,17
+휴대용에어펌프,raw,K-means,Test,1,4
+휴대용에어펌프,raw,K-means,Test,2,32
+휴대용에어펌프,raw,K-means,Test,3,56
+휴대용에어펌프,raw,GMM,Training,0,291
+휴대용에어펌프,raw,GMM,Training,1,707
+휴대용에어펌프,raw,GMM,Training,2,379
+휴대용에어펌프,raw,GMM,Training,3,87
+휴대용에어펌프,raw,GMM,Validation tune,0,3
+휴대용에어펌프,raw,GMM,Validation tune,1,20
+휴대용에어펌프,raw,GMM,Validation tune,2,17
+휴대용에어펌프,raw,GMM,Validation tune,3,4
+휴대용에어펌프,raw,GMM,Validation check,0,7
+휴대용에어펌프,raw,GMM,Validation check,1,18
+휴대용에어펌프,raw,GMM,Validation check,2,18
+휴대용에어펌프,raw,GMM,Validation check,3,2
+휴대용에어펌프,raw,GMM,Test,0,16
+휴대용에어펌프,raw,GMM,Test,1,55
+휴대용에어펌프,raw,GMM,Test,2,30
+휴대용에어펌프,raw,GMM,Test,3,8
+휴대용에어펌프,raw,DBSCAN,Training,-1,78
+휴대용에어펌프,raw,DBSCAN,Training,0,1356
+휴대용에어펌프,raw,DBSCAN,Training,1,19
+휴대용에어펌프,raw,DBSCAN,Training,2,6
+휴대용에어펌프,raw,DBSCAN,Training,3,5
+휴대용에어펌프,raw,DBSCAN,Validation tune,-1,3
+휴대용에어펌프,raw,DBSCAN,Validation tune,0,39
+휴대용에어펌프,raw,DBSCAN,Validation tune,2,1
+휴대용에어펌프,raw,DBSCAN,Validation tune,3,1
+휴대용에어펌프,raw,DBSCAN,Validation check,-1,1
+휴대용에어펌프,raw,DBSCAN,Validation check,0,44
+휴대용에어펌프,raw,DBSCAN,Test,-1,7
+휴대용에어펌프,raw,DBSCAN,Test,0,101
+휴대용에어펌프,raw,DBSCAN,Test,1,1
+휴대용에어펌프,pca3,K-means,Training,0,420
+휴대용에어펌프,pca3,K-means,Training,1,653
+휴대용에어펌프,pca3,K-means,Training,2,68
+휴대용에어펌프,pca3,K-means,Training,3,323
+휴대용에어펌프,pca3,K-means,Validation tune,0,7
+휴대용에어펌프,pca3,K-means,Validation tune,1,26
+휴대용에어펌프,pca3,K-means,Validation tune,2,2
+휴대용에어펌프,pca3,K-means,Validation tune,3,9
+휴대용에어펌프,pca3,K-means,Validation check,0,11
+휴대용에어펌프,pca3,K-means,Validation check,1,27
+휴대용에어펌프,pca3,K-means,Validation check,3,7
+휴대용에어펌프,pca3,K-means,Test,0,27
+휴대용에어펌프,pca3,K-means,Test,1,51
+휴대용에어펌프,pca3,K-means,Test,2,4
+휴대용에어펌프,pca3,K-means,Test,3,27
+휴대용에어펌프,pca3,GMM,Training,0,274
+휴대용에어펌프,pca3,GMM,Training,1,272
+휴대용에어펌프,pca3,GMM,Training,2,724
+휴대용에어펌프,pca3,GMM,Training,3,194
+휴대용에어펌프,pca3,GMM,Validation tune,0,2
+휴대용에어펌프,pca3,GMM,Validation tune,1,13
+휴대용에어펌프,pca3,GMM,Validation tune,2,22
+휴대용에어펌프,pca3,GMM,Validation tune,3,7
+휴대용에어펌프,pca3,GMM,Validation check,0,6
+휴대용에어펌프,pca3,GMM,Validation check,1,14
+휴대용에어펌프,pca3,GMM,Validation check,2,20
+휴대용에어펌프,pca3,GMM,Validation check,3,5
+휴대용에어펌프,pca3,GMM,Test,0,14
+휴대용에어펌프,pca3,GMM,Test,1,20
+휴대용에어펌프,pca3,GMM,Test,2,57
+휴대용에어펌프,pca3,GMM,Test,3,18
+휴대용에어펌프,pca3,DBSCAN,Training,-1,96
+휴대용에어펌프,pca3,DBSCAN,Training,0,1349
+휴대용에어펌프,pca3,DBSCAN,Training,1,8
+휴대용에어펌프,pca3,DBSCAN,Training,2,5
+휴대용에어펌프,pca3,DBSCAN,Training,3,6
+휴대용에어펌프,pca3,DBSCAN,Validation tune,-1,4
+휴대용에어펌프,pca3,DBSCAN,Validation tune,0,39
+휴대용에어펌프,pca3,DBSCAN,Validation tune,3,1
+휴대용에어펌프,pca3,DBSCAN,Validation check,-1,3
+휴대용에어펌프,pca3,DBSCAN,Validation check,0,42
+휴대용에어펌프,pca3,DBSCAN,Test,-1,7
+휴대용에어펌프,pca3,DBSCAN,Test,0,102
+휴대용에어펌프,ae3,K-means,Training,0,517
+휴대용에어펌프,ae3,K-means,Training,1,736
+휴대용에어펌프,ae3,K-means,Training,2,67
+휴대용에어펌프,ae3,K-means,Training,3,144
+휴대용에어펌프,ae3,K-means,Validation tune,0,7
+휴대용에어펌프,ae3,K-means,Validation tune,1,28
+휴대용에어펌프,ae3,K-means,Validation tune,2,3
+휴대용에어펌프,ae3,K-means,Validation tune,3,6
+휴대용에어펌프,ae3,K-means,Validation check,0,13
+휴대용에어펌프,ae3,K-means,Validation check,1,28
+휴대용에어펌프,ae3,K-means,Validation check,3,4
+휴대용에어펌프,ae3,K-means,Test,0,33
+휴대용에어펌프,ae3,K-means,Test,1,59
+휴대용에어펌프,ae3,K-means,Test,2,6
+휴대용에어펌프,ae3,K-means,Test,3,11
+휴대용에어펌프,ae3,GMM,Training,0,275
+휴대용에어펌프,ae3,GMM,Training,1,81
+휴대용에어펌프,ae3,GMM,Training,2,332
+휴대용에어펌프,ae3,GMM,Training,3,776
+휴대용에어펌프,ae3,GMM,Validation tune,0,2
+휴대용에어펌프,ae3,GMM,Validation tune,1,4
+휴대용에어펌프,ae3,GMM,Validation tune,2,15
+휴대용에어펌프,ae3,GMM,Validation tune,3,23
+휴대용에어펌프,ae3,GMM,Validation check,0,6
+휴대용에어펌프,ae3,GMM,Validation check,1,2
+휴대용에어펌프,ae3,GMM,Validation check,2,15
+휴대용에어펌프,ae3,GMM,Validation check,3,22
+휴대용에어펌프,ae3,GMM,Test,0,14
+휴대용에어펌프,ae3,GMM,Test,1,7
+휴대용에어펌프,ae3,GMM,Test,2,26
+휴대용에어펌프,ae3,GMM,Test,3,62
+휴대용에어펌프,ae3,DBSCAN,Training,-1,99
+휴대용에어펌프,ae3,DBSCAN,Training,0,1330
+휴대용에어펌프,ae3,DBSCAN,Training,1,7
+휴대용에어펌프,ae3,DBSCAN,Training,2,7
+휴대용에어펌프,ae3,DBSCAN,Training,3,11
+휴대용에어펌프,ae3,DBSCAN,Training,4,5
+휴대용에어펌프,ae3,DBSCAN,Training,5,5
+휴대용에어펌프,ae3,DBSCAN,Validation tune,-1,5
+휴대용에어펌프,ae3,DBSCAN,Validation tune,0,38
+휴대용에어펌프,ae3,DBSCAN,Validation tune,3,1
+휴대용에어펌프,ae3,DBSCAN,Validation check,-1,2
+휴대용에어펌프,ae3,DBSCAN,Validation check,0,42
+휴대용에어펌프,ae3,DBSCAN,Validation check,3,1
+휴대용에어펌프,ae3,DBSCAN,Test,-1,6
+휴대용에어펌프,ae3,DBSCAN,Test,0,100
+휴대용에어펌프,ae3,DBSCAN,Test,1,1
+휴대용에어펌프,ae3,DBSCAN,Test,3,2
+헤어밴드,raw,K-means,Training,0,785
+헤어밴드,raw,K-means,Training,1,382
+헤어밴드,raw,K-means,Training,2,286
+헤어밴드,raw,K-means,Training,3,46
+헤어밴드,raw,K-means,Validation tune,0,21
+헤어밴드,raw,K-means,Validation tune,1,8
+헤어밴드,raw,K-means,Validation tune,2,13
+헤어밴드,raw,K-means,Validation check,0,17
+헤어밴드,raw,K-means,Validation check,1,14
+헤어밴드,raw,K-means,Validation check,2,9
+헤어밴드,raw,K-means,Validation check,3,3
+헤어밴드,raw,K-means,Test,0,46
+헤어밴드,raw,K-means,Test,1,25
+헤어밴드,raw,K-means,Test,2,12
+헤어밴드,raw,K-means,Test,3,4
+헤어밴드,raw,GMM,Training,0,340
+헤어밴드,raw,GMM,Training,1,533
+헤어밴드,raw,GMM,Training,2,494
+헤어밴드,raw,GMM,Training,3,132
+헤어밴드,raw,GMM,Validation tune,0,10
+헤어밴드,raw,GMM,Validation tune,1,16
+헤어밴드,raw,GMM,Validation tune,2,9
+헤어밴드,raw,GMM,Validation tune,3,7
+헤어밴드,raw,GMM,Validation check,0,6
+헤어밴드,raw,GMM,Validation check,1,14
+헤어밴드,raw,GMM,Validation check,2,17
+헤어밴드,raw,GMM,Validation check,3,6
+헤어밴드,raw,GMM,Test,0,19
+헤어밴드,raw,GMM,Test,1,29
+헤어밴드,raw,GMM,Test,2,33
+헤어밴드,raw,GMM,Test,3,6
+헤어밴드,raw,DBSCAN,Training,-1,69
+헤어밴드,raw,DBSCAN,Training,0,1400
+헤어밴드,raw,DBSCAN,Training,1,11
+헤어밴드,raw,DBSCAN,Training,2,8
+헤어밴드,raw,DBSCAN,Training,3,5
+헤어밴드,raw,DBSCAN,Training,4,6
+헤어밴드,raw,DBSCAN,Validation tune,-1,1
+헤어밴드,raw,DBSCAN,Validation tune,0,41
+헤어밴드,raw,DBSCAN,Validation check,-1,2
+헤어밴드,raw,DBSCAN,Validation check,0,40
+헤어밴드,raw,DBSCAN,Validation check,4,1
+헤어밴드,raw,DBSCAN,Test,-1,6
+헤어밴드,raw,DBSCAN,Test,0,81
+헤어밴드,pca3,K-means,Training,0,692
+헤어밴드,pca3,K-means,Training,1,624
+헤어밴드,pca3,K-means,Training,2,138
+헤어밴드,pca3,K-means,Training,3,45
+헤어밴드,pca3,K-means,Validation tune,0,23
+헤어밴드,pca3,K-means,Validation tune,1,12
+헤어밴드,pca3,K-means,Validation tune,2,7
+헤어밴드,pca3,K-means,Validation check,0,16
+헤어밴드,pca3,K-means,Validation check,1,18
+헤어밴드,pca3,K-means,Validation check,2,6
+헤어밴드,pca3,K-means,Validation check,3,3
+헤어밴드,pca3,K-means,Test,0,41
+헤어밴드,pca3,K-means,Test,1,35
+헤어밴드,pca3,K-means,Test,2,6
+헤어밴드,pca3,K-means,Test,3,5
+헤어밴드,pca3,GMM,Training,0,236
+헤어밴드,pca3,GMM,Training,1,283
+헤어밴드,pca3,GMM,Training,2,123
+헤어밴드,pca3,GMM,Training,3,857
+헤어밴드,pca3,GMM,Validation tune,0,6
+헤어밴드,pca3,GMM,Validation tune,1,4
+헤어밴드,pca3,GMM,Validation tune,2,6
+헤어밴드,pca3,GMM,Validation tune,3,26
+헤어밴드,pca3,GMM,Validation check,0,4
+헤어밴드,pca3,GMM,Validation check,1,11
+헤어밴드,pca3,GMM,Validation check,2,4
+헤어밴드,pca3,GMM,Validation check,3,24
+헤어밴드,pca3,GMM,Test,0,14
+헤어밴드,pca3,GMM,Test,1,18
+헤어밴드,pca3,GMM,Test,2,6
+헤어밴드,pca3,GMM,Test,3,49
+헤어밴드,pca3,DBSCAN,Training,-1,98
+헤어밴드,pca3,DBSCAN,Training,0,1381
+헤어밴드,pca3,DBSCAN,Training,1,8
+헤어밴드,pca3,DBSCAN,Training,2,12
+헤어밴드,pca3,DBSCAN,Validation tune,-1,1
+헤어밴드,pca3,DBSCAN,Validation tune,0,41
+헤어밴드,pca3,DBSCAN,Validation check,-1,4
+헤어밴드,pca3,DBSCAN,Validation check,0,39
+헤어밴드,pca3,DBSCAN,Test,-1,7
+헤어밴드,pca3,DBSCAN,Test,0,80
+헤어밴드,ae3,K-means,Training,0,760
+헤어밴드,ae3,K-means,Training,1,48
+헤어밴드,ae3,K-means,Training,2,410
+헤어밴드,ae3,K-means,Training,3,281
+헤어밴드,ae3,K-means,Validation tune,0,26
+헤어밴드,ae3,K-means,Validation tune,2,9
+헤어밴드,ae3,K-means,Validation tune,3,7
+헤어밴드,ae3,K-means,Validation check,0,19
+헤어밴드,ae3,K-means,Validation check,1,3
+헤어밴드,ae3,K-means,Validation check,2,15
+헤어밴드,ae3,K-means,Validation check,3,6
+헤어밴드,ae3,K-means,Test,0,39
+헤어밴드,ae3,K-means,Test,1,4
+헤어밴드,ae3,K-means,Test,2,29
+헤어밴드,ae3,K-means,Test,3,15
+헤어밴드,ae3,GMM,Training,0,183
+헤어밴드,ae3,GMM,Training,1,123
+헤어밴드,ae3,GMM,Training,2,661
+헤어밴드,ae3,GMM,Training,3,532
+헤어밴드,ae3,GMM,Validation tune,0,2
+헤어밴드,ae3,GMM,Validation tune,1,6
+헤어밴드,ae3,GMM,Validation tune,2,23
+헤어밴드,ae3,GMM,Validation tune,3,11
+헤어밴드,ae3,GMM,Validation check,0,8
+헤어밴드,ae3,GMM,Validation check,1,4
+헤어밴드,ae3,GMM,Validation check,2,20
+헤어밴드,ae3,GMM,Validation check,3,11
+헤어밴드,ae3,GMM,Test,0,11
+헤어밴드,ae3,GMM,Test,1,6
+헤어밴드,ae3,GMM,Test,2,37
+헤어밴드,ae3,GMM,Test,3,33
+헤어밴드,ae3,DBSCAN,Training,-1,94
+헤어밴드,ae3,DBSCAN,Training,0,1371
+헤어밴드,ae3,DBSCAN,Training,1,16
+헤어밴드,ae3,DBSCAN,Training,2,7
+헤어밴드,ae3,DBSCAN,Training,3,7
+헤어밴드,ae3,DBSCAN,Training,4,4
+헤어밴드,ae3,DBSCAN,Validation tune,-1,2
+헤어밴드,ae3,DBSCAN,Validation tune,0,40
+헤어밴드,ae3,DBSCAN,Validation check,-1,3
+헤어밴드,ae3,DBSCAN,Validation check,0,40
+헤어밴드,ae3,DBSCAN,Test,-1,8
+헤어밴드,ae3,DBSCAN,Test,0,78
+헤어밴드,ae3,DBSCAN,Test,4,1

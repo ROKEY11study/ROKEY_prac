@@ -1,0 +1,41 @@
+{
+  "best_trial": 25,
+  "validation_tune_mse": 0.000623398175522617,
+  "params": {
+    "hidden_layers": 2,
+    "hidden_width": 128,
+    "latent": 5,
+    "learning_rate": 0.0066819617323560666,
+    "batch_size": 512,
+    "decay": 0.0,
+    "dropout": 0.0,
+    "activation": "ReLU",
+    "optimizer": "Adam",
+    "epochs": 30,
+    "patience": 10
+  },
+  "config": {
+    "latent": 5,
+    "hidden": [
+      128,
+      64
+    ],
+    "learning_rate": 0.0066819617323560666,
+    "batch_size": 512,
+    "decay": 0.0,
+    "dropout": 0.0,
+    "activation": "ReLU",
+    "optimizer": "Adam",
+    "epochs": 30,
+    "patience": 10
+  },
+  "budget": 30,
+  "retraining_seeds": [
+    42,
+    43
+  ],
+  "completed": 14,
+  "pruned": 16,
+  "optuna": "4.9.0",
+  "seconds": 232.07784889100003
+}

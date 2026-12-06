@@ -1,0 +1,81 @@
+﻿run,product,seed,split,rows,mse
+base_d3,감시카메라,42,Training,831,0.030860297
+base_d3,계란,42,Training,1450,0.024561152
+base_d3,마우스,42,Training,750,0.029504165
+base_d3,헤어밴드,42,Training,1499,0.023294795
+base_d3,휴대용에어펌프,42,Training,1464,0.028149318
+base_d3,감시카메라,42,Validation tune,28,0.026869625
+base_d3,계란,42,Validation tune,52,0.026014002
+base_d3,마우스,42,Validation tune,25,0.028696233
+base_d3,헤어밴드,42,Validation tune,42,0.026388569
+base_d3,휴대용에어펌프,42,Validation tune,44,0.03522627
+base_d3,감시카메라,42,Validation check,28,0.03055593
+base_d3,계란,42,Validation check,52,0.016176768
+base_d3,마우스,42,Validation check,25,0.025426121
+base_d3,헤어밴드,42,Validation check,43,0.010986905
+base_d3,휴대용에어펌프,42,Validation check,45,0.027817411
+base_d3,감시카메라,42,Test,56,0.023015874
+base_d3,계란,42,Test,116,0.0252185
+base_d3,마우스,42,Test,51,0.023876335
+base_d3,헤어밴드,42,Test,87,0.028241264
+base_d3,휴대용에어펌프,42,Test,109,0.018165534
+base_d3,감시카메라,43,Training,831,0.02190103
+base_d3,계란,43,Training,1450,0.0199167
+base_d3,마우스,43,Training,750,0.024594385
+base_d3,헤어밴드,43,Training,1499,0.018516483
+base_d3,휴대용에어펌프,43,Training,1464,0.022985032
+base_d3,감시카메라,43,Validation tune,28,0.010334537
+base_d3,계란,43,Validation tune,52,0.022774845
+base_d3,마우스,43,Validation tune,25,0.016132612
+base_d3,헤어밴드,43,Validation tune,42,0.025931489
+base_d3,휴대용에어펌프,43,Validation tune,44,0.029819466
+base_d3,감시카메라,43,Validation check,28,0.021009607
+base_d3,계란,43,Validation check,52,0.020539043
+base_d3,마우스,43,Validation check,25,0.013097179
+base_d3,헤어밴드,43,Validation check,43,0.011774409
+base_d3,휴대용에어펌프,43,Validation check,45,0.020941403
+base_d3,감시카메라,43,Test,56,0.0109724505
+base_d3,계란,43,Test,116,0.019902535
+base_d3,마우스,43,Test,51,0.017557686
+base_d3,헤어밴드,43,Test,87,0.02075407
+base_d3,휴대용에어펌프,43,Test,109,0.017565247
+object_cctv_d3,감시카메라,42,Training,831,0.051140804
+object_cctv_d3,감시카메라,42,Validation tune,28,0.038492966
+object_cctv_d3,감시카메라,42,Validation check,28,0.10993739
+object_cctv_d3,감시카메라,42,Test,56,0.05019149
+object_cctv_d3,감시카메라,43,Training,831,0.04805629
+object_cctv_d3,감시카메라,43,Validation tune,28,0.05199262
+object_cctv_d3,감시카메라,43,Validation check,28,0.07433739
+object_cctv_d3,감시카메라,43,Test,56,0.038356144
+object_mouse_d3,마우스,42,Training,750,0.049148675
+object_mouse_d3,마우스,42,Validation tune,25,0.08068195
+object_mouse_d3,마우스,42,Validation check,25,0.06710292
+object_mouse_d3,마우스,42,Test,51,0.05761354
+object_mouse_d3,마우스,43,Training,750,0.050272893
+object_mouse_d3,마우스,43,Validation tune,25,0.058211144
+object_mouse_d3,마우스,43,Validation check,25,0.07637022
+object_mouse_d3,마우스,43,Test,51,0.05359009
+object_egg_d3,계란,42,Training,1450,0.037158333
+object_egg_d3,계란,42,Validation tune,52,0.04628275
+object_egg_d3,계란,42,Validation check,52,0.03816899
+object_egg_d3,계란,42,Test,116,0.044100963
+object_egg_d3,계란,43,Training,1450,0.032844666
+object_egg_d3,계란,43,Validation tune,52,0.037463985
+object_egg_d3,계란,43,Validation check,52,0.050085727
+object_egg_d3,계란,43,Test,116,0.046163946
+object_air_pump_d3,휴대용에어펌프,42,Training,1464,0.032805353
+object_air_pump_d3,휴대용에어펌프,42,Validation tune,44,0.03367603
+object_air_pump_d3,휴대용에어펌프,42,Validation check,45,0.041223355
+object_air_pump_d3,휴대용에어펌프,42,Test,109,0.033078708
+object_air_pump_d3,휴대용에어펌프,43,Training,1464,0.029212458
+object_air_pump_d3,휴대용에어펌프,43,Validation tune,44,0.04352331
+object_air_pump_d3,휴대용에어펌프,43,Validation check,45,0.050604813
+object_air_pump_d3,휴대용에어펌프,43,Test,109,0.037113123
+object_headband_d3,헤어밴드,42,Training,1499,0.028747844
+object_headband_d3,헤어밴드,42,Validation tune,42,0.039487742
+object_headband_d3,헤어밴드,42,Validation check,43,0.01768798
+object_headband_d3,헤어밴드,42,Test,87,0.03186126
+object_headband_d3,헤어밴드,43,Training,1499,0.026988242
+object_headband_d3,헤어밴드,43,Validation tune,42,0.038375378
+object_headband_d3,헤어밴드,43,Validation check,43,0.01726371
+object_headband_d3,헤어밴드,43,Test,87,0.028848056

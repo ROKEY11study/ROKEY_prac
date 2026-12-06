@@ -1,0 +1,16 @@
+{
+  "seconds": 80.79749885399997,
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "device": "cuda:0",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "test": "exploratory reuse after model and threshold selection",
+  "validation_check": "used in prior experiments",
+  "seeds": [
+    42,
+    43
+  ],
+  "anomaly_target": "failure-labeled frame; not verified physical anomaly",
+  "latent_clustering_dimension": 3,
+  "classifier_grid": "fixed MLP; feature sets ranked on Validation tune Macro F1"
+}

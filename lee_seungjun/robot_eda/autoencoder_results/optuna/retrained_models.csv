@@ -1,0 +1,3 @@
+﻿run,file,bytes,seed,latent,selected_epoch,epochs_ran,tune_mse,training_mse,seconds,peak_cuda_mib,parameters
+optuna_selected,models/optuna_selected_s42.pt,81047,42,5,29,30,0.000623398175522617,0.0006462169627851626,14.502096832999996,29.32275390625,18955
+optuna_selected,models/optuna_selected_s43.pt,81047,43,5,13,23,0.0008133297586305351,0.0008115229596303488,11.101247800999772,29.32275390625,18955

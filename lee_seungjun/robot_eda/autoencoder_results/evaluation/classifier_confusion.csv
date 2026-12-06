@@ -1,0 +1,1153 @@
+﻿model,seed,split,actual,predicted,rows
+raw,42,Validation check,상품 이송,상품 이송,951
+raw,42,Validation check,상품 이송,상품 이송 실패,0
+raw,42,Validation check,상품 이송,상품 파지,2
+raw,42,Validation check,상품 이송,상품 하역,96
+raw,42,Validation check,상품 이송,이송 위치로 이동,116
+raw,42,Validation check,상품 이송,파지 실패,17
+raw,42,Validation check,상품 이송 실패,상품 이송,18
+raw,42,Validation check,상품 이송 실패,상품 이송 실패,0
+raw,42,Validation check,상품 이송 실패,상품 파지,0
+raw,42,Validation check,상품 이송 실패,상품 하역,3
+raw,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw,42,Validation check,상품 이송 실패,파지 실패,0
+raw,42,Validation check,상품 파지,상품 이송,28
+raw,42,Validation check,상품 파지,상품 이송 실패,0
+raw,42,Validation check,상품 파지,상품 파지,1286
+raw,42,Validation check,상품 파지,상품 하역,0
+raw,42,Validation check,상품 파지,이송 위치로 이동,188
+raw,42,Validation check,상품 파지,파지 실패,27
+raw,42,Validation check,상품 하역,상품 이송,11
+raw,42,Validation check,상품 하역,상품 이송 실패,0
+raw,42,Validation check,상품 하역,상품 파지,0
+raw,42,Validation check,상품 하역,상품 하역,378
+raw,42,Validation check,상품 하역,이송 위치로 이동,0
+raw,42,Validation check,상품 하역,파지 실패,0
+raw,42,Validation check,이송 위치로 이동,상품 이송,0
+raw,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw,42,Validation check,이송 위치로 이동,상품 파지,111
+raw,42,Validation check,이송 위치로 이동,상품 하역,0
+raw,42,Validation check,이송 위치로 이동,이송 위치로 이동,1172
+raw,42,Validation check,이송 위치로 이동,파지 실패,0
+raw,42,Validation check,파지 실패,상품 이송,0
+raw,42,Validation check,파지 실패,상품 이송 실패,0
+raw,42,Validation check,파지 실패,상품 파지,315
+raw,42,Validation check,파지 실패,상품 하역,0
+raw,42,Validation check,파지 실패,이송 위치로 이동,288
+raw,42,Validation check,파지 실패,파지 실패,30
+raw,42,Test,상품 이송,상품 이송,1937
+raw,42,Test,상품 이송,상품 이송 실패,0
+raw,42,Test,상품 이송,상품 파지,5
+raw,42,Test,상품 이송,상품 하역,151
+raw,42,Test,상품 이송,이송 위치로 이동,244
+raw,42,Test,상품 이송,파지 실패,20
+raw,42,Test,상품 이송 실패,상품 이송,34
+raw,42,Test,상품 이송 실패,상품 이송 실패,0
+raw,42,Test,상품 이송 실패,상품 파지,1
+raw,42,Test,상품 이송 실패,상품 하역,2
+raw,42,Test,상품 이송 실패,이송 위치로 이동,0
+raw,42,Test,상품 이송 실패,파지 실패,0
+raw,42,Test,상품 파지,상품 이송,30
+raw,42,Test,상품 파지,상품 이송 실패,0
+raw,42,Test,상품 파지,상품 파지,2526
+raw,42,Test,상품 파지,상품 하역,0
+raw,42,Test,상품 파지,이송 위치로 이동,391
+raw,42,Test,상품 파지,파지 실패,60
+raw,42,Test,상품 하역,상품 이송,31
+raw,42,Test,상품 하역,상품 이송 실패,0
+raw,42,Test,상품 하역,상품 파지,0
+raw,42,Test,상품 하역,상품 하역,822
+raw,42,Test,상품 하역,이송 위치로 이동,0
+raw,42,Test,상품 하역,파지 실패,0
+raw,42,Test,이송 위치로 이동,상품 이송,0
+raw,42,Test,이송 위치로 이동,상품 이송 실패,0
+raw,42,Test,이송 위치로 이동,상품 파지,225
+raw,42,Test,이송 위치로 이동,상품 하역,0
+raw,42,Test,이송 위치로 이동,이송 위치로 이동,2362
+raw,42,Test,이송 위치로 이동,파지 실패,0
+raw,42,Test,파지 실패,상품 이송,1
+raw,42,Test,파지 실패,상품 이송 실패,0
+raw,42,Test,파지 실패,상품 파지,554
+raw,42,Test,파지 실패,상품 하역,0
+raw,42,Test,파지 실패,이송 위치로 이동,609
+raw,42,Test,파지 실패,파지 실패,71
+raw,43,Validation check,상품 이송,상품 이송,925
+raw,43,Validation check,상품 이송,상품 이송 실패,0
+raw,43,Validation check,상품 이송,상품 파지,3
+raw,43,Validation check,상품 이송,상품 하역,143
+raw,43,Validation check,상품 이송,이송 위치로 이동,104
+raw,43,Validation check,상품 이송,파지 실패,7
+raw,43,Validation check,상품 이송 실패,상품 이송,17
+raw,43,Validation check,상품 이송 실패,상품 이송 실패,0
+raw,43,Validation check,상품 이송 실패,상품 파지,0
+raw,43,Validation check,상품 이송 실패,상품 하역,4
+raw,43,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw,43,Validation check,상품 이송 실패,파지 실패,0
+raw,43,Validation check,상품 파지,상품 이송,30
+raw,43,Validation check,상품 파지,상품 이송 실패,0
+raw,43,Validation check,상품 파지,상품 파지,1303
+raw,43,Validation check,상품 파지,상품 하역,0
+raw,43,Validation check,상품 파지,이송 위치로 이동,162
+raw,43,Validation check,상품 파지,파지 실패,34
+raw,43,Validation check,상품 하역,상품 이송,6
+raw,43,Validation check,상품 하역,상품 이송 실패,0
+raw,43,Validation check,상품 하역,상품 파지,0
+raw,43,Validation check,상품 하역,상품 하역,383
+raw,43,Validation check,상품 하역,이송 위치로 이동,0
+raw,43,Validation check,상품 하역,파지 실패,0
+raw,43,Validation check,이송 위치로 이동,상품 이송,0
+raw,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw,43,Validation check,이송 위치로 이동,상품 파지,119
+raw,43,Validation check,이송 위치로 이동,상품 하역,0
+raw,43,Validation check,이송 위치로 이동,이송 위치로 이동,1135
+raw,43,Validation check,이송 위치로 이동,파지 실패,29
+raw,43,Validation check,파지 실패,상품 이송,0
+raw,43,Validation check,파지 실패,상품 이송 실패,0
+raw,43,Validation check,파지 실패,상품 파지,323
+raw,43,Validation check,파지 실패,상품 하역,0
+raw,43,Validation check,파지 실패,이송 위치로 이동,268
+raw,43,Validation check,파지 실패,파지 실패,42
+raw,43,Test,상품 이송,상품 이송,1852
+raw,43,Test,상품 이송,상품 이송 실패,0
+raw,43,Test,상품 이송,상품 파지,6
+raw,43,Test,상품 이송,상품 하역,260
+raw,43,Test,상품 이송,이송 위치로 이동,214
+raw,43,Test,상품 이송,파지 실패,25
+raw,43,Test,상품 이송 실패,상품 이송,34
+raw,43,Test,상품 이송 실패,상품 이송 실패,0
+raw,43,Test,상품 이송 실패,상품 파지,1
+raw,43,Test,상품 이송 실패,상품 하역,2
+raw,43,Test,상품 이송 실패,이송 위치로 이동,0
+raw,43,Test,상품 이송 실패,파지 실패,0
+raw,43,Test,상품 파지,상품 이송,37
+raw,43,Test,상품 파지,상품 이송 실패,0
+raw,43,Test,상품 파지,상품 파지,2570
+raw,43,Test,상품 파지,상품 하역,0
+raw,43,Test,상품 파지,이송 위치로 이동,333
+raw,43,Test,상품 파지,파지 실패,67
+raw,43,Test,상품 하역,상품 이송,14
+raw,43,Test,상품 하역,상품 이송 실패,0
+raw,43,Test,상품 하역,상품 파지,0
+raw,43,Test,상품 하역,상품 하역,839
+raw,43,Test,상품 하역,이송 위치로 이동,0
+raw,43,Test,상품 하역,파지 실패,0
+raw,43,Test,이송 위치로 이동,상품 이송,0
+raw,43,Test,이송 위치로 이동,상품 이송 실패,0
+raw,43,Test,이송 위치로 이동,상품 파지,238
+raw,43,Test,이송 위치로 이동,상품 하역,0
+raw,43,Test,이송 위치로 이동,이송 위치로 이동,2288
+raw,43,Test,이송 위치로 이동,파지 실패,61
+raw,43,Test,파지 실패,상품 이송,1
+raw,43,Test,파지 실패,상품 이송 실패,0
+raw,43,Test,파지 실패,상품 파지,578
+raw,43,Test,파지 실패,상품 하역,0
+raw,43,Test,파지 실패,이송 위치로 이동,549
+raw,43,Test,파지 실패,파지 실패,107
+pca3,42,Validation check,상품 이송,상품 이송,692
+pca3,42,Validation check,상품 이송,상품 이송 실패,0
+pca3,42,Validation check,상품 이송,상품 파지,189
+pca3,42,Validation check,상품 이송,상품 하역,111
+pca3,42,Validation check,상품 이송,이송 위치로 이동,160
+pca3,42,Validation check,상품 이송,파지 실패,30
+pca3,42,Validation check,상품 이송 실패,상품 이송,13
+pca3,42,Validation check,상품 이송 실패,상품 이송 실패,0
+pca3,42,Validation check,상품 이송 실패,상품 파지,5
+pca3,42,Validation check,상품 이송 실패,상품 하역,3
+pca3,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+pca3,42,Validation check,상품 이송 실패,파지 실패,0
+pca3,42,Validation check,상품 파지,상품 이송,272
+pca3,42,Validation check,상품 파지,상품 이송 실패,0
+pca3,42,Validation check,상품 파지,상품 파지,1053
+pca3,42,Validation check,상품 파지,상품 하역,0
+pca3,42,Validation check,상품 파지,이송 위치로 이동,189
+pca3,42,Validation check,상품 파지,파지 실패,15
+pca3,42,Validation check,상품 하역,상품 이송,8
+pca3,42,Validation check,상품 하역,상품 이송 실패,0
+pca3,42,Validation check,상품 하역,상품 파지,1
+pca3,42,Validation check,상품 하역,상품 하역,380
+pca3,42,Validation check,상품 하역,이송 위치로 이동,0
+pca3,42,Validation check,상품 하역,파지 실패,0
+pca3,42,Validation check,이송 위치로 이동,상품 이송,11
+pca3,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+pca3,42,Validation check,이송 위치로 이동,상품 파지,107
+pca3,42,Validation check,이송 위치로 이동,상품 하역,0
+pca3,42,Validation check,이송 위치로 이동,이송 위치로 이동,1162
+pca3,42,Validation check,이송 위치로 이동,파지 실패,3
+pca3,42,Validation check,파지 실패,상품 이송,49
+pca3,42,Validation check,파지 실패,상품 이송 실패,0
+pca3,42,Validation check,파지 실패,상품 파지,287
+pca3,42,Validation check,파지 실패,상품 하역,0
+pca3,42,Validation check,파지 실패,이송 위치로 이동,289
+pca3,42,Validation check,파지 실패,파지 실패,8
+pca3,42,Test,상품 이송,상품 이송,1390
+pca3,42,Test,상품 이송,상품 이송 실패,0
+pca3,42,Test,상품 이송,상품 파지,381
+pca3,42,Test,상품 이송,상품 하역,200
+pca3,42,Test,상품 이송,이송 위치로 이동,348
+pca3,42,Test,상품 이송,파지 실패,38
+pca3,42,Test,상품 이송 실패,상품 이송,17
+pca3,42,Test,상품 이송 실패,상품 이송 실패,0
+pca3,42,Test,상품 이송 실패,상품 파지,17
+pca3,42,Test,상품 이송 실패,상품 하역,2
+pca3,42,Test,상품 이송 실패,이송 위치로 이동,1
+pca3,42,Test,상품 이송 실패,파지 실패,0
+pca3,42,Test,상품 파지,상품 이송,500
+pca3,42,Test,상품 파지,상품 이송 실패,0
+pca3,42,Test,상품 파지,상품 파지,2122
+pca3,42,Test,상품 파지,상품 하역,0
+pca3,42,Test,상품 파지,이송 위치로 이동,347
+pca3,42,Test,상품 파지,파지 실패,38
+pca3,42,Test,상품 하역,상품 이송,18
+pca3,42,Test,상품 하역,상품 이송 실패,0
+pca3,42,Test,상품 하역,상품 파지,2
+pca3,42,Test,상품 하역,상품 하역,833
+pca3,42,Test,상품 하역,이송 위치로 이동,0
+pca3,42,Test,상품 하역,파지 실패,0
+pca3,42,Test,이송 위치로 이동,상품 이송,34
+pca3,42,Test,이송 위치로 이동,상품 이송 실패,0
+pca3,42,Test,이송 위치로 이동,상품 파지,203
+pca3,42,Test,이송 위치로 이동,상품 하역,0
+pca3,42,Test,이송 위치로 이동,이송 위치로 이동,2336
+pca3,42,Test,이송 위치로 이동,파지 실패,14
+pca3,42,Test,파지 실패,상품 이송,97
+pca3,42,Test,파지 실패,상품 이송 실패,0
+pca3,42,Test,파지 실패,상품 파지,526
+pca3,42,Test,파지 실패,상품 하역,0
+pca3,42,Test,파지 실패,이송 위치로 이동,598
+pca3,42,Test,파지 실패,파지 실패,14
+pca3,43,Validation check,상품 이송,상품 이송,674
+pca3,43,Validation check,상품 이송,상품 이송 실패,0
+pca3,43,Validation check,상품 이송,상품 파지,216
+pca3,43,Validation check,상품 이송,상품 하역,127
+pca3,43,Validation check,상품 이송,이송 위치로 이동,60
+pca3,43,Validation check,상품 이송,파지 실패,105
+pca3,43,Validation check,상품 이송 실패,상품 이송,10
+pca3,43,Validation check,상품 이송 실패,상품 이송 실패,0
+pca3,43,Validation check,상품 이송 실패,상품 파지,7
+pca3,43,Validation check,상품 이송 실패,상품 하역,4
+pca3,43,Validation check,상품 이송 실패,이송 위치로 이동,0
+pca3,43,Validation check,상품 이송 실패,파지 실패,1
+pca3,43,Validation check,상품 파지,상품 이송,250
+pca3,43,Validation check,상품 파지,상품 이송 실패,0
+pca3,43,Validation check,상품 파지,상품 파지,1098
+pca3,43,Validation check,상품 파지,상품 하역,0
+pca3,43,Validation check,상품 파지,이송 위치로 이동,42
+pca3,43,Validation check,상품 파지,파지 실패,139
+pca3,43,Validation check,상품 하역,상품 이송,6
+pca3,43,Validation check,상품 하역,상품 이송 실패,0
+pca3,43,Validation check,상품 하역,상품 파지,1
+pca3,43,Validation check,상품 하역,상품 하역,382
+pca3,43,Validation check,상품 하역,이송 위치로 이동,0
+pca3,43,Validation check,상품 하역,파지 실패,0
+pca3,43,Validation check,이송 위치로 이동,상품 이송,11
+pca3,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+pca3,43,Validation check,이송 위치로 이동,상품 파지,113
+pca3,43,Validation check,이송 위치로 이동,상품 하역,0
+pca3,43,Validation check,이송 위치로 이동,이송 위치로 이동,870
+pca3,43,Validation check,이송 위치로 이동,파지 실패,289
+pca3,43,Validation check,파지 실패,상품 이송,41
+pca3,43,Validation check,파지 실패,상품 이송 실패,0
+pca3,43,Validation check,파지 실패,상품 파지,302
+pca3,43,Validation check,파지 실패,상품 하역,0
+pca3,43,Validation check,파지 실패,이송 위치로 이동,15
+pca3,43,Validation check,파지 실패,파지 실패,275
+pca3,43,Test,상품 이송,상품 이송,1326
+pca3,43,Test,상품 이송,상품 이송 실패,0
+pca3,43,Test,상품 이송,상품 파지,440
+pca3,43,Test,상품 이송,상품 하역,239
+pca3,43,Test,상품 이송,이송 위치로 이동,134
+pca3,43,Test,상품 이송,파지 실패,218
+pca3,43,Test,상품 이송 실패,상품 이송,17
+pca3,43,Test,상품 이송 실패,상품 이송 실패,0
+pca3,43,Test,상품 이송 실패,상품 파지,18
+pca3,43,Test,상품 이송 실패,상품 하역,2
+pca3,43,Test,상품 이송 실패,이송 위치로 이동,0
+pca3,43,Test,상품 이송 실패,파지 실패,0
+pca3,43,Test,상품 파지,상품 이송,434
+pca3,43,Test,상품 파지,상품 이송 실패,0
+pca3,43,Test,상품 파지,상품 파지,2212
+pca3,43,Test,상품 파지,상품 하역,0
+pca3,43,Test,상품 파지,이송 위치로 이동,66
+pca3,43,Test,상품 파지,파지 실패,295
+pca3,43,Test,상품 하역,상품 이송,13
+pca3,43,Test,상품 하역,상품 이송 실패,0
+pca3,43,Test,상품 하역,상품 파지,2
+pca3,43,Test,상품 하역,상품 하역,838
+pca3,43,Test,상품 하역,이송 위치로 이동,0
+pca3,43,Test,상품 하역,파지 실패,0
+pca3,43,Test,이송 위치로 이동,상품 이송,30
+pca3,43,Test,이송 위치로 이동,상품 이송 실패,0
+pca3,43,Test,이송 위치로 이동,상품 파지,221
+pca3,43,Test,이송 위치로 이동,상품 하역,0
+pca3,43,Test,이송 위치로 이동,이송 위치로 이동,1751
+pca3,43,Test,이송 위치로 이동,파지 실패,585
+pca3,43,Test,파지 실패,상품 이송,71
+pca3,43,Test,파지 실패,상품 이송 실패,0
+pca3,43,Test,파지 실패,상품 파지,561
+pca3,43,Test,파지 실패,상품 하역,0
+pca3,43,Test,파지 실패,이송 위치로 이동,42
+pca3,43,Test,파지 실패,파지 실패,561
+ae3,42,Validation check,상품 이송,상품 이송,889
+ae3,42,Validation check,상품 이송,상품 이송 실패,0
+ae3,42,Validation check,상품 이송,상품 파지,18
+ae3,42,Validation check,상품 이송,상품 하역,116
+ae3,42,Validation check,상품 이송,이송 위치로 이동,159
+ae3,42,Validation check,상품 이송,파지 실패,0
+ae3,42,Validation check,상품 이송 실패,상품 이송,17
+ae3,42,Validation check,상품 이송 실패,상품 이송 실패,0
+ae3,42,Validation check,상품 이송 실패,상품 파지,1
+ae3,42,Validation check,상품 이송 실패,상품 하역,3
+ae3,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+ae3,42,Validation check,상품 이송 실패,파지 실패,0
+ae3,42,Validation check,상품 파지,상품 이송,21
+ae3,42,Validation check,상품 파지,상품 이송 실패,0
+ae3,42,Validation check,상품 파지,상품 파지,1284
+ae3,42,Validation check,상품 파지,상품 하역,0
+ae3,42,Validation check,상품 파지,이송 위치로 이동,201
+ae3,42,Validation check,상품 파지,파지 실패,23
+ae3,42,Validation check,상품 하역,상품 이송,8
+ae3,42,Validation check,상품 하역,상품 이송 실패,0
+ae3,42,Validation check,상품 하역,상품 파지,0
+ae3,42,Validation check,상품 하역,상품 하역,381
+ae3,42,Validation check,상품 하역,이송 위치로 이동,0
+ae3,42,Validation check,상품 하역,파지 실패,0
+ae3,42,Validation check,이송 위치로 이동,상품 이송,4
+ae3,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+ae3,42,Validation check,이송 위치로 이동,상품 파지,105
+ae3,42,Validation check,이송 위치로 이동,상품 하역,0
+ae3,42,Validation check,이송 위치로 이동,이송 위치로 이동,1172
+ae3,42,Validation check,이송 위치로 이동,파지 실패,2
+ae3,42,Validation check,파지 실패,상품 이송,3
+ae3,42,Validation check,파지 실패,상품 이송 실패,0
+ae3,42,Validation check,파지 실패,상품 파지,335
+ae3,42,Validation check,파지 실패,상품 하역,0
+ae3,42,Validation check,파지 실패,이송 위치로 이동,288
+ae3,42,Validation check,파지 실패,파지 실패,7
+ae3,42,Test,상품 이송,상품 이송,1808
+ae3,42,Test,상품 이송,상품 이송 실패,0
+ae3,42,Test,상품 이송,상품 파지,47
+ae3,42,Test,상품 이송,상품 하역,199
+ae3,42,Test,상품 이송,이송 위치로 이동,300
+ae3,42,Test,상품 이송,파지 실패,3
+ae3,42,Test,상품 이송 실패,상품 이송,32
+ae3,42,Test,상품 이송 실패,상품 이송 실패,0
+ae3,42,Test,상품 이송 실패,상품 파지,2
+ae3,42,Test,상품 이송 실패,상품 하역,2
+ae3,42,Test,상품 이송 실패,이송 위치로 이동,1
+ae3,42,Test,상품 이송 실패,파지 실패,0
+ae3,42,Test,상품 파지,상품 이송,42
+ae3,42,Test,상품 파지,상품 이송 실패,0
+ae3,42,Test,상품 파지,상품 파지,2527
+ae3,42,Test,상품 파지,상품 하역,0
+ae3,42,Test,상품 파지,이송 위치로 이동,392
+ae3,42,Test,상품 파지,파지 실패,46
+ae3,42,Test,상품 하역,상품 이송,22
+ae3,42,Test,상품 하역,상품 이송 실패,0
+ae3,42,Test,상품 하역,상품 파지,0
+ae3,42,Test,상품 하역,상품 하역,831
+ae3,42,Test,상품 하역,이송 위치로 이동,0
+ae3,42,Test,상품 하역,파지 실패,0
+ae3,42,Test,이송 위치로 이동,상품 이송,7
+ae3,42,Test,이송 위치로 이동,상품 이송 실패,0
+ae3,42,Test,이송 위치로 이동,상품 파지,214
+ae3,42,Test,이송 위치로 이동,상품 하역,0
+ae3,42,Test,이송 위치로 이동,이송 위치로 이동,2358
+ae3,42,Test,이송 위치로 이동,파지 실패,8
+ae3,42,Test,파지 실패,상품 이송,5
+ae3,42,Test,파지 실패,상품 이송 실패,0
+ae3,42,Test,파지 실패,상품 파지,594
+ae3,42,Test,파지 실패,상품 하역,0
+ae3,42,Test,파지 실패,이송 위치로 이동,608
+ae3,42,Test,파지 실패,파지 실패,28
+ae3,43,Validation check,상품 이송,상품 이송,806
+ae3,43,Validation check,상품 이송,상품 이송 실패,0
+ae3,43,Validation check,상품 이송,상품 파지,38
+ae3,43,Validation check,상품 이송,상품 하역,138
+ae3,43,Validation check,상품 이송,이송 위치로 이동,191
+ae3,43,Validation check,상품 이송,파지 실패,9
+ae3,43,Validation check,상품 이송 실패,상품 이송,16
+ae3,43,Validation check,상품 이송 실패,상품 이송 실패,0
+ae3,43,Validation check,상품 이송 실패,상품 파지,1
+ae3,43,Validation check,상품 이송 실패,상품 하역,4
+ae3,43,Validation check,상품 이송 실패,이송 위치로 이동,1
+ae3,43,Validation check,상품 이송 실패,파지 실패,0
+ae3,43,Validation check,상품 파지,상품 이송,16
+ae3,43,Validation check,상품 파지,상품 이송 실패,0
+ae3,43,Validation check,상품 파지,상품 파지,1318
+ae3,43,Validation check,상품 파지,상품 하역,0
+ae3,43,Validation check,상품 파지,이송 위치로 이동,184
+ae3,43,Validation check,상품 파지,파지 실패,11
+ae3,43,Validation check,상품 하역,상품 이송,6
+ae3,43,Validation check,상품 하역,상품 이송 실패,0
+ae3,43,Validation check,상품 하역,상품 파지,0
+ae3,43,Validation check,상품 하역,상품 하역,383
+ae3,43,Validation check,상품 하역,이송 위치로 이동,0
+ae3,43,Validation check,상품 하역,파지 실패,0
+ae3,43,Validation check,이송 위치로 이동,상품 이송,9
+ae3,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+ae3,43,Validation check,이송 위치로 이동,상품 파지,110
+ae3,43,Validation check,이송 위치로 이동,상품 하역,0
+ae3,43,Validation check,이송 위치로 이동,이송 위치로 이동,1160
+ae3,43,Validation check,이송 위치로 이동,파지 실패,4
+ae3,43,Validation check,파지 실패,상품 이송,4
+ae3,43,Validation check,파지 실패,상품 이송 실패,0
+ae3,43,Validation check,파지 실패,상품 파지,337
+ae3,43,Validation check,파지 실패,상품 하역,0
+ae3,43,Validation check,파지 실패,이송 위치로 이동,284
+ae3,43,Validation check,파지 실패,파지 실패,8
+ae3,43,Test,상품 이송,상품 이송,1662
+ae3,43,Test,상품 이송,상품 이송 실패,0
+ae3,43,Test,상품 이송,상품 파지,63
+ae3,43,Test,상품 이송,상품 하역,256
+ae3,43,Test,상품 이송,이송 위치로 이동,367
+ae3,43,Test,상품 이송,파지 실패,9
+ae3,43,Test,상품 이송 실패,상품 이송,33
+ae3,43,Test,상품 이송 실패,상품 이송 실패,0
+ae3,43,Test,상품 이송 실패,상품 파지,2
+ae3,43,Test,상품 이송 실패,상품 하역,2
+ae3,43,Test,상품 이송 실패,이송 위치로 이동,0
+ae3,43,Test,상품 이송 실패,파지 실패,0
+ae3,43,Test,상품 파지,상품 이송,43
+ae3,43,Test,상품 파지,상품 이송 실패,0
+ae3,43,Test,상품 파지,상품 파지,2583
+ae3,43,Test,상품 파지,상품 하역,0
+ae3,43,Test,상품 파지,이송 위치로 이동,357
+ae3,43,Test,상품 파지,파지 실패,24
+ae3,43,Test,상품 하역,상품 이송,13
+ae3,43,Test,상품 하역,상품 이송 실패,0
+ae3,43,Test,상품 하역,상품 파지,1
+ae3,43,Test,상품 하역,상품 하역,839
+ae3,43,Test,상품 하역,이송 위치로 이동,0
+ae3,43,Test,상품 하역,파지 실패,0
+ae3,43,Test,이송 위치로 이동,상품 이송,19
+ae3,43,Test,이송 위치로 이동,상품 이송 실패,0
+ae3,43,Test,이송 위치로 이동,상품 파지,225
+ae3,43,Test,이송 위치로 이동,상품 하역,0
+ae3,43,Test,이송 위치로 이동,이송 위치로 이동,2337
+ae3,43,Test,이송 위치로 이동,파지 실패,6
+ae3,43,Test,파지 실패,상품 이송,14
+ae3,43,Test,파지 실패,상품 이송 실패,0
+ae3,43,Test,파지 실패,상품 파지,611
+ae3,43,Test,파지 실패,상품 하역,0
+ae3,43,Test,파지 실패,이송 위치로 이동,590
+ae3,43,Test,파지 실패,파지 실패,20
+raw_ae3,42,Validation check,상품 이송,상품 이송,946
+raw_ae3,42,Validation check,상품 이송,상품 이송 실패,0
+raw_ae3,42,Validation check,상품 이송,상품 파지,3
+raw_ae3,42,Validation check,상품 이송,상품 하역,103
+raw_ae3,42,Validation check,상품 이송,이송 위치로 이동,110
+raw_ae3,42,Validation check,상품 이송,파지 실패,20
+raw_ae3,42,Validation check,상품 이송 실패,상품 이송,18
+raw_ae3,42,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_ae3,42,Validation check,상품 이송 실패,상품 파지,0
+raw_ae3,42,Validation check,상품 이송 실패,상품 하역,3
+raw_ae3,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_ae3,42,Validation check,상품 이송 실패,파지 실패,0
+raw_ae3,42,Validation check,상품 파지,상품 이송,29
+raw_ae3,42,Validation check,상품 파지,상품 이송 실패,0
+raw_ae3,42,Validation check,상품 파지,상품 파지,1297
+raw_ae3,42,Validation check,상품 파지,상품 하역,0
+raw_ae3,42,Validation check,상품 파지,이송 위치로 이동,174
+raw_ae3,42,Validation check,상품 파지,파지 실패,29
+raw_ae3,42,Validation check,상품 하역,상품 이송,9
+raw_ae3,42,Validation check,상품 하역,상품 이송 실패,0
+raw_ae3,42,Validation check,상품 하역,상품 파지,0
+raw_ae3,42,Validation check,상품 하역,상품 하역,380
+raw_ae3,42,Validation check,상품 하역,이송 위치로 이동,0
+raw_ae3,42,Validation check,상품 하역,파지 실패,0
+raw_ae3,42,Validation check,이송 위치로 이동,상품 이송,0
+raw_ae3,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_ae3,42,Validation check,이송 위치로 이동,상품 파지,114
+raw_ae3,42,Validation check,이송 위치로 이동,상품 하역,0
+raw_ae3,42,Validation check,이송 위치로 이동,이송 위치로 이동,1169
+raw_ae3,42,Validation check,이송 위치로 이동,파지 실패,0
+raw_ae3,42,Validation check,파지 실패,상품 이송,0
+raw_ae3,42,Validation check,파지 실패,상품 이송 실패,0
+raw_ae3,42,Validation check,파지 실패,상품 파지,318
+raw_ae3,42,Validation check,파지 실패,상품 하역,0
+raw_ae3,42,Validation check,파지 실패,이송 위치로 이동,288
+raw_ae3,42,Validation check,파지 실패,파지 실패,27
+raw_ae3,42,Test,상품 이송,상품 이송,1910
+raw_ae3,42,Test,상품 이송,상품 이송 실패,0
+raw_ae3,42,Test,상품 이송,상품 파지,6
+raw_ae3,42,Test,상품 이송,상품 하역,179
+raw_ae3,42,Test,상품 이송,이송 위치로 이동,233
+raw_ae3,42,Test,상품 이송,파지 실패,29
+raw_ae3,42,Test,상품 이송 실패,상품 이송,34
+raw_ae3,42,Test,상품 이송 실패,상품 이송 실패,0
+raw_ae3,42,Test,상품 이송 실패,상품 파지,1
+raw_ae3,42,Test,상품 이송 실패,상품 하역,2
+raw_ae3,42,Test,상품 이송 실패,이송 위치로 이동,0
+raw_ae3,42,Test,상품 이송 실패,파지 실패,0
+raw_ae3,42,Test,상품 파지,상품 이송,32
+raw_ae3,42,Test,상품 파지,상품 이송 실패,0
+raw_ae3,42,Test,상품 파지,상품 파지,2566
+raw_ae3,42,Test,상품 파지,상품 하역,0
+raw_ae3,42,Test,상품 파지,이송 위치로 이동,363
+raw_ae3,42,Test,상품 파지,파지 실패,46
+raw_ae3,42,Test,상품 하역,상품 이송,27
+raw_ae3,42,Test,상품 하역,상품 이송 실패,0
+raw_ae3,42,Test,상품 하역,상품 파지,0
+raw_ae3,42,Test,상품 하역,상품 하역,826
+raw_ae3,42,Test,상품 하역,이송 위치로 이동,0
+raw_ae3,42,Test,상품 하역,파지 실패,0
+raw_ae3,42,Test,이송 위치로 이동,상품 이송,0
+raw_ae3,42,Test,이송 위치로 이동,상품 이송 실패,0
+raw_ae3,42,Test,이송 위치로 이동,상품 파지,231
+raw_ae3,42,Test,이송 위치로 이동,상품 하역,0
+raw_ae3,42,Test,이송 위치로 이동,이송 위치로 이동,2353
+raw_ae3,42,Test,이송 위치로 이동,파지 실패,3
+raw_ae3,42,Test,파지 실패,상품 이송,1
+raw_ae3,42,Test,파지 실패,상품 이송 실패,0
+raw_ae3,42,Test,파지 실패,상품 파지,571
+raw_ae3,42,Test,파지 실패,상품 하역,0
+raw_ae3,42,Test,파지 실패,이송 위치로 이동,606
+raw_ae3,42,Test,파지 실패,파지 실패,57
+raw_ae3,43,Validation check,상품 이송,상품 이송,916
+raw_ae3,43,Validation check,상품 이송,상품 이송 실패,0
+raw_ae3,43,Validation check,상품 이송,상품 파지,5
+raw_ae3,43,Validation check,상품 이송,상품 하역,144
+raw_ae3,43,Validation check,상품 이송,이송 위치로 이동,112
+raw_ae3,43,Validation check,상품 이송,파지 실패,5
+raw_ae3,43,Validation check,상품 이송 실패,상품 이송,17
+raw_ae3,43,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_ae3,43,Validation check,상품 이송 실패,상품 파지,0
+raw_ae3,43,Validation check,상품 이송 실패,상품 하역,4
+raw_ae3,43,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_ae3,43,Validation check,상품 이송 실패,파지 실패,0
+raw_ae3,43,Validation check,상품 파지,상품 이송,29
+raw_ae3,43,Validation check,상품 파지,상품 이송 실패,0
+raw_ae3,43,Validation check,상품 파지,상품 파지,1307
+raw_ae3,43,Validation check,상품 파지,상품 하역,0
+raw_ae3,43,Validation check,상품 파지,이송 위치로 이동,169
+raw_ae3,43,Validation check,상품 파지,파지 실패,24
+raw_ae3,43,Validation check,상품 하역,상품 이송,6
+raw_ae3,43,Validation check,상품 하역,상품 이송 실패,0
+raw_ae3,43,Validation check,상품 하역,상품 파지,0
+raw_ae3,43,Validation check,상품 하역,상품 하역,383
+raw_ae3,43,Validation check,상품 하역,이송 위치로 이동,0
+raw_ae3,43,Validation check,상품 하역,파지 실패,0
+raw_ae3,43,Validation check,이송 위치로 이동,상품 이송,0
+raw_ae3,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_ae3,43,Validation check,이송 위치로 이동,상품 파지,119
+raw_ae3,43,Validation check,이송 위치로 이동,상품 하역,0
+raw_ae3,43,Validation check,이송 위치로 이동,이송 위치로 이동,1164
+raw_ae3,43,Validation check,이송 위치로 이동,파지 실패,0
+raw_ae3,43,Validation check,파지 실패,상품 이송,0
+raw_ae3,43,Validation check,파지 실패,상품 이송 실패,0
+raw_ae3,43,Validation check,파지 실패,상품 파지,328
+raw_ae3,43,Validation check,파지 실패,상품 하역,0
+raw_ae3,43,Validation check,파지 실패,이송 위치로 이동,284
+raw_ae3,43,Validation check,파지 실패,파지 실패,21
+raw_ae3,43,Test,상품 이송,상품 이송,1841
+raw_ae3,43,Test,상품 이송,상품 이송 실패,0
+raw_ae3,43,Test,상품 이송,상품 파지,7
+raw_ae3,43,Test,상품 이송,상품 하역,259
+raw_ae3,43,Test,상품 이송,이송 위치로 이동,241
+raw_ae3,43,Test,상품 이송,파지 실패,9
+raw_ae3,43,Test,상품 이송 실패,상품 이송,34
+raw_ae3,43,Test,상품 이송 실패,상품 이송 실패,0
+raw_ae3,43,Test,상품 이송 실패,상품 파지,1
+raw_ae3,43,Test,상품 이송 실패,상품 하역,2
+raw_ae3,43,Test,상품 이송 실패,이송 위치로 이동,0
+raw_ae3,43,Test,상품 이송 실패,파지 실패,0
+raw_ae3,43,Test,상품 파지,상품 이송,33
+raw_ae3,43,Test,상품 파지,상품 이송 실패,0
+raw_ae3,43,Test,상품 파지,상품 파지,2585
+raw_ae3,43,Test,상품 파지,상품 하역,0
+raw_ae3,43,Test,상품 파지,이송 위치로 이동,353
+raw_ae3,43,Test,상품 파지,파지 실패,36
+raw_ae3,43,Test,상품 하역,상품 이송,14
+raw_ae3,43,Test,상품 하역,상품 이송 실패,0
+raw_ae3,43,Test,상품 하역,상품 파지,0
+raw_ae3,43,Test,상품 하역,상품 하역,839
+raw_ae3,43,Test,상품 하역,이송 위치로 이동,0
+raw_ae3,43,Test,상품 하역,파지 실패,0
+raw_ae3,43,Test,이송 위치로 이동,상품 이송,0
+raw_ae3,43,Test,이송 위치로 이동,상품 이송 실패,0
+raw_ae3,43,Test,이송 위치로 이동,상품 파지,242
+raw_ae3,43,Test,이송 위치로 이동,상품 하역,0
+raw_ae3,43,Test,이송 위치로 이동,이송 위치로 이동,2343
+raw_ae3,43,Test,이송 위치로 이동,파지 실패,2
+raw_ae3,43,Test,파지 실패,상품 이송,1
+raw_ae3,43,Test,파지 실패,상품 이송 실패,0
+raw_ae3,43,Test,파지 실패,상품 파지,593
+raw_ae3,43,Test,파지 실패,상품 하역,0
+raw_ae3,43,Test,파지 실패,이송 위치로 이동,599
+raw_ae3,43,Test,파지 실패,파지 실패,42
+raw_gmm,42,Validation check,상품 이송,상품 이송,984
+raw_gmm,42,Validation check,상품 이송,상품 이송 실패,0
+raw_gmm,42,Validation check,상품 이송,상품 파지,28
+raw_gmm,42,Validation check,상품 이송,상품 하역,89
+raw_gmm,42,Validation check,상품 이송,이송 위치로 이동,39
+raw_gmm,42,Validation check,상품 이송,파지 실패,42
+raw_gmm,42,Validation check,상품 이송 실패,상품 이송,18
+raw_gmm,42,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_gmm,42,Validation check,상품 이송 실패,상품 파지,0
+raw_gmm,42,Validation check,상품 이송 실패,상품 하역,3
+raw_gmm,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_gmm,42,Validation check,상품 이송 실패,파지 실패,0
+raw_gmm,42,Validation check,상품 파지,상품 이송,32
+raw_gmm,42,Validation check,상품 파지,상품 이송 실패,0
+raw_gmm,42,Validation check,상품 파지,상품 파지,1347
+raw_gmm,42,Validation check,상품 파지,상품 하역,0
+raw_gmm,42,Validation check,상품 파지,이송 위치로 이동,70
+raw_gmm,42,Validation check,상품 파지,파지 실패,80
+raw_gmm,42,Validation check,상품 하역,상품 이송,12
+raw_gmm,42,Validation check,상품 하역,상품 이송 실패,0
+raw_gmm,42,Validation check,상품 하역,상품 파지,0
+raw_gmm,42,Validation check,상품 하역,상품 하역,377
+raw_gmm,42,Validation check,상품 하역,이송 위치로 이동,0
+raw_gmm,42,Validation check,상품 하역,파지 실패,0
+raw_gmm,42,Validation check,이송 위치로 이동,상품 이송,0
+raw_gmm,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_gmm,42,Validation check,이송 위치로 이동,상품 파지,140
+raw_gmm,42,Validation check,이송 위치로 이동,상품 하역,0
+raw_gmm,42,Validation check,이송 위치로 이동,이송 위치로 이동,1029
+raw_gmm,42,Validation check,이송 위치로 이동,파지 실패,114
+raw_gmm,42,Validation check,파지 실패,상품 이송,4
+raw_gmm,42,Validation check,파지 실패,상품 이송 실패,0
+raw_gmm,42,Validation check,파지 실패,상품 파지,343
+raw_gmm,42,Validation check,파지 실패,상품 하역,0
+raw_gmm,42,Validation check,파지 실패,이송 위치로 이동,104
+raw_gmm,42,Validation check,파지 실패,파지 실패,182
+raw_gmm,42,Test,상품 이송,상품 이송,1984
+raw_gmm,42,Test,상품 이송,상품 이송 실패,0
+raw_gmm,42,Test,상품 이송,상품 파지,47
+raw_gmm,42,Test,상품 이송,상품 하역,136
+raw_gmm,42,Test,상품 이송,이송 위치로 이동,82
+raw_gmm,42,Test,상품 이송,파지 실패,108
+raw_gmm,42,Test,상품 이송 실패,상품 이송,36
+raw_gmm,42,Test,상품 이송 실패,상품 이송 실패,0
+raw_gmm,42,Test,상품 이송 실패,상품 파지,0
+raw_gmm,42,Test,상품 이송 실패,상품 하역,1
+raw_gmm,42,Test,상품 이송 실패,이송 위치로 이동,0
+raw_gmm,42,Test,상품 이송 실패,파지 실패,0
+raw_gmm,42,Test,상품 파지,상품 이송,41
+raw_gmm,42,Test,상품 파지,상품 이송 실패,0
+raw_gmm,42,Test,상품 파지,상품 파지,2655
+raw_gmm,42,Test,상품 파지,상품 하역,0
+raw_gmm,42,Test,상품 파지,이송 위치로 이동,167
+raw_gmm,42,Test,상품 파지,파지 실패,144
+raw_gmm,42,Test,상품 하역,상품 이송,38
+raw_gmm,42,Test,상품 하역,상품 이송 실패,0
+raw_gmm,42,Test,상품 하역,상품 파지,0
+raw_gmm,42,Test,상품 하역,상품 하역,815
+raw_gmm,42,Test,상품 하역,이송 위치로 이동,0
+raw_gmm,42,Test,상품 하역,파지 실패,0
+raw_gmm,42,Test,이송 위치로 이동,상품 이송,1
+raw_gmm,42,Test,이송 위치로 이동,상품 이송 실패,0
+raw_gmm,42,Test,이송 위치로 이동,상품 파지,278
+raw_gmm,42,Test,이송 위치로 이동,상품 하역,0
+raw_gmm,42,Test,이송 위치로 이동,이송 위치로 이동,2081
+raw_gmm,42,Test,이송 위치로 이동,파지 실패,227
+raw_gmm,42,Test,파지 실패,상품 이송,3
+raw_gmm,42,Test,파지 실패,상품 이송 실패,0
+raw_gmm,42,Test,파지 실패,상품 파지,635
+raw_gmm,42,Test,파지 실패,상품 하역,0
+raw_gmm,42,Test,파지 실패,이송 위치로 이동,217
+raw_gmm,42,Test,파지 실패,파지 실패,380
+raw_gmm,43,Validation check,상품 이송,상품 이송,991
+raw_gmm,43,Validation check,상품 이송,상품 이송 실패,0
+raw_gmm,43,Validation check,상품 이송,상품 파지,22
+raw_gmm,43,Validation check,상품 이송,상품 하역,88
+raw_gmm,43,Validation check,상품 이송,이송 위치로 이동,44
+raw_gmm,43,Validation check,상품 이송,파지 실패,37
+raw_gmm,43,Validation check,상품 이송 실패,상품 이송,18
+raw_gmm,43,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_gmm,43,Validation check,상품 이송 실패,상품 파지,0
+raw_gmm,43,Validation check,상품 이송 실패,상품 하역,3
+raw_gmm,43,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_gmm,43,Validation check,상품 이송 실패,파지 실패,0
+raw_gmm,43,Validation check,상품 파지,상품 이송,35
+raw_gmm,43,Validation check,상품 파지,상품 이송 실패,0
+raw_gmm,43,Validation check,상품 파지,상품 파지,1343
+raw_gmm,43,Validation check,상품 파지,상품 하역,0
+raw_gmm,43,Validation check,상품 파지,이송 위치로 이동,79
+raw_gmm,43,Validation check,상품 파지,파지 실패,72
+raw_gmm,43,Validation check,상품 하역,상품 이송,12
+raw_gmm,43,Validation check,상품 하역,상품 이송 실패,0
+raw_gmm,43,Validation check,상품 하역,상품 파지,0
+raw_gmm,43,Validation check,상품 하역,상품 하역,377
+raw_gmm,43,Validation check,상품 하역,이송 위치로 이동,0
+raw_gmm,43,Validation check,상품 하역,파지 실패,0
+raw_gmm,43,Validation check,이송 위치로 이동,상품 이송,0
+raw_gmm,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_gmm,43,Validation check,이송 위치로 이동,상품 파지,140
+raw_gmm,43,Validation check,이송 위치로 이동,상품 하역,0
+raw_gmm,43,Validation check,이송 위치로 이동,이송 위치로 이동,1043
+raw_gmm,43,Validation check,이송 위치로 이동,파지 실패,100
+raw_gmm,43,Validation check,파지 실패,상품 이송,5
+raw_gmm,43,Validation check,파지 실패,상품 이송 실패,0
+raw_gmm,43,Validation check,파지 실패,상품 파지,347
+raw_gmm,43,Validation check,파지 실패,상품 하역,0
+raw_gmm,43,Validation check,파지 실패,이송 위치로 이동,116
+raw_gmm,43,Validation check,파지 실패,파지 실패,165
+raw_gmm,43,Test,상품 이송,상품 이송,1989
+raw_gmm,43,Test,상품 이송,상품 이송 실패,0
+raw_gmm,43,Test,상품 이송,상품 파지,43
+raw_gmm,43,Test,상품 이송,상품 하역,135
+raw_gmm,43,Test,상품 이송,이송 위치로 이동,95
+raw_gmm,43,Test,상품 이송,파지 실패,95
+raw_gmm,43,Test,상품 이송 실패,상품 이송,36
+raw_gmm,43,Test,상품 이송 실패,상품 이송 실패,0
+raw_gmm,43,Test,상품 이송 실패,상품 파지,0
+raw_gmm,43,Test,상품 이송 실패,상품 하역,1
+raw_gmm,43,Test,상품 이송 실패,이송 위치로 이동,0
+raw_gmm,43,Test,상품 이송 실패,파지 실패,0
+raw_gmm,43,Test,상품 파지,상품 이송,46
+raw_gmm,43,Test,상품 파지,상품 이송 실패,0
+raw_gmm,43,Test,상품 파지,상품 파지,2648
+raw_gmm,43,Test,상품 파지,상품 하역,0
+raw_gmm,43,Test,상품 파지,이송 위치로 이동,182
+raw_gmm,43,Test,상품 파지,파지 실패,131
+raw_gmm,43,Test,상품 하역,상품 이송,38
+raw_gmm,43,Test,상품 하역,상품 이송 실패,0
+raw_gmm,43,Test,상품 하역,상품 파지,0
+raw_gmm,43,Test,상품 하역,상품 하역,815
+raw_gmm,43,Test,상품 하역,이송 위치로 이동,0
+raw_gmm,43,Test,상품 하역,파지 실패,0
+raw_gmm,43,Test,이송 위치로 이동,상품 이송,1
+raw_gmm,43,Test,이송 위치로 이동,상품 이송 실패,0
+raw_gmm,43,Test,이송 위치로 이동,상품 파지,278
+raw_gmm,43,Test,이송 위치로 이동,상품 하역,0
+raw_gmm,43,Test,이송 위치로 이동,이송 위치로 이동,2096
+raw_gmm,43,Test,이송 위치로 이동,파지 실패,212
+raw_gmm,43,Test,파지 실패,상품 이송,3
+raw_gmm,43,Test,파지 실패,상품 이송 실패,0
+raw_gmm,43,Test,파지 실패,상품 파지,632
+raw_gmm,43,Test,파지 실패,상품 하역,0
+raw_gmm,43,Test,파지 실패,이송 위치로 이동,237
+raw_gmm,43,Test,파지 실패,파지 실패,363
+raw_gmm_ae3,42,Validation check,상품 이송,상품 이송,990
+raw_gmm_ae3,42,Validation check,상품 이송,상품 이송 실패,0
+raw_gmm_ae3,42,Validation check,상품 이송,상품 파지,26
+raw_gmm_ae3,42,Validation check,상품 이송,상품 하역,84
+raw_gmm_ae3,42,Validation check,상품 이송,이송 위치로 이동,40
+raw_gmm_ae3,42,Validation check,상품 이송,파지 실패,42
+raw_gmm_ae3,42,Validation check,상품 이송 실패,상품 이송,18
+raw_gmm_ae3,42,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_gmm_ae3,42,Validation check,상품 이송 실패,상품 파지,0
+raw_gmm_ae3,42,Validation check,상품 이송 실패,상품 하역,3
+raw_gmm_ae3,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_gmm_ae3,42,Validation check,상품 이송 실패,파지 실패,0
+raw_gmm_ae3,42,Validation check,상품 파지,상품 이송,31
+raw_gmm_ae3,42,Validation check,상품 파지,상품 이송 실패,0
+raw_gmm_ae3,42,Validation check,상품 파지,상품 파지,1338
+raw_gmm_ae3,42,Validation check,상품 파지,상품 하역,0
+raw_gmm_ae3,42,Validation check,상품 파지,이송 위치로 이동,68
+raw_gmm_ae3,42,Validation check,상품 파지,파지 실패,92
+raw_gmm_ae3,42,Validation check,상품 하역,상품 이송,12
+raw_gmm_ae3,42,Validation check,상품 하역,상품 이송 실패,0
+raw_gmm_ae3,42,Validation check,상품 하역,상품 파지,0
+raw_gmm_ae3,42,Validation check,상품 하역,상품 하역,377
+raw_gmm_ae3,42,Validation check,상품 하역,이송 위치로 이동,0
+raw_gmm_ae3,42,Validation check,상품 하역,파지 실패,0
+raw_gmm_ae3,42,Validation check,이송 위치로 이동,상품 이송,0
+raw_gmm_ae3,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_gmm_ae3,42,Validation check,이송 위치로 이동,상품 파지,140
+raw_gmm_ae3,42,Validation check,이송 위치로 이동,상품 하역,0
+raw_gmm_ae3,42,Validation check,이송 위치로 이동,이송 위치로 이동,1013
+raw_gmm_ae3,42,Validation check,이송 위치로 이동,파지 실패,130
+raw_gmm_ae3,42,Validation check,파지 실패,상품 이송,2
+raw_gmm_ae3,42,Validation check,파지 실패,상품 이송 실패,0
+raw_gmm_ae3,42,Validation check,파지 실패,상품 파지,336
+raw_gmm_ae3,42,Validation check,파지 실패,상품 하역,0
+raw_gmm_ae3,42,Validation check,파지 실패,이송 위치로 이동,91
+raw_gmm_ae3,42,Validation check,파지 실패,파지 실패,204
+raw_gmm_ae3,42,Test,상품 이송,상품 이송,1988
+raw_gmm_ae3,42,Test,상품 이송,상품 이송 실패,0
+raw_gmm_ae3,42,Test,상품 이송,상품 파지,47
+raw_gmm_ae3,42,Test,상품 이송,상품 하역,132
+raw_gmm_ae3,42,Test,상품 이송,이송 위치로 이동,90
+raw_gmm_ae3,42,Test,상품 이송,파지 실패,100
+raw_gmm_ae3,42,Test,상품 이송 실패,상품 이송,35
+raw_gmm_ae3,42,Test,상품 이송 실패,상품 이송 실패,0
+raw_gmm_ae3,42,Test,상품 이송 실패,상품 파지,1
+raw_gmm_ae3,42,Test,상품 이송 실패,상품 하역,1
+raw_gmm_ae3,42,Test,상품 이송 실패,이송 위치로 이동,0
+raw_gmm_ae3,42,Test,상품 이송 실패,파지 실패,0
+raw_gmm_ae3,42,Test,상품 파지,상품 이송,45
+raw_gmm_ae3,42,Test,상품 파지,상품 이송 실패,0
+raw_gmm_ae3,42,Test,상품 파지,상품 파지,2638
+raw_gmm_ae3,42,Test,상품 파지,상품 하역,0
+raw_gmm_ae3,42,Test,상품 파지,이송 위치로 이동,150
+raw_gmm_ae3,42,Test,상품 파지,파지 실패,174
+raw_gmm_ae3,42,Test,상품 하역,상품 이송,38
+raw_gmm_ae3,42,Test,상품 하역,상품 이송 실패,0
+raw_gmm_ae3,42,Test,상품 하역,상품 파지,0
+raw_gmm_ae3,42,Test,상품 하역,상품 하역,815
+raw_gmm_ae3,42,Test,상품 하역,이송 위치로 이동,0
+raw_gmm_ae3,42,Test,상품 하역,파지 실패,0
+raw_gmm_ae3,42,Test,이송 위치로 이동,상품 이송,1
+raw_gmm_ae3,42,Test,이송 위치로 이동,상품 이송 실패,0
+raw_gmm_ae3,42,Test,이송 위치로 이동,상품 파지,279
+raw_gmm_ae3,42,Test,이송 위치로 이동,상품 하역,0
+raw_gmm_ae3,42,Test,이송 위치로 이동,이송 위치로 이동,2033
+raw_gmm_ae3,42,Test,이송 위치로 이동,파지 실패,274
+raw_gmm_ae3,42,Test,파지 실패,상품 이송,2
+raw_gmm_ae3,42,Test,파지 실패,상품 이송 실패,0
+raw_gmm_ae3,42,Test,파지 실패,상품 파지,620
+raw_gmm_ae3,42,Test,파지 실패,상품 하역,0
+raw_gmm_ae3,42,Test,파지 실패,이송 위치로 이동,196
+raw_gmm_ae3,42,Test,파지 실패,파지 실패,417
+raw_gmm_ae3,43,Validation check,상품 이송,상품 이송,991
+raw_gmm_ae3,43,Validation check,상품 이송,상품 이송 실패,0
+raw_gmm_ae3,43,Validation check,상품 이송,상품 파지,23
+raw_gmm_ae3,43,Validation check,상품 이송,상품 하역,87
+raw_gmm_ae3,43,Validation check,상품 이송,이송 위치로 이동,44
+raw_gmm_ae3,43,Validation check,상품 이송,파지 실패,37
+raw_gmm_ae3,43,Validation check,상품 이송 실패,상품 이송,18
+raw_gmm_ae3,43,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_gmm_ae3,43,Validation check,상품 이송 실패,상품 파지,0
+raw_gmm_ae3,43,Validation check,상품 이송 실패,상품 하역,3
+raw_gmm_ae3,43,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_gmm_ae3,43,Validation check,상품 이송 실패,파지 실패,0
+raw_gmm_ae3,43,Validation check,상품 파지,상품 이송,34
+raw_gmm_ae3,43,Validation check,상품 파지,상품 이송 실패,0
+raw_gmm_ae3,43,Validation check,상품 파지,상품 파지,1345
+raw_gmm_ae3,43,Validation check,상품 파지,상품 하역,0
+raw_gmm_ae3,43,Validation check,상품 파지,이송 위치로 이동,82
+raw_gmm_ae3,43,Validation check,상품 파지,파지 실패,68
+raw_gmm_ae3,43,Validation check,상품 하역,상품 이송,12
+raw_gmm_ae3,43,Validation check,상품 하역,상품 이송 실패,0
+raw_gmm_ae3,43,Validation check,상품 하역,상품 파지,0
+raw_gmm_ae3,43,Validation check,상품 하역,상품 하역,377
+raw_gmm_ae3,43,Validation check,상품 하역,이송 위치로 이동,0
+raw_gmm_ae3,43,Validation check,상품 하역,파지 실패,0
+raw_gmm_ae3,43,Validation check,이송 위치로 이동,상품 이송,0
+raw_gmm_ae3,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_gmm_ae3,43,Validation check,이송 위치로 이동,상품 파지,140
+raw_gmm_ae3,43,Validation check,이송 위치로 이동,상품 하역,0
+raw_gmm_ae3,43,Validation check,이송 위치로 이동,이송 위치로 이동,1045
+raw_gmm_ae3,43,Validation check,이송 위치로 이동,파지 실패,98
+raw_gmm_ae3,43,Validation check,파지 실패,상품 이송,4
+raw_gmm_ae3,43,Validation check,파지 실패,상품 이송 실패,0
+raw_gmm_ae3,43,Validation check,파지 실패,상품 파지,345
+raw_gmm_ae3,43,Validation check,파지 실패,상품 하역,0
+raw_gmm_ae3,43,Validation check,파지 실패,이송 위치로 이동,121
+raw_gmm_ae3,43,Validation check,파지 실패,파지 실패,163
+raw_gmm_ae3,43,Test,상품 이송,상품 이송,1993
+raw_gmm_ae3,43,Test,상품 이송,상품 이송 실패,0
+raw_gmm_ae3,43,Test,상품 이송,상품 파지,41
+raw_gmm_ae3,43,Test,상품 이송,상품 하역,134
+raw_gmm_ae3,43,Test,상품 이송,이송 위치로 이동,96
+raw_gmm_ae3,43,Test,상품 이송,파지 실패,93
+raw_gmm_ae3,43,Test,상품 이송 실패,상품 이송,35
+raw_gmm_ae3,43,Test,상품 이송 실패,상품 이송 실패,0
+raw_gmm_ae3,43,Test,상품 이송 실패,상품 파지,1
+raw_gmm_ae3,43,Test,상품 이송 실패,상품 하역,1
+raw_gmm_ae3,43,Test,상품 이송 실패,이송 위치로 이동,0
+raw_gmm_ae3,43,Test,상품 이송 실패,파지 실패,0
+raw_gmm_ae3,43,Test,상품 파지,상품 이송,44
+raw_gmm_ae3,43,Test,상품 파지,상품 이송 실패,0
+raw_gmm_ae3,43,Test,상품 파지,상품 파지,2652
+raw_gmm_ae3,43,Test,상품 파지,상품 하역,0
+raw_gmm_ae3,43,Test,상품 파지,이송 위치로 이동,181
+raw_gmm_ae3,43,Test,상품 파지,파지 실패,130
+raw_gmm_ae3,43,Test,상품 하역,상품 이송,38
+raw_gmm_ae3,43,Test,상품 하역,상품 이송 실패,0
+raw_gmm_ae3,43,Test,상품 하역,상품 파지,0
+raw_gmm_ae3,43,Test,상품 하역,상품 하역,815
+raw_gmm_ae3,43,Test,상품 하역,이송 위치로 이동,0
+raw_gmm_ae3,43,Test,상품 하역,파지 실패,0
+raw_gmm_ae3,43,Test,이송 위치로 이동,상품 이송,1
+raw_gmm_ae3,43,Test,이송 위치로 이동,상품 이송 실패,0
+raw_gmm_ae3,43,Test,이송 위치로 이동,상품 파지,278
+raw_gmm_ae3,43,Test,이송 위치로 이동,상품 하역,0
+raw_gmm_ae3,43,Test,이송 위치로 이동,이송 위치로 이동,2103
+raw_gmm_ae3,43,Test,이송 위치로 이동,파지 실패,205
+raw_gmm_ae3,43,Test,파지 실패,상품 이송,3
+raw_gmm_ae3,43,Test,파지 실패,상품 이송 실패,0
+raw_gmm_ae3,43,Test,파지 실패,상품 파지,628
+raw_gmm_ae3,43,Test,파지 실패,상품 하역,0
+raw_gmm_ae3,43,Test,파지 실패,이송 위치로 이동,246
+raw_gmm_ae3,43,Test,파지 실패,파지 실패,358
+raw_optuna,42,Validation check,상품 이송,상품 이송,970
+raw_optuna,42,Validation check,상품 이송,상품 이송 실패,0
+raw_optuna,42,Validation check,상품 이송,상품 파지,3
+raw_optuna,42,Validation check,상품 이송,상품 하역,87
+raw_optuna,42,Validation check,상품 이송,이송 위치로 이동,107
+raw_optuna,42,Validation check,상품 이송,파지 실패,15
+raw_optuna,42,Validation check,상품 이송 실패,상품 이송,18
+raw_optuna,42,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_optuna,42,Validation check,상품 이송 실패,상품 파지,0
+raw_optuna,42,Validation check,상품 이송 실패,상품 하역,3
+raw_optuna,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_optuna,42,Validation check,상품 이송 실패,파지 실패,0
+raw_optuna,42,Validation check,상품 파지,상품 이송,30
+raw_optuna,42,Validation check,상품 파지,상품 이송 실패,0
+raw_optuna,42,Validation check,상품 파지,상품 파지,1298
+raw_optuna,42,Validation check,상품 파지,상품 하역,0
+raw_optuna,42,Validation check,상품 파지,이송 위치로 이동,174
+raw_optuna,42,Validation check,상품 파지,파지 실패,27
+raw_optuna,42,Validation check,상품 하역,상품 이송,34
+raw_optuna,42,Validation check,상품 하역,상품 이송 실패,0
+raw_optuna,42,Validation check,상품 하역,상품 파지,0
+raw_optuna,42,Validation check,상품 하역,상품 하역,355
+raw_optuna,42,Validation check,상품 하역,이송 위치로 이동,0
+raw_optuna,42,Validation check,상품 하역,파지 실패,0
+raw_optuna,42,Validation check,이송 위치로 이동,상품 이송,0
+raw_optuna,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_optuna,42,Validation check,이송 위치로 이동,상품 파지,119
+raw_optuna,42,Validation check,이송 위치로 이동,상품 하역,0
+raw_optuna,42,Validation check,이송 위치로 이동,이송 위치로 이동,1164
+raw_optuna,42,Validation check,이송 위치로 이동,파지 실패,0
+raw_optuna,42,Validation check,파지 실패,상품 이송,0
+raw_optuna,42,Validation check,파지 실패,상품 이송 실패,0
+raw_optuna,42,Validation check,파지 실패,상품 파지,324
+raw_optuna,42,Validation check,파지 실패,상품 하역,0
+raw_optuna,42,Validation check,파지 실패,이송 위치로 이동,287
+raw_optuna,42,Validation check,파지 실패,파지 실패,22
+raw_optuna,42,Test,상품 이송,상품 이송,1966
+raw_optuna,42,Test,상품 이송,상품 이송 실패,0
+raw_optuna,42,Test,상품 이송,상품 파지,3
+raw_optuna,42,Test,상품 이송,상품 하역,130
+raw_optuna,42,Test,상품 이송,이송 위치로 이동,239
+raw_optuna,42,Test,상품 이송,파지 실패,19
+raw_optuna,42,Test,상품 이송 실패,상품 이송,34
+raw_optuna,42,Test,상품 이송 실패,상품 이송 실패,0
+raw_optuna,42,Test,상품 이송 실패,상품 파지,1
+raw_optuna,42,Test,상품 이송 실패,상품 하역,2
+raw_optuna,42,Test,상품 이송 실패,이송 위치로 이동,0
+raw_optuna,42,Test,상품 이송 실패,파지 실패,0
+raw_optuna,42,Test,상품 파지,상품 이송,35
+raw_optuna,42,Test,상품 파지,상품 이송 실패,0
+raw_optuna,42,Test,상품 파지,상품 파지,2574
+raw_optuna,42,Test,상품 파지,상품 하역,0
+raw_optuna,42,Test,상품 파지,이송 위치로 이동,361
+raw_optuna,42,Test,상품 파지,파지 실패,37
+raw_optuna,42,Test,상품 하역,상품 이송,88
+raw_optuna,42,Test,상품 하역,상품 이송 실패,0
+raw_optuna,42,Test,상품 하역,상품 파지,0
+raw_optuna,42,Test,상품 하역,상품 하역,765
+raw_optuna,42,Test,상품 하역,이송 위치로 이동,0
+raw_optuna,42,Test,상품 하역,파지 실패,0
+raw_optuna,42,Test,이송 위치로 이동,상품 이송,0
+raw_optuna,42,Test,이송 위치로 이동,상품 이송 실패,0
+raw_optuna,42,Test,이송 위치로 이동,상품 파지,233
+raw_optuna,42,Test,이송 위치로 이동,상품 하역,0
+raw_optuna,42,Test,이송 위치로 이동,이송 위치로 이동,2352
+raw_optuna,42,Test,이송 위치로 이동,파지 실패,2
+raw_optuna,42,Test,파지 실패,상품 이송,1
+raw_optuna,42,Test,파지 실패,상품 이송 실패,0
+raw_optuna,42,Test,파지 실패,상품 파지,580
+raw_optuna,42,Test,파지 실패,상품 하역,0
+raw_optuna,42,Test,파지 실패,이송 위치로 이동,603
+raw_optuna,42,Test,파지 실패,파지 실패,51
+raw_optuna,43,Validation check,상품 이송,상품 이송,944
+raw_optuna,43,Validation check,상품 이송,상품 이송 실패,0
+raw_optuna,43,Validation check,상품 이송,상품 파지,4
+raw_optuna,43,Validation check,상품 이송,상품 하역,127
+raw_optuna,43,Validation check,상품 이송,이송 위치로 이동,100
+raw_optuna,43,Validation check,상품 이송,파지 실패,7
+raw_optuna,43,Validation check,상품 이송 실패,상품 이송,17
+raw_optuna,43,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_optuna,43,Validation check,상품 이송 실패,상품 파지,0
+raw_optuna,43,Validation check,상품 이송 실패,상품 하역,4
+raw_optuna,43,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_optuna,43,Validation check,상품 이송 실패,파지 실패,0
+raw_optuna,43,Validation check,상품 파지,상품 이송,31
+raw_optuna,43,Validation check,상품 파지,상품 이송 실패,0
+raw_optuna,43,Validation check,상품 파지,상품 파지,1310
+raw_optuna,43,Validation check,상품 파지,상품 하역,0
+raw_optuna,43,Validation check,상품 파지,이송 위치로 이동,160
+raw_optuna,43,Validation check,상품 파지,파지 실패,28
+raw_optuna,43,Validation check,상품 하역,상품 이송,7
+raw_optuna,43,Validation check,상품 하역,상품 이송 실패,0
+raw_optuna,43,Validation check,상품 하역,상품 파지,0
+raw_optuna,43,Validation check,상품 하역,상품 하역,382
+raw_optuna,43,Validation check,상품 하역,이송 위치로 이동,0
+raw_optuna,43,Validation check,상품 하역,파지 실패,0
+raw_optuna,43,Validation check,이송 위치로 이동,상품 이송,0
+raw_optuna,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_optuna,43,Validation check,이송 위치로 이동,상품 파지,122
+raw_optuna,43,Validation check,이송 위치로 이동,상품 하역,0
+raw_optuna,43,Validation check,이송 위치로 이동,이송 위치로 이동,1161
+raw_optuna,43,Validation check,이송 위치로 이동,파지 실패,0
+raw_optuna,43,Validation check,파지 실패,상품 이송,0
+raw_optuna,43,Validation check,파지 실패,상품 이송 실패,0
+raw_optuna,43,Validation check,파지 실패,상품 파지,323
+raw_optuna,43,Validation check,파지 실패,상품 하역,0
+raw_optuna,43,Validation check,파지 실패,이송 위치로 이동,283
+raw_optuna,43,Validation check,파지 실패,파지 실패,27
+raw_optuna,43,Test,상품 이송,상품 이송,1879
+raw_optuna,43,Test,상품 이송,상품 이송 실패,0
+raw_optuna,43,Test,상품 이송,상품 파지,4
+raw_optuna,43,Test,상품 이송,상품 하역,234
+raw_optuna,43,Test,상품 이송,이송 위치로 이동,224
+raw_optuna,43,Test,상품 이송,파지 실패,16
+raw_optuna,43,Test,상품 이송 실패,상품 이송,35
+raw_optuna,43,Test,상품 이송 실패,상품 이송 실패,0
+raw_optuna,43,Test,상품 이송 실패,상품 파지,0
+raw_optuna,43,Test,상품 이송 실패,상품 하역,2
+raw_optuna,43,Test,상품 이송 실패,이송 위치로 이동,0
+raw_optuna,43,Test,상품 이송 실패,파지 실패,0
+raw_optuna,43,Test,상품 파지,상품 이송,34
+raw_optuna,43,Test,상품 파지,상품 이송 실패,0
+raw_optuna,43,Test,상품 파지,상품 파지,2584
+raw_optuna,43,Test,상품 파지,상품 하역,0
+raw_optuna,43,Test,상품 파지,이송 위치로 이동,331
+raw_optuna,43,Test,상품 파지,파지 실패,58
+raw_optuna,43,Test,상품 하역,상품 이송,17
+raw_optuna,43,Test,상품 하역,상품 이송 실패,0
+raw_optuna,43,Test,상품 하역,상품 파지,0
+raw_optuna,43,Test,상품 하역,상품 하역,836
+raw_optuna,43,Test,상품 하역,이송 위치로 이동,0
+raw_optuna,43,Test,상품 하역,파지 실패,0
+raw_optuna,43,Test,이송 위치로 이동,상품 이송,0
+raw_optuna,43,Test,이송 위치로 이동,상품 이송 실패,0
+raw_optuna,43,Test,이송 위치로 이동,상품 파지,245
+raw_optuna,43,Test,이송 위치로 이동,상품 하역,0
+raw_optuna,43,Test,이송 위치로 이동,이송 위치로 이동,2333
+raw_optuna,43,Test,이송 위치로 이동,파지 실패,9
+raw_optuna,43,Test,파지 실패,상품 이송,1
+raw_optuna,43,Test,파지 실패,상품 이송 실패,0
+raw_optuna,43,Test,파지 실패,상품 파지,583
+raw_optuna,43,Test,파지 실패,상품 하역,0
+raw_optuna,43,Test,파지 실패,이송 위치로 이동,588
+raw_optuna,43,Test,파지 실패,파지 실패,63
+raw_matched_pca,42,Validation check,상품 이송,상품 이송,982
+raw_matched_pca,42,Validation check,상품 이송,상품 이송 실패,0
+raw_matched_pca,42,Validation check,상품 이송,상품 파지,3
+raw_matched_pca,42,Validation check,상품 이송,상품 하역,71
+raw_matched_pca,42,Validation check,상품 이송,이송 위치로 이동,110
+raw_matched_pca,42,Validation check,상품 이송,파지 실패,16
+raw_matched_pca,42,Validation check,상품 이송 실패,상품 이송,18
+raw_matched_pca,42,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_matched_pca,42,Validation check,상품 이송 실패,상품 파지,0
+raw_matched_pca,42,Validation check,상품 이송 실패,상품 하역,3
+raw_matched_pca,42,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_matched_pca,42,Validation check,상품 이송 실패,파지 실패,0
+raw_matched_pca,42,Validation check,상품 파지,상품 이송,29
+raw_matched_pca,42,Validation check,상품 파지,상품 이송 실패,0
+raw_matched_pca,42,Validation check,상품 파지,상품 파지,1302
+raw_matched_pca,42,Validation check,상품 파지,상품 하역,0
+raw_matched_pca,42,Validation check,상품 파지,이송 위치로 이동,173
+raw_matched_pca,42,Validation check,상품 파지,파지 실패,25
+raw_matched_pca,42,Validation check,상품 하역,상품 이송,119
+raw_matched_pca,42,Validation check,상품 하역,상품 이송 실패,0
+raw_matched_pca,42,Validation check,상품 하역,상품 파지,0
+raw_matched_pca,42,Validation check,상품 하역,상품 하역,270
+raw_matched_pca,42,Validation check,상품 하역,이송 위치로 이동,0
+raw_matched_pca,42,Validation check,상품 하역,파지 실패,0
+raw_matched_pca,42,Validation check,이송 위치로 이동,상품 이송,0
+raw_matched_pca,42,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_matched_pca,42,Validation check,이송 위치로 이동,상품 파지,117
+raw_matched_pca,42,Validation check,이송 위치로 이동,상품 하역,0
+raw_matched_pca,42,Validation check,이송 위치로 이동,이송 위치로 이동,1166
+raw_matched_pca,42,Validation check,이송 위치로 이동,파지 실패,0
+raw_matched_pca,42,Validation check,파지 실패,상품 이송,0
+raw_matched_pca,42,Validation check,파지 실패,상품 이송 실패,0
+raw_matched_pca,42,Validation check,파지 실패,상품 파지,327
+raw_matched_pca,42,Validation check,파지 실패,상품 하역,0
+raw_matched_pca,42,Validation check,파지 실패,이송 위치로 이동,285
+raw_matched_pca,42,Validation check,파지 실패,파지 실패,21
+raw_matched_pca,42,Test,상품 이송,상품 이송,1982
+raw_matched_pca,42,Test,상품 이송,상품 이송 실패,0
+raw_matched_pca,42,Test,상품 이송,상품 파지,3
+raw_matched_pca,42,Test,상품 이송,상품 하역,111
+raw_matched_pca,42,Test,상품 이송,이송 위치로 이동,241
+raw_matched_pca,42,Test,상품 이송,파지 실패,20
+raw_matched_pca,42,Test,상품 이송 실패,상품 이송,34
+raw_matched_pca,42,Test,상품 이송 실패,상품 이송 실패,0
+raw_matched_pca,42,Test,상품 이송 실패,상품 파지,1
+raw_matched_pca,42,Test,상품 이송 실패,상품 하역,2
+raw_matched_pca,42,Test,상품 이송 실패,이송 위치로 이동,0
+raw_matched_pca,42,Test,상품 이송 실패,파지 실패,0
+raw_matched_pca,42,Test,상품 파지,상품 이송,33
+raw_matched_pca,42,Test,상품 파지,상품 이송 실패,0
+raw_matched_pca,42,Test,상품 파지,상품 파지,2574
+raw_matched_pca,42,Test,상품 파지,상품 하역,0
+raw_matched_pca,42,Test,상품 파지,이송 위치로 이동,356
+raw_matched_pca,42,Test,상품 파지,파지 실패,44
+raw_matched_pca,42,Test,상품 하역,상품 이송,264
+raw_matched_pca,42,Test,상품 하역,상품 이송 실패,0
+raw_matched_pca,42,Test,상품 하역,상품 파지,0
+raw_matched_pca,42,Test,상품 하역,상품 하역,589
+raw_matched_pca,42,Test,상품 하역,이송 위치로 이동,0
+raw_matched_pca,42,Test,상품 하역,파지 실패,0
+raw_matched_pca,42,Test,이송 위치로 이동,상품 이송,0
+raw_matched_pca,42,Test,이송 위치로 이동,상품 이송 실패,0
+raw_matched_pca,42,Test,이송 위치로 이동,상품 파지,233
+raw_matched_pca,42,Test,이송 위치로 이동,상품 하역,0
+raw_matched_pca,42,Test,이송 위치로 이동,이송 위치로 이동,2348
+raw_matched_pca,42,Test,이송 위치로 이동,파지 실패,6
+raw_matched_pca,42,Test,파지 실패,상품 이송,1
+raw_matched_pca,42,Test,파지 실패,상품 이송 실패,0
+raw_matched_pca,42,Test,파지 실패,상품 파지,581
+raw_matched_pca,42,Test,파지 실패,상품 하역,0
+raw_matched_pca,42,Test,파지 실패,이송 위치로 이동,603
+raw_matched_pca,42,Test,파지 실패,파지 실패,50
+raw_matched_pca,43,Validation check,상품 이송,상품 이송,936
+raw_matched_pca,43,Validation check,상품 이송,상품 이송 실패,0
+raw_matched_pca,43,Validation check,상품 이송,상품 파지,4
+raw_matched_pca,43,Validation check,상품 이송,상품 하역,134
+raw_matched_pca,43,Validation check,상품 이송,이송 위치로 이동,32
+raw_matched_pca,43,Validation check,상품 이송,파지 실패,76
+raw_matched_pca,43,Validation check,상품 이송 실패,상품 이송,17
+raw_matched_pca,43,Validation check,상품 이송 실패,상품 이송 실패,0
+raw_matched_pca,43,Validation check,상품 이송 실패,상품 파지,0
+raw_matched_pca,43,Validation check,상품 이송 실패,상품 하역,4
+raw_matched_pca,43,Validation check,상품 이송 실패,이송 위치로 이동,1
+raw_matched_pca,43,Validation check,상품 이송 실패,파지 실패,0
+raw_matched_pca,43,Validation check,상품 파지,상품 이송,30
+raw_matched_pca,43,Validation check,상품 파지,상품 이송 실패,0
+raw_matched_pca,43,Validation check,상품 파지,상품 파지,1325
+raw_matched_pca,43,Validation check,상품 파지,상품 하역,0
+raw_matched_pca,43,Validation check,상품 파지,이송 위치로 이동,37
+raw_matched_pca,43,Validation check,상품 파지,파지 실패,137
+raw_matched_pca,43,Validation check,상품 하역,상품 이송,8
+raw_matched_pca,43,Validation check,상품 하역,상품 이송 실패,0
+raw_matched_pca,43,Validation check,상품 하역,상품 파지,0
+raw_matched_pca,43,Validation check,상품 하역,상품 하역,381
+raw_matched_pca,43,Validation check,상품 하역,이송 위치로 이동,0
+raw_matched_pca,43,Validation check,상품 하역,파지 실패,0
+raw_matched_pca,43,Validation check,이송 위치로 이동,상품 이송,0
+raw_matched_pca,43,Validation check,이송 위치로 이동,상품 이송 실패,0
+raw_matched_pca,43,Validation check,이송 위치로 이동,상품 파지,124
+raw_matched_pca,43,Validation check,이송 위치로 이동,상품 하역,0
+raw_matched_pca,43,Validation check,이송 위치로 이동,이송 위치로 이동,914
+raw_matched_pca,43,Validation check,이송 위치로 이동,파지 실패,245
+raw_matched_pca,43,Validation check,파지 실패,상품 이송,0
+raw_matched_pca,43,Validation check,파지 실패,상품 이송 실패,0
+raw_matched_pca,43,Validation check,파지 실패,상품 파지,327
+raw_matched_pca,43,Validation check,파지 실패,상품 하역,0
+raw_matched_pca,43,Validation check,파지 실패,이송 위치로 이동,68
+raw_matched_pca,43,Validation check,파지 실패,파지 실패,238
+raw_matched_pca,43,Test,상품 이송,상품 이송,1860
+raw_matched_pca,43,Test,상품 이송,상품 이송 실패,0
+raw_matched_pca,43,Test,상품 이송,상품 파지,8
+raw_matched_pca,43,Test,상품 이송,상품 하역,247
+raw_matched_pca,43,Test,상품 이송,이송 위치로 이동,65
+raw_matched_pca,43,Test,상품 이송,파지 실패,177
+raw_matched_pca,43,Test,상품 이송 실패,상품 이송,34
+raw_matched_pca,43,Test,상품 이송 실패,상품 이송 실패,0
+raw_matched_pca,43,Test,상품 이송 실패,상품 파지,1
+raw_matched_pca,43,Test,상품 이송 실패,상품 하역,2
+raw_matched_pca,43,Test,상품 이송 실패,이송 위치로 이동,0
+raw_matched_pca,43,Test,상품 이송 실패,파지 실패,0
+raw_matched_pca,43,Test,상품 파지,상품 이송,34
+raw_matched_pca,43,Test,상품 파지,상품 이송 실패,0
+raw_matched_pca,43,Test,상품 파지,상품 파지,2585
+raw_matched_pca,43,Test,상품 파지,상품 하역,0
+raw_matched_pca,43,Test,상품 파지,이송 위치로 이동,92
+raw_matched_pca,43,Test,상품 파지,파지 실패,296
+raw_matched_pca,43,Test,상품 하역,상품 이송,14
+raw_matched_pca,43,Test,상품 하역,상품 이송 실패,0
+raw_matched_pca,43,Test,상품 하역,상품 파지,0
+raw_matched_pca,43,Test,상품 하역,상품 하역,839
+raw_matched_pca,43,Test,상품 하역,이송 위치로 이동,0
+raw_matched_pca,43,Test,상품 하역,파지 실패,0
+raw_matched_pca,43,Test,이송 위치로 이동,상품 이송,0
+raw_matched_pca,43,Test,이송 위치로 이동,상품 이송 실패,0
+raw_matched_pca,43,Test,이송 위치로 이동,상품 파지,248
+raw_matched_pca,43,Test,이송 위치로 이동,상품 하역,0
+raw_matched_pca,43,Test,이송 위치로 이동,이송 위치로 이동,1805
+raw_matched_pca,43,Test,이송 위치로 이동,파지 실패,534
+raw_matched_pca,43,Test,파지 실패,상품 이송,1
+raw_matched_pca,43,Test,파지 실패,상품 이송 실패,0
+raw_matched_pca,43,Test,파지 실패,상품 파지,581
+raw_matched_pca,43,Test,파지 실패,상품 하역,0
+raw_matched_pca,43,Test,파지 실패,이송 위치로 이동,148
+raw_matched_pca,43,Test,파지 실패,파지 실패,505
