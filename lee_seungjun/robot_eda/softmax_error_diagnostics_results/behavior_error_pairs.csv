@@ -1,0 +1,33 @@
+﻿split,true_label,prediction,frames
+Validation check,파지 실패,상품 파지,335
+Validation check,파지 실패,이송 위치로 이동,295
+Validation check,상품 파지,이송 위치로 이동,293
+Validation check,상품 이송,이송 위치로 이동,241
+Validation check,상품 이송,상품 하역,139
+Validation check,상품 이송,상품 파지,90
+Validation check,이송 위치로 이동,상품 파지,88
+Validation check,상품 하역,상품 파지,40
+Validation check,상품 이송 실패,상품 이송,15
+Validation check,상품 파지,상품 이송,9
+Validation check,상품 하역,상품 이송,7
+Validation check,상품 이송 실패,상품 하역,4
+Validation check,이송 위치로 이동,상품 이송,3
+Validation check,상품 이송 실패,이송 위치로 이동,2
+Validation check,상품 파지,상품 하역,2
+Validation check,파지 실패,상품 이송,2
+Validation check,상품 이송 실패,상품 파지,1
+Validation check,파지 실패,상품 하역,1
+Validation tune,파지 실패,이송 위치로 이동,304
+Validation tune,파지 실패,상품 파지,297
+Validation tune,상품 파지,이송 위치로 이동,277
+Validation tune,상품 이송,이송 위치로 이동,240
+Validation tune,상품 이송,상품 하역,133
+Validation tune,상품 이송,상품 파지,103
+Validation tune,이송 위치로 이동,상품 파지,89
+Validation tune,상품 하역,상품 파지,56
+Validation tune,상품 파지,상품 이송,15
+Validation tune,상품 이송 실패,상품 이송,13
+Validation tune,상품 하역,상품 이송,10
+Validation tune,상품 이송 실패,상품 파지,2
+Validation tune,상품 파지,상품 하역,2
+Validation tune,이송 위치로 이동,상품 이송,1

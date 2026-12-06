@@ -1,0 +1,7 @@
+{
+  "split": "Validation tune",
+  "baseline": 0.004655434350568284,
+  "mlp_raw": 0.012236360603099248,
+  "selected_feature": "polynomial",
+  "selected_feature_linear": 0.0076625362793249045
+}

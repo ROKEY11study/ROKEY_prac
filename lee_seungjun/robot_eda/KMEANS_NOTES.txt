@@ -1,0 +1,33 @@
+로봇 관절 상태 K-means 실습
+
+1. 데이터와 실행
+
+기존 PCA 결과의 used_for_fit=True인 Training 147,478행과 공식 Validation 20,151행을 사용했다. Validation과 영상 ID가 겹치는 Training 13,735행은 이전과 동일하게 제외했다. 표준화 6차원은 기존 scaler.csv의 Training 평균과 척도를 j1~j6에 적용했다. PCA 4차원은 기존 점수 CSV의 PC1~PC4를 읽었다. 두 표현은 같은 프레임을 사용한다. IQR 표시값은 유지했고, 관절값의 단위나 래핑 규칙은 가정하지 않았다.
+
+작업 폴더에서 실행한다. 마지막 인자는 새 출력 폴더다.
+
+    .venv/bin/python robot_eda/kmeans_practice.py robot_eda/training_results/frames.csv robot_eda/results/frames.csv robot_eda/pca_results robot_eda/kmeans_results_new
+
+2. 수식과 코드
+
+- 초기화. initialize_centers는 첫 중심을 Training에서 무작위로 뽑은 뒤 각 점의 선택 확률을 가장 가까운 기존 중심까지의 제곱거리 Dᵢ²에 비례하도록 정한다. NumPy 코드의 closest / total이 이 확률이다. 각 표현과 k마다 시드 42로 한 번씩 실행했다.
+- 거리와 할당. squared_distances는 ||x−c||² = ||x||² + ||c||² − 2x·c를 계산한다. x @ centers.T가 점과 중심의 내적 표다. 제곱근은 거리의 순서를 바꾸지 않으므로 assign에서 argmin으로 가장 가까운 중심을 찾는다.
+- 갱신과 수렴. fit_kmeans의 np.add.at은 군집별 벡터 합을 구한다. 이 값을 군집의 점 개수로 나누면 새 중심 cⱼ = Σᵢ∈Cⱼ xᵢ / |Cⱼ|이다. 빈 군집이 생기면 기존 중심에서 멀리 떨어진 점으로 중심을 다시 잡는다. 전체 중심 이동량의 L2 노름이 1e-4 이하이면 멈추며 최대 200회까지 갱신한다.
+- Elbow. Inertia = Σᵢ ||xᵢ−c[할당ᵢ]||²는 Training 점을 각 중심까지 얼마나 가깝게 설명하는지 나타낸다. k 증가에 따라 감소 폭이 작아지는 구간을 그래프에서 확인한다. 6차원과 4차원은 담고 있는 분산이 다르므로 원시 Inertia 절댓값보다 각 표현 안에서의 변화 추세를 비교한다.
+- Silhouette. sᵢ = (bᵢ−aᵢ)/max(aᵢ,bᵢ)다. aᵢ는 같은 군집까지의 평균 거리, bᵢ는 다른 각 군집에 속한 점까지의 평균 거리 중 최솟값이다. sklearn의 silhouette_score로 Training과 Validation에서 각각 시드 42의 고정 무작위 2,000행을 평가했다. Training 표본은 모든 k와 두 표현에서 동일하다. 각 표현에서 Training 표본 점수가 가장 높은 k를 선택했다.
+- 사후 평가. ARI는 행동 라벨과 군집의 점 쌍 일치에서 우연 일치를 보정한 값이다. NMI는 군집이 행동 유형에 대해 주는 정보를 정규화한 값이다. 두 지표 모두 1에 가까울수록 행동 라벨과 군집의 대응이 강하다. 행동 라벨은 중심점 학습이나 k 선택에 사용하지 않았다.
+- Validation 및 그림. 이미 구한 Training 중심점에 assign만 적용해 Validation 군집을 정했다. 그림에서 6차원 중심점은 기존 PCA 축에 투영했고, 4차원 중심점은 PC1·PC2 좌표를 꺼냈다. 표본의 점과 중심을 2차원에 표시했으므로 그림에서 군집이 겹쳐도 나머지 축에서 분리될 수 있다.
+
+3. 결과
+
+표현           선택 k   Training Silhouette   Validation Silhouette   Validation ARI   Validation NMI
+표준화 6차원       10                 0.5377                  0.5202           0.1810           0.3611
+PCA 4차원           7                 0.5441                  0.5384           0.1780           0.3707
+
+Elbow 그래프에서 표준화 6차원은 k=5 이후 Inertia 감소 폭이 완만해졌다. PCA 4차원은 k=6까지 상대적으로 크게 줄었고 이후 감소 폭이 작아졌다. 표준화 6차원의 실루엣 최고점은 탐색 범위의 끝(k=10)이어서 더 큰 k에서 어떻게 변할지는 이번 실습에서 확인하지 않았다. PCA 4차원 설정은 더 적은 군집으로 Validation 실루엣이 약 0.018 높았다. 행동 라벨과의 대응은 지표에 따라 달랐다. 실루엣은 서로 다른 차원과 선택된 k에서 계산되므로 이 차이를 차원 축소 효과만으로 해석하기 어렵다.
+
+Validation에서 표준화 6차원의 군집 3은 ‘이송 위치로 이동’이 2,325/2,340행(99.4%)이었다. PCA 4차원의 군집 1도 같은 행동이 2,335/2,361행(98.9%)이었다. 반면 PCA 4차원의 군집 3은 9,069행 중 ‘상품 파지’ 3,058행, ‘이송 위치로 이동’ 2,704행, ‘상품 이송’ 1,654행, ‘파지 실패’ 1,614행을 포함했다. 압도적으로 한 행동이 많은 군집과 다양한 행동이 섞인 군집이 함께 나타났다. 전체 행동별 건수와 군집 내 비율은 cluster_behavior_distribution.csv에 있다.
+
+scikit-learn KMeans는 선택한 k마다 NumPy와 같은 초기 중심에서 한 번 실행했다. 두 구현의 Training Inertia는 표준화 6차원에서 180,351.25와 180,354.91, PCA 4차원에서 189,497.06과 189,498.73이었다. NumPy와 scikit-learn의 Validation 할당끼리 비교한 ARI는 각각 0.9946, 0.9981이었다. 이 수치는 두 구현 사이의 일치도이며, 위 표의 ARI는 행동 라벨과의 일치도다.
+
+kmeans_results/에 k별 지표, 중심 좌표, Training·Validation 할당, 평가 표와 두 그림을 저장했다. Training 할당은 fit에 사용된 행만 담았다.
