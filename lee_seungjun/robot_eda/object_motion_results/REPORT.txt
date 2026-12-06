@@ -1,0 +1,177 @@
+AI Hub 객체·행동 조건부 자세에서 수학적 관절 궤적 생성
+
+1. 결과와 실행 상태
+
+기존 AI Hub 71713의 Training 관절 관측, 객체·행동 조건부 KNN 국소 표집,
+K-means·GMM과 관측 대표 자세를 재사용했다. 계란, 휴대용 에어펌프, 헤어밴드에서
+네 단계 KNN 자세를 생성했다. 감시카메라와 마우스는 상품 하역 Training 자료가
+각각 10행과 8행으로, 이전 실험에서 이 조건의 모델을 적합하지 않았다. 두 객체의
+KNN 경로는 학습된 세 단계까지만 계산했다. 별도 대표 관측 모드에서는 다섯 객체의
+네 단계를 수치적으로 연결했다. 모델 없는 하역 조건은 Training 관측 안에서 평균
+거리가 가장 작은 관측 자세를 고르고 군집 번호는 비웠다. 모드 사이에 자동 대체는
+적용하지 않았다.
+
+최종 Gazebo 완료 조건은 현재 차단됐다. 수집 로봇의 제조사·모델, 좌표 단위,
+관절 이름 대응, 회전 방향, 영점 및 기구학 명세가 확인되지 않았다. 현재
+상태는 preflight.json에 blocked로 저장했다. 시뮬레이션 궤적 전송, Gazebo
+로봇 추종, TF2 비교, Planning Scene 호출, 시간 매개변수화와 rosbag2 실측을
+수행할 수 있는 상태가 아니다. 임의 로봇의 동작 결과는 여기 포함하지 않았다.
+
+2. 데이터와 순서 조사
+
+공개 프레임 명세는 j1~j6을 순서대로 관절 각도 필드라고 설명한다. 제조사 식별자,
+제어기 기준 관절 이름, 단위, 영점과 방향이 명시된 부분은 확인하지 못했다.
+Training·Validation 원본 JSON 각각을 확인했고 카메라 모델 필드는 있지만 로봇
+모델 필드는 없었다. 좌표 필드(robot_tf)는 존재하지만 메타데이터에서 프레임
+기준과 FK calibration을 독립적으로 확인해야 하므로 이를 로봇 식별에 사용하지
+않았다.
+
+AI Hub 71713 공개 명세 https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71713
+
+기존 분할의 Training만 대표 자세 선택과 순서 조사에 사용했다. 다섯 객체의
+타임스탬프 관측은 영상당 1행 786영상, 2행 2604영상이었다. 같은 영상에서
+상품 파지 → 상품 이송 4쌍 및 상품 이송 → 상품 하역 426쌍이 확인됐다.
+이송 위치로 이동 → 상품 파지 및 네 단계 전체 영상은 관측 범위에서 확인되지
+않았다. 실행 코드의 단계 순서는 사용자 지정의 수학적 연결 순서다. 한 영상의
+연속 시연, 추종에 성공한 Episode, 학습된 시간 순서로 해석할 수 없다.
+
+3. 후보 선택
+
+KNN은 이전 실험에서 고정한 이웃 수와 같은 조건의 Training 참조 자세를 사용하고
+새 모델을 학습하지 않는다. seed 42 및 43마다 각 조건에서 64개의 후보를
+생성했다. 후보의 이전 선택점과의 표준화 6축 거리, 최근접 Training 자세와의
+거리, 저장된 K-means의 중심 거리, GMM 음의 로그 밀도 순위에 각각
+0.40 / 0.25 / 0.20 / 0.15를 곱하고 합이 작은 후보를 택했다. 첫 단계는 현재
+로봇 상태 대신 해당 조건 Training의 중앙값을 거리 기준으로 썼다. 관측 모드는
+K-means와 GMM의 기존 실제 대표 자세를 비교했다. 저장된 모델 없는 조건에서는
+해당 모델 점수가 없으므로 관측 대표 하나만 기록했다.
+
+이 선택은 숫자 보간을 위한 것이다. 표준화 거리의 순위를 계산하기 때문에
+상대적인 통계 정보를 활용하며, 동일 조건에서도 시드에 따라 다른 자세가
+선택될 수 있다. 미검증 관절각의 단위 변환이나 물리 범위에 맞추는 조정은 후보
+생성과 보간에 사용하지 않았다. candidate_scores.csv에는 각 후보의 군집, GMM
+성분, 근접 관측 파일 및 원본 관절값이 있다. selected_stages.csv에는 선택
+자세 및 부족한 조건을 남겼다. 자료 출처 해시는 run.json에 기록했다.
+
+4. 보간 방법, 경계조건과 평가
+
+구간 길이 h = t1 - t0, u = (t - t0)/h, Δq = q1 - q0를 정의한다.
+위치 q(t) = q0 + Δq s(u)이며 시간에 대한 n차 도함수는
+Δq s^(n)(u) / h^n이다.
+
+- Linear의 s(u)는 u다. 두 위치 조건을 만족한다. 각 구간 속도는 상수이고
+  경유점에서 방향 또는 크기가 바뀌면 속도가 불연속이다. 구간 내부의
+  가속도·jerk 0을 경유점 충격이 없다는 뜻으로 해석할 수 없다.
+- Cubic은 s(0)=0, s(1)=1, s'(0)=s'(1)=0을 만족하도록 계수를 풀면
+  3u²-2u³이다. 각 점에서 정지하며, 접속부 가속도는 일반적으로 불연속이다.
+- Quintic은 Cubic 조건에 s''(0)=s''(1)=0을 더해 10u³-15u⁴+6u⁵를 얻는다.
+  각 경유점에서도 정지하며 가속도가 0이 된다. 접속부 위치·속도·가속도는
+  연속이지만 jerk는 연속일 필요가 없다.
+- Cubic Spline은 경유점 위치와 1·2차 도함수의 접속 조건에 양 끝 속도 0을
+  더해 결절 가속도를 푼다. 내부 방정식은
+  h_(i-1) M_(i-1) + 2(h_(i-1)+h_i) M_i + h_i M_(i+1)
+  = 6((q_(i+1)-q_i)/h_i - (q_i-q_(i-1))/h_(i-1))이다.
+  양 끝 M은 지정된 양 끝 속도에서 결정된다.
+- B-spline은 양 끝을 네 번 반복한 3차 Cox–de Boor 기저를 구성한다.
+  기저 위치에서 경유점을 통과하고 양 끝 기저 도함수의 곱이 0이 되는
+  제어점을 선형계로 구한다. 이 경계조건과 내부 결절로 정의한 해는 Cubic
+  Spline과 같은 함수다. 내부 경유점에서 가속도까지 연속이다.
+
+2초 구간, 최대 0.02초 표본 간격, 두 시드에서 다섯 객체의 두 모드를 실행해
+100개의 궤적을 생성했다. 모든 보간법에서 시작·경유·목표점 최대 오차가
+3.41e-13 이하였고, 완료된 수치 실험은 26.55초가 걸렸다.
+
+아래는 궤적마다 6개 관절 중 최댓값을 구한 뒤 궤적 전체의 중앙값을 낸 결과다.
+속도·가속도·jerk는 기록 좌표/시간의 도함수이며 물리 기준의 관절각이 아니다.
+생성 시간은 같은 경로 구성과 샘플링을 반복한 호출의 중앙값이다.
+
+방법            속도 최고   가속도 최고   Jerk 최고   생성 ms    내부 매끄러움
+Linear            67.26        0.00          0.00     0.502       C0
+Cubic            100.89      201.78        201.78     0.671       C1
+Quintic          126.12      194.16       1008.92     0.774       C2
+Cubic Spline      89.94      141.12        110.79     0.774       C2
+B-spline          89.94      141.12        110.79     0.929       C2
+
+최고값은 내부 구간 샘플과 결절의 좌우 극한을 사용한 수치 측정값이다. 무한대
+충격이나 jerk 불연속을 정상 유한 피크로 취급하지 않았다. Linear는 속도 점프,
+Cubic은 가속도 점프, Quintic과 두 스플라인은 jerk 점프가 관찰됐다.
+Quintic은 정지 상태의 경계조건을 제공하지만 이 시간 분배에서는 스플라인보다
+높은 속도·jerk 값을 보였다. 충돌 및 물리 제한에 따른 실행 방법은 미선정이다.
+
+5. 호환성 및 환경 점검
+
+Ubuntu 24.04.5 LTS, i5-7500, RAM 15GiB, GTX 1660 SUPER 6GB였으며 X11 :1에
+접속할 수 있었다. /opt/ros, ros2, gz, colcon, rviz2와 설치된 Gazebo Harmonic,
+MoveIt 2, ros2_control, gz_ros2_control을 확인할 수 없었다. 비대화형 sudo는
+암호를 요구했고 사용자 네임스페이스 초기화도 허가되지 않았다. 설치 패키지는
+받지 않고 해석만 했다. Apt 목록 기준 1137개 아카이브 약 600MB, 권한 없는
+RoboStack 환경의 dry-run 결과 820개 아카이브 약 1.05GB였다. 각각의 후보 구성이
+다르며 수치는 압축 전 설치 공간이 아니다. 현재 수집 로봇을 특정할 수 없어
+소프트웨어 설치만으로 이 데모의 기구학 차단이 풀리지는 않는다.
+
+정확한 로봇 모델과 펼친 source/target URDF가 확보되면 motion_preflight.py의
+직접 매핑 검사를 실행할 수 있다. 같은 제조사·모델의 각 URDF에서 6축 회전
+체인을 구성하고, 기록 단위 및 관절 순서·방향·영점은 근거 파일에 있어야 한다.
+문서에 명시된 단위 변환과 영점만 적용한다. 위치·속도·가속도 제한과 두 체인의
+FK 일치, 선택한 포즈의 수치 IK 잔차를 확인한다. 다른 로봇으로의 retargeting은
+확인된 원본 FK, 기준 프레임 등록과 목표 로봇의 IK가 선행 조건이다.
+
+선택적으로 ROS 2가 있는 환경에서 MoveIt의 /check_state_validity를 조회하는
+읽기 전용 경로를 구현했다. 해당 경로는 주어진 Planning Scene에서 이산 샘플을
+검사한다. 연속 충돌검사, Gazebo 상태 피드백과 검증된 전송을 대체할 수 없다.
+현재 환경에서는 실제 ROS 서비스 호출은 하지 못했다. Gazebo와 MoveIt의
+대상이 되는 로봇이 확정되지 않아 모델 기반 GUI 실행 및 rosbag2 녹화는
+미완료 상태다. 실행 궤적을 보내는 Action 클라이언트나 범용 로봇 런치를
+최종 결과로 제공하지 않았다.
+
+Gazebo Harmonic과 Jazzy 조합 https://control.ros.org/jazzy/doc/gz_ros2_control/doc/index.html
+MoveIt 설치 https://moveit.ai/install-moveit2/binary/
+
+6. 검증 및 산출물
+
+100개 궤적의 시간 순서, 최대 샘플 간격, 수치 유한성, 후보 Training 출처,
+저장 모델 해시, PNG 10개를 검사했다. 두 직접 구현 스플라인의 위치와
+세 도함수를 비균일 시점에서 SciPy clamped CubicSpline과 대조했다.
+수치 FK/IK 및 가속도 제한 검사는 내부 단위검증용 URDF에서 확인했다.
+실제 수집 로봇 또는 시뮬레이션에서의 검증 결과로 집계하지 않았다.
+확정된 좌표 정보 없이 계란의 preflight를 실행하면 종료 코드 2이며,
+부분 경로인 CCTV KNN은 네 단계 데모에 들어갈 수 없음을 확인했다.
+
+작업 폴더 /home/rokey/ROKEY_prac/lee_seungjun
+결과 폴더 /home/rokey/ROKEY_prac/lee_seungjun/robot_eda/object_motion_results
+
+저장소에는 코드와 수치 평가표를 포함한다. 원본 식별자가 포함된 후보 및 선택점,
+전체 궤적 파일, 궤적별 그래프는 로컬에서 재생성한다.
+
+  object_motion.py              기존 모델 불러오기, 후보 비교, 그래프와 평가 실행
+  joint_interpolation.py        5개 보간법과 시간 미분
+  motion_preflight.py           매핑, FK/IK, 제한 및 선택적 MoveIt 읽기 전용 검사
+  selected_stages.csv           단계별 선택과 미지원 조건
+  candidate_scores.csv          순위·군집·근접 원본
+  trajectory_metrics.csv        수치 궤적 지표
+  joint_metrics.csv             관절별 지표
+  trajectory_samples.csv.gz    시간·관절 위치·속도·가속도·jerk
+  *_knn.png, *_observed.png     다섯 객체, 두 자세 모드의 도함수 그래프
+  training_stage_order_evidence.csv, training_video_support.csv   영상 시각 근거
+  preflight.json, run.json      차단 상태와 실행 기록
+
+전체 수치 실험 재실행
+
+cd /home/rokey/ROKEY_prac/lee_seungjun
+PYTHONPATH="$PWD/.venv/lib/python3.12/site-packages" MPLBACKEND=Agg /home/rokey/venvs/ai/bin/python3 robot_eda/object_motion.py robot_eda/object_motion_rerun
+
+특정 객체의 KNN과 대표 관측 비교
+
+PYTHONPATH="$PWD/.venv/lib/python3.12/site-packages" MPLBACKEND=Agg /home/rokey/venvs/ai/bin/python3 robot_eda/object_motion.py robot_eda/egg_motion --object 계란 --mode knn --mode observed
+
+현재 실행 차단 재현
+
+PYTHONPATH="$PWD/.venv/lib/python3.12/site-packages" /home/rokey/venvs/ai/bin/python3 robot_eda/motion_preflight.py robot_eda/object_motion_results --object 계란
+
+문서화된 매핑은 --mapping 경로로 제공한다. JSON의 dataset은 AI Hub 71713,
+evidence는 관절 캘리브레이션 근거다. source와 simulator에는 manufacturer,
+model, urdf, base_link, tool_link를 주고 source에 기록 unit(rad 또는 deg)을 준다.
+joints의 행에는 recorded, source_joint, simulator_joint, direction, zero_rad,
+simulator_acceleration_rad_s2를 명시한다. URDF 경로는 JSON 기준 상대 경로여도
+된다. 설치된 ROS 환경에서 --moveit-group을 추가하면 해당 그룹의 Planning Scene
+이산 표본 검사까지 요청한다. 이 명령은 Gazebo용 제어 명령을 송신하지 않는다.

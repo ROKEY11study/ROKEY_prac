@@ -1,0 +1,138 @@
+학습 기반 관절 궤적의 Gazebo Harmonic 예비 시각화
+
+1. 실행 결과
+
+기존 object_motion_results/trajectory_samples.csv.gz를 읽어 X11 데스크톱의
+Gazebo Harmonic 8.10.0에서 재생했다. 100개 저장 궤적과 총 28100개 표본을
+읽었다. 다섯 객체 × 두 자세 출처의 10개 Quintic 궤적(시드 42)에서 시작점,
+중간점, 끝점의 여섯 링크 위치와 회전을 Gazebo /pose/info 발행값으로 대조했다.
+최대 표시 위치 차이는 4.45e-16m, 최대 표시 회전 차이는 4.22e-8rad였다.
+계란 KNN의 6초 궤적은 301개 프레임 전체를 전송한 뒤 최종 위치와 회전
+피드백을 확인했다. 소프트웨어 렌더러에서 실제 Gazebo 창과 재생 조작 창이
+열린 것을 확인했고, 화면도 저장했다.
+
+표시 위치의 일치는 가정된 6축 기구학으로 계산한 시각 모델과 Gazebo의 표시
+포즈 사이의 일치다. AI Hub 수집 로봇의 실제 위치 추종 오차와는 별개다.
+모터 제어기, MoveIt Planning Scene, 물리 충돌·접촉, 작업 성공은 실험
+대상이 아니었다. 로봇 링크를 표현하는 시각 모델에만 Gazebo Transport
+서비스를 보내고 ROS 관절 명령은 송신하지 않았다.
+
+2. JSON 필드 검증
+
+로컬 Training JSON 161213건과 Validation JSON 20151건을 전수 조사했다.
+181364건에서 6축 값을 읽을 수 있었고, 16개 원소로 된 tf_4x4와 프레임
+추출 시점도 모두 읽혔다. 공개 스키마는 tf_4x4를 로봇에 대한 변환 행렬로
+표시하지만 두 좌표계 이름과 방향은 명시하지 않는다.
+
+항목                                    Training       Validation
+고유 tf_4x4 행렬                              40               40
+같은 영상에서 관절값이 바뀐 영상              55164              887
+같은 영상에서 tf_4x4가 바뀐 영상                  0                0
+
+관절값이 바뀐 영상 56051개에서 변환 행렬은 바뀌지 않았다. 따라서 프레임별
+관절과 대응하는 말단 자세로 채택할 증거가 없고, 관측 결과는 영상 내에서
+고정된 변환과 일치한다. 카메라 또는 로봇 베이스 중 정확히 어느 좌표계가
+연결되는지는 추가 정의가 필요하다. 말단 자세와 관절각이 짝을 이룬 자료가
+확보되기 전에는 해당 필드로 FK를 학습하거나 다른 로봇의 IK 목표를 구성할 수
+있다고 판단하지 않았다.
+
+robot_speed의 실제 값은 fast와 slow다. robot_trajectory 값은 direct move,
+1-via point, 2-via point다. 둘은 범주 문자열이다. camera_info에서 확인한
+카메라 모델은 C922 PRO HD STREAM WEBCAM이며, 인트린식 구성은 각 디렉터리에서
+40종이었다. 데이터의 time은 원본 영상의 프레임 추출 시점 필드다. 저장 궤적
+재생에는 이 시점이나 속도·궤적 종류 라벨 대신 기존 보간 결과의 t열을 사용했다.
+
+AI Hub 71713 공개 명세 https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71713
+
+3. 가정 매핑과 시각적 한계 검사
+
+별도 gazebo_preview_mapping.json에 단위·순서·방향·영점과 표시 기하를 두었다.
+기록값 단위는 도(deg)라고 가정했고, j1~j6을 같은 순서로 연결했다. 부호는
+모두 +1, 영점 오프셋은 0rad, 회전축은 지역 z/y/y/x/y/x다. 로봇의 실제
+단위, 회전 방향, 링크 길이와 일치한다는 뜻은 아니다. 저장된 원본 궤적의
+위치와 시각을 덮어쓰거나 범위에 맞춰 축소하지 않았다. 렌더링에만 쓴 매핑과
+원본 궤적의 SHA-256을 결과에 저장했다. 새 학습이나 보간은 수행하지 않았다.
+
+가정 관절한계, 서로 이웃하지 않은 표시 링크의 캡슐 근사 겹침과 바닥 침범을
+각 저장 표본에서 검사했다. 28100개 표본에서 세 종류의 경고는 각각 0건이었다.
+이는 표시 모델의 이산 검사이며 실제 형상의 연속 충돌검사가 아니다. 재생
+폼은 현재 프레임의 경고를 표시한다. 물리 제어 대신 여섯 표시 모델의 위치와
+회전만 갱신한다. 반대편 구간을 연결하거나 끊긴 기존 궤적을 보완하지 않으므로,
+감시카메라와 마우스의 KNN 결과는 이전과 동일하게 세 단계다.
+
+4. 설치 및 오류 대응
+
+- 시스템에 필요한 Gazebo 및 ROS 2 설치가 없고 비대화형 sudo를 사용할 수
+  없었다. Ubuntu 24.04의 사용자 영역에 conda-forge와 RoboStack Jazzy를
+  사용해 환경을 설치했다. ROS 2, MoveIt move_group·kinematics, ros2_control,
+  gz_ros2_control 패키지가 들어 있다. 다운로드 전 해석한 아카이브 합계는
+  732개, 996702425바이트였다. 렌더러 보완용 두 패키지는 2240368바이트였다.
+  전역 apt 설정을 바꾸는 대안은 관리자 권한과 시스템 단위 변경이 필요했다.
+- 기본 OGRE2 GUI가 EGL 경고를 내고 렌더 스레드가 종료되는 것을 확인했다.
+  단순히 Mesa 소프트웨어 설정만 켜면 OGRE2가 여전히 호스트의 EGL/Gallium
+  경로에서 실패했다. Gazebo 8용 gz-rendering8-ogre 플러그인을 추가하고 이
+  재생기의 자식 프로세스에만 Ogre 1 / Mesa llvmpipe를 적용했다. 하드웨어
+  드라이버를 재설치하는 대신 해당 GUI의 렌더 경로를 바꿨다. GPU를 쓰지 않는
+  렌더 설정이므로 복잡한 장면에서는 GUI 성능 비용이 생길 수 있다.
+- 처음에는 비동기 pose 요청과 Python pose 콜백을 함께 사용했고, GUI 및
+  서버 단독 검증에서 간헐적으로 요청이 응답되지 않았다. 별도 진단에서
+  /scene/info는 자세 변경 후에도 첫 포즈만 보여 비교 데이터로 부적절했다.
+  /pose/info는 같은 진단에서 새 포즈를 발행했다. 동기 pose 서비스와 제한된
+  재시도를 사용했고, 읽기 검증 구간에서만 pose 구독을 열었다. 마지막 GUI
+  검증에서 시작 대기를 포함해 7회 미응답 요청이 있었지만 모든 검사와 301개
+  프레임 전송을 완료했다. 동기 응답의 비용은 있지만 서비스 응답과 실제
+  표시 포즈를 따로 검증할 수 있다.
+
+Gazebo Jazzy 호환성 https://gazebosim.org/docs/harmonic/ros_installation/
+Gazebo 위치·회전 서비스 https://gazebosim.org/api/sim/8/classgz_1_1sim_1_1systems_1_1UserCommands.html
+
+5. 재실행과 파일
+
+저장소 작업 위치 /home/rokey/ROKEY_prac/lee_seungjun
+결과 폴더 /home/rokey/ROKEY_prac/lee_seungjun/robot_eda/gazebo_preview_results
+사용자 설치 환경 /home/rokey/.local/share/rokey-object-motion/gazebo-harmonic
+
+저장소에는 코드와 가정 매핑, 시각화 확인 화면, 검증 요약을 포함한다. 원본
+변환행렬이 포함된 감사 JSON, 실행 로그, 생성 월드와 매핑 복사본은 로컬
+산출물로 관리한다. 새 체크아웃에서 GUI를 열려면 4절의 사용자 설치 환경과
+object_motion.py에서 만든 저장 궤적이 필요하다.
+
+Gazebo GUI와 재생 폼 열기
+
+cd /home/rokey/ROKEY_prac/lee_seungjun
+bash robot_eda/run_gazebo_preview.sh --object 계란 --mode knn --method quintic --autoplay
+
+재생 폼에서 객체, 자세 출처, 보간법, 시드를 바꾼다. 재생, 일시정지, 정지,
+반복을 사용할 수 있다. --mode observed로 시작하면 관측 대표 자세 궤적이다.
+동일한 방법으로 --object 감시카메라, 마우스, 휴대용에어펌프, 헤어밴드를 선택한다.
+짧은 프로그램 검증은 다음과 같이 실행한다.
+
+bash robot_eda/run_gazebo_preview.sh --verify
+
+  audit_motion_metadata.py        원본 JSON 전수 및 영상별 TF 비교
+  gazebo_preview.py               기존 학습 결과 로드, Gazebo 통신, 재생 UI
+  gazebo_preview_geometry.py      시각 체인 기구학, 간섭 점검, SDF 월드 생성
+  gazebo_preview_mapping.json     표시 전용 관절 매핑 가정
+  run_gazebo_preview.sh           로컬 Harmonic 환경과 렌더러로 GUI 실행
+  metadata_audit.json             전수 조사 통계
+  preview_checks.csv              100개 저장 궤적의 표본 검사
+  preview_inputs.json             재생한 저장 궤적의 해시
+  mapping_used.json               시각화에 적용된 설정의 복사본
+  preview_world.sdf               실제 표시 세계
+  gazebo_verification.json        Gazebo 자세 수신 검증 결과
+  gazebo_gui.png, preview_controls.png   실제 표시 및 재생 폼 화면
+  gazebo_verify.log, gazebo_playback.log  검증 및 데모 실행 로그
+
+6. 축별 움직임 가시화
+
+계란 KNN Quintic 시드 42의 저장 궤적은 j1 변화폭이 183.22이고, j2~j6은
+순서대로 9.14, 11.66, 4.46, 12.99, 14.23이었다. 특히 마지막 2초에 j1이
+174.47 바뀌어 표시 로봇의 바닥 회전축이 두드러졌다. 표기값은 원본 기록값이며
+현재 미리보기에서는 도로 가정한다. 저장값과 표시 체인의 부모 기준 상대 회전을
+행렬로 대조해 여섯 좌표 모두 각 링크 계산에 반영되는지 확인했다.
+
+gazebo_preview.py의 조작 창에 축별 현재 기록값, 시작점 대비 부호 있는 변화량,
+선택한 궤적 전체 변화폭과 해당 축 자체 범위에서의 진행 막대를 추가했다.
+작은 움직임이 막대에서 확인되도록 표시만 정규화했다. 관절 회전 자체를 키우는
+방법은 시각화가 저장 궤적을 왜곡하므로 적용하지 않았다. 감시카메라 KNN의 j2와
+j3 변화폭은 39.07, 38.43으로 여러 축이 움직이는 모습을 관찰하기 더 쉽다.

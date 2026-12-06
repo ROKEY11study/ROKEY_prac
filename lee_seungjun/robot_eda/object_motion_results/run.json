@@ -1,0 +1,27 @@
+{
+  "dataset": "AI Hub 71713",
+  "coordinate_system": "unverified dataset joint units",
+  "order": "illustrative requested stages; evidence saved separately",
+  "ordered_stages": [
+    "이송 위치로 이동",
+    "상품 파지",
+    "상품 이송",
+    "상품 하역"
+  ],
+  "simulator_execution": "blocked_source_robot_mapping",
+  "source_models": {
+    "posture_generation_results/conditional_models.joblib": "82a8072dcfab71902a893405b598c7759257514f0fb009999ed54c54764226a9",
+    "posture_generation_quality_results/quality_models.joblib": "69b1a9466412b9b351b943cad323b2aec2821ddea7f045c0b9ca6bbb4633f401",
+    "posture_generation_results/cluster_poses.csv": "784514aa351020a8bef5d93dfda8147bc8460cf006db434a411228c5ba9744f1",
+    "model_splits/split_manifest.csv": "a2801690c9dfc33f0af9b69954bc3f340e2cae83d9acf2078b2dee3c9c8109a1",
+    "object_clustering_results/validation_role_manifest.csv": "c01b97e911e95926fbc09b3454d1e666145623152b1124c3a272cc4339902bb9"
+  },
+  "seeds": [
+    42,
+    43
+  ],
+  "seconds_per_stage": 2.0,
+  "sample_period": 0.02,
+  "seconds": 26.54546410399962,
+  "trajectories": 100
+}

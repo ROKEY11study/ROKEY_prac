@@ -1,0 +1,12 @@
+{
+  "purpose": "Kinematic visualization assumptions only",
+  "source_unit_assumption": "deg",
+  "joint_order": ["j1", "j2", "j3", "j4", "j5", "j6"],
+  "directions": [1, 1, 1, 1, 1, 1],
+  "display_zero_radians": [0, 0, 0, 0, 0, 0],
+  "illustrative_limits_degrees": [[-360, 360], [-180, 180], [-180, 180], [-180, 180], [-180, 180], [-180, 180]],
+  "axis_vectors": [[0, 0, 1], [0, 1, 0], [0, 1, 0], [1, 0, 0], [0, 1, 0], [1, 0, 0]],
+  "link_offsets_m": [[0, 0, 0.13], [0.25, 0, 0], [0.23, 0, 0], [0.11, 0, 0], [0.09, 0, 0], [0.08, 0, 0]],
+  "display_radii_m": [0.040, 0.035, 0.030, 0.026, 0.021, 0.017],
+  "base_xyz_m": [0, 0, 0.60]
+}
