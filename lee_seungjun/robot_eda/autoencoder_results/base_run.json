@@ -1,0 +1,20 @@
+{
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "nvidia_smi": "NVIDIA GeForce GTX 1660 SUPER, 620.73.04, 6144 MiB, 502 MiB",
+  "pytorch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "seeds": [
+    42,
+    43
+  ],
+  "training_rows": 147478,
+  "non_failure_training_rows": 128158,
+  "base_seconds": 103.66673421499945,
+  "overfit_followups": false,
+  "underfit_followups": false,
+  "d3_mean_minimum_epoch": 24,
+  "d3_min_validation_mse": 0.026092787800613998,
+  "d3_last5_validation_mse": 0.02690725694476757,
+  "d3_last5_training_mse": 0.025847817352771824,
+  "d3_training_mse_at_mean_minimum": 0.02517452196966101
+}

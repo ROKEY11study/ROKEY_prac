@@ -1,0 +1,282 @@
+Autoencoder 관절 자세 표현 학습 및 Optuna 실험 보고서
+
+1. 실험 목적과 데이터
+
+같은 수의 좌표로 6축 관절값을 압축할 때 비선형 Autoencoder가 PCA보다 복원을
+개선하는지 측정했다. 복원에 유리한 표현이 객체별 자세 군집화, 실패 라벨 검출,
+작업 행동 분류에도 도움이 되는지는 각각 평가했다. 기존 GMM 특성과 작업 행동
+MLP 학습 코드를 재사용했다. 기존 KNN과 Softmax의 결과는 저장된 평가표에서 가져왔다.
+
+분할                 행       영상 ID
+Training            147478    92314
+Validation tune       5037     4816
+Validation check      5038     4817
+Test                 10076     9631
+
+Training에는 객체 197종과 행동 6종이 있다. 영상 ID와 원본 파일이 여러 분할에
+걸쳐 있지 않음을 재확인했다. StandardScaler, 모델 및 군집은 Training에서
+적합했다. Validation tune만으로 체크포인트, 이상치 임계값, Optuna 설정 및
+후속 분류 조합을 선택했다. Validation check도 이전 실험에서 사용됐으며,
+Test는 이번 모델과 임계값을 확정한 뒤 다시 읽었다. 두 분할의 재평가는 탐색적이다.
+관절각의 물리 단위는 확인되지 않았다. 아래 복원 오차는 표준화된 관절값 기준이다.
+
+2. 복원과 압축
+
+표준화한 입력 x를 Encoder에 통과시켜 z = Encoder(x)를 만들고,
+Decoder에서 x_hat = Decoder(z)를 복원한다. 병목 z의 차원 d가 저장할 좌표
+수를 정한다. 모델은 6 → 32 → 16 → d → 16 → 32 → 6을 사용하고, 기본 모델의
+은닉층은 ReLU, 출력층은 선형이다. 입력과 복원값의 제곱차 평균
+MSE = mean((x_hat - x)^2)를 계산한다. loss.backward()로 오차의 기울기를
+각 층에 전달하고, optimizer.step()에서 Adam이 가중치를 갱신한다.
+PCA의 인코더와 디코더는 같은 주성분 기저를 이용하는 선형 투영과 복원이다.
+
+Validation check 5038행, Autoencoder는 seed 42와 43 평균
+
+차원   좌표수 압축률   PCA MSE    AE MSE    PCA MAE   AE MAE
+ 1         6.0배       0.576428  0.182698  0.549066  0.248064
+ 2         3.0배       0.353883  0.062394  0.426950  0.137735
+ 3         2.0배       0.190711  0.024286  0.317375  0.087666
+ 4         1.5배       0.073932  0.007142  0.157688  0.049019
+ 5         1.2배       0.014178  0.001100  0.073385  0.018501
+
+같은 차원에서 모두 기본 AE가 낮은 오차를 보였다. 3차원의 MSE는 PCA 대비
+87.3% 낮았다. 가장 낮은 오차의 기본 모델은 5차원이다. 표현 비교의 주 실험은
+좌표를 절반으로 줄이는 3차원을 사용했다. 2차원은 시각화에 사용했다. 좌표수
+압축률에는 모델 저장 비용이 포함되지 않는다. 3차원 PCA와 AE의 저장 크기는
+각각 1199바이트와 11527바이트, 학습 시간은 0.020초(CPU)와 6.75초(CUDA)였다.
+GPU에 입력을 올려 둔 상태에서 복원 1024행의 중앙값은 각각 0.061ms와
+0.210ms였다. 전송·전처리 시간은 이 수치에 포함되지 않는다. 관절별 MSE와 MAE,
+영상 단위 부트스트랩 MSE 구간은 평가 CSV에 저장했다.
+
+3. Training 및 Validation 곡선
+
+기본 모델은 Training에서 Adam과 배치 1024를 사용했고 최대 28 epoch 동안
+학습했다. 각 시드의 Validation tune 최저 손실 체크포인트를 저장했다.
+3차원 두 시드의 평균 Validation tune MSE는 epoch 24에서 0.026093이었고,
+마지막 다섯 epoch 평균은 0.026907이었다. Training MSE도 같은 기준에서
+0.025175에서 0.025848로 올랐다. 학습 손실은 계속 줄고 검증 손실만 올라가는
+전형적 과적합 패턴은 확인되지 않았다. 손실이 동시에 정체하는 패턴만으로
+모델 용량이 부족하다고 판단할 근거도 부족했다. 이에 따라 과적합·과소적합이
+확인됐을 때만 실행하는 별도 처방 비교는 실행하지 않았다. Weight decay, dropout,
+layer 수와 폭 등은 별도 Optuna 탐색에서 다뤘다. 폭과 규제 설정이 동시에 달라진
+Optuna 결과로 개별 파라미터의 인과 효과를 판단할 수 없다.
+
+영상 ID를 단위로 중첩 추출한 Training 10/25/50/75/100%에서 3차원 두 시드 평균
+Validation tune MSE는 각각 0.06263 / 0.04185 / 0.03331 / 0.03123 / 0.02976이었다.
+각 비율의 표준화는 해당 Training 부분집합에서 적합했다. 같은 16 epoch에서
+표본이 많을수록 갱신 횟수도 늘었으므로 두 효과가 함께 반영된다.
+
+4. 잠재 공간과 객체별 군집화
+
+감시카메라, 마우스, 계란, 휴대용 에어펌프, 헤어밴드의 Training 분포를 그렸다.
+객체 색은 넓게 겹쳤다. 행동별로는 2차원 그림의 오른쪽 가지에 '이송 위치로 이동'이
+집중되고 '상품 이송'은 중앙 일부에 밀집했지만, 파지와 파지 실패는 많이 겹쳤다.
+군집 그림의 x는 K-means 중심, 별은 중심과 가장 가까운 관측 자세,
+빨간 원은 DBSCAN 노이즈 후보다. 대표 관절값과 원본 경로는 cluster_poses.csv에
+있다. 전체 학습 AE3의 객체별 Validation check 복원 MSE는 0.01138~0.02578,
+객체별 독립 AE3는 0.01748~0.09214로 모두 높았다. 객체별 Training은 750~1499행,
+Validation tune은 25~52행이었다. 동일한 전역 scaler에서 비교했고 독립 학습은
+배치 64와 최대 40 epoch를 사용했다. 표본량과 학습 설정도 달라 결과를 별도
+모델이 불리했던 원인 하나로 확정할 수 없다.
+
+5개 객체에 원본 6축, PCA3, AE3를 각각 적용했다. 표현별 스케일은 해당 객체의
+Training에서 맞췄다. 비교 조건을 일정하게 두기 위해 K-means와 GMM은 4개
+성분을 고정했다. DBSCAN의 min_samples는 5이고 eps는 Training의 5번째 이웃
+거리 90분위수다. 미사용 행은 eps 안에서 가장 가까운 학습 코어를 이용해
+할당했다. K-means와 GMM은 시드 변경, DBSCAN은 Training 영상 80% 재표집
+후 Validation tune에서 ARI를 측정했다. 이 ARI는 알고리즘별로 시험한 교란이
+다르므로 같은 종류의 안정성 점수로 해석하기 어렵다.
+
+Validation check의 동일 표준화 6축 거리 공간 Silhouette, 객체의 유효 점수 평균
+
+알고리즘      원본 군집    PCA3 군집    AE3 군집    AE3 안정성 ARI
+K-means         0.4458       0.4318       0.3952       0.9710
+DBSCAN          0.5147       0.5626       0.4824       0.9802
+GMM             0.1777       0.1511       0.2324       0.6816
+
+AE3는 GMM 분리도를 개선했지만 GMM의 ARI는 원본 0.9675에서 0.6816으로
+하락했다. K-means와 DBSCAN의 공통 공간 분리도는 개선되지 않았다.
+DBSCAN 비교는 노이즈를 제외한 할당 표본 기준으로, AE3의 할당률은 91.58%였다.
+유효 군집이 하나 이하인 경우 내부 지표는 빈칸으로 유지한다. 각 표현 내부 및
+공통 공간의 Davies–Bouldin, Calinski–Harabasz, 군집별 표본 수, 노이즈 비중을
+별도 표에 저장했다. 대표 자세의 물리 유효성은 검증되지 않았다.
+
+5. 복원 오차 기반 이상치 탐지
+
+실패 라벨 두 종(파지 실패, 상품 이송 실패)을 평가용 양성으로 사용했다.
+통계적으로 드문 자세, 행동 라벨, 실제 물리 상태는 서로 다른 정보를 담는다.
+정상 행동 학습군은 실패 라벨이 없는 Training 128158행으로 정의했다.
+K-means와 GMM은 기존 Training 적합 모델을 재사용했다. DBSCAN은 Training의
+PCA 표본 10000행을 사용했다. 임계값은 Validation tune에서 양성 F1이 가장
+높은 값으로 고정했다. 정상 및 실패 관측치를 포함한 원본은 보존했다.
+
+Validation check 5038행 중 실패 라벨 655행, 시드가 있는 경우 두 시드 평균
+
+점수                          정밀도   재현율     F1      AP       ROC-AUC  오탐률
+K-means 최소 중심 거리         0.1380   0.9603   0.2413   0.1582   0.5043   0.8966
+DBSCAN 이진 Noise              0.1300   1.0000   0.2301   0.1368   0.5207   1.0000
+GMM 음의 로그우도              0.1549   0.9908   0.2679   0.1461   0.5306   0.8079
+PCA3 복원 오차                 0.1461   0.9359   0.2528   0.1522   0.5087   0.8172
+AE3 전체 Training 복원 오차    0.1597   0.6847   0.2421   0.1525   0.4825   0.6019
+AE3 실패 제외 학습 복원 오차   0.1862   0.3748   0.2470   0.1641   0.4895   0.2474
+Optuna AE5 복원 오차           0.1587   0.4137   0.2293   0.1498   0.4759   0.3280
+
+실패 제외 학습은 전체 학습 AE3보다 오탐을 60.19%에서 24.74%로 줄이는 대신
+재현율이 68.47%에서 37.48%로 하락했다. 탐색적 Test F1도 0.2292와 0.2283으로
+비슷했다. 검증 ROC-AUC가 모든 방법에서 0.476~0.531에 머물렀고, AE의 더 좋은
+복원은 실패 행동 검출 성능 개선으로 이어지지 않았다. 특히 DBSCAN의 이진 점수에
+F1만 최대화하는 규칙을 그대로 적용하자 임계값 0으로 모든 행을 표시했다.
+ROC-AUC와 AP를 함께 확인하면 이 규칙의 운영 가치는 낮다. 사다리꼴 PR-AUC도
+CSV에 저장했지만 DBSCAN처럼 점수가 두 값뿐일 때 선형 보간으로 AP보다 높아질 수
+있다. 이상치 후보 표에는 점수와 라벨, 원본 위치를 남겼다.
+
+6. 작업 행동 분류
+
+같은 MLP 학습 절차와 두 시드에서 입력 조합만 바꿨다. 각 입력 조합의 scaler는
+Training에서 적합했고 선택 기준은 Validation tune Macro F1이었다. Optuna
+30회는 복원 실험에 배정했다. 분류에서 별도의 Optuna 탐색은 하지 않았으며,
+고정 MLP로 입력 조합을 비교했다. 객체 관련 실험은 표현 시각화, 객체별 학습과
+군집 비교로 제한했다.
+
+입력 및 모델                          Tune F1   Check F1  탐색적 Test F1
+원본 6축 + MLP                        0.56745   0.56293    0.57337
+PCA3 + MLP                            0.51904   0.51754    0.52432
+AE3 + MLP                             0.54041   0.53721    0.54628
+원본 + AE3 + MLP                      0.56137   0.55777    0.56411
+원본 + GMM + MLP                      0.62051   0.61796    0.62720
+원본 + GMM + AE3 + MLP                0.62088   0.62039    0.62820
+원본 + Optuna AE5 + MLP               0.55918   0.55935    0.56679
+원본 + PCA5 + MLP                     0.57204   0.57081    0.57665
+기존 Softmax Regression                 -       0.49658    0.50482
+기존 GMM + MLP                          -       0.61811    0.62698
+기존 KNN                                -       0.66759    0.67342
+
+AE3는 잠재 벡터만 입력했을 때 PCA3보다 높았다. 원본과 GMM에 AE3를 추가한
+차이는 Check +0.00244, Test +0.00101이었다. Check에서 시드 42의 Macro F1은
+0.6195 → 0.6244였고 시드 43은 둘 다 0.6164였다. 영상 부트스트랩 구간도 겹쳐
+안정적인 개선 근거가 부족하다. KNN이 두 분할에서 가장 높았다.
+Check에서 GMM + MLP에 AE3를 추가하면 파지 실패 재현율은 27.41% → 28.99%,
+정밀도는 43.83% → 44.06%, 두 실패 라벨 합산 검출의 비실패 오탐률은
+5.08% → 5.33%였다. 상품 이송 실패는 Check 22행, Test 37행으로 이 실습의
+모든 신규 MLP에서 정탐이 0이었다. 정밀도 CSV는 미검출 시 0으로 기록한다.
+레이블별 Precision, Recall, F1, 지원 수와 혼동행렬, GPU 추론 시간은 별도 저장했다.
+
+7. Optuna와 실행 비용
+
+최대 30회 TPE 탐색과 MedianPruner를 적용했다. 14회 완료, 16회 중단이었다.
+0부터 시작하는 trial 25의 파라미터는 병목 5, 은닉 [128, 64], ReLU, Adam,
+학습률 0.00668196, 배치 512, weight decay 0, dropout 0, 최대 30 epoch,
+patience 10이다. Validation tune 최저 복원 MSE는 0.00062340이었다.
+최적 설정을 시드 42, 43으로 재학습한 Validation check 평균 MSE는
+0.000733으로 기본 5차원 0.001100보다 약 33% 낮았다. 탐색적 Test 평균은
+0.000719와 0.001182였다. 모델 저장량은 11783 → 81047바이트, 평균 학습 시간은
+6.53 → 12.80초였다. 복원 MSE만 최소화하는 목적은 더 많은 잠재 좌표에
+유리하다. 5차원은 같은 수의 원본 관절값 중 한 좌표만 줄이고, 재학습 비용도 늘었다.
+이 결과로 최적 모델이 이상치나 행동 분류에도 유리하다고 판단할 수 없다.
+
+GTX 1660 SUPER, PyTorch 2.14.1+cu126, CUDA 12.6, FP32로 신경망을 학습했다.
+PCA와 scikit-learn 군집 모델은 CPU에서 적합했다. PyTorch 최고 할당 메모리는
+기본 AE 29.62MiB, 학습량 곡선 31.77MiB, Optuna 탐색 30.77MiB, 재학습
+29.32MiB, 행동 MLP 41.09MiB였다. CUDA 컨텍스트와 시스템 사용량은 이 수치에
+포함되지 않는다. 결과를 만든 세 단계의 측정 시간은 기본 103.67초, Optuna
+232.08초, 평가 80.80초로 합계 약 416.54초다. 중단된 시도, 검증 및 보고서
+작성 시간은 제외했다.
+
+8. 구현 변경, 실행 중 오류와 해결
+
+- 후속 평가가 분류 학습 중 종료 상태 143을 반환했다. Python 예외는 없었고,
+  종료 신호의 발신 원인은 확인되지 않았다. 완성된 PCA, 기본 AE와 Optuna
+  파일을 유지하고 완료되지 않은 평가 폴더를 임시 경로로 옮긴 뒤 평가 단계만
+  재시작했다. 일부 모델만 이어 붙이는 방법은 모든 최종 평가표와 모델이 동일한
+  평가 실행에서 나왔는지 확인하기 어렵다. 전체 재시작은 이미 확보한
+  체크포인트를 다시 계산한다. 평가 단위 재시작으로 평가 학습을 다시 계산하는
+  비용은 들었지만 전 단계 재학습은 피했다.
+- 첫 독립 객체 모델은 전역 배치 1024에서 epoch당 1~2번만 갱신했다.
+  동일 배치에서 epoch를 크게 늘리거나 배치를 줄일 수 있었다. 객체당
+  Training 750~1499행에서 배치 64를 적용하면 epoch당 12~24번 갱신되고
+  더 많은 관측 조합을 볼 수 있다. 증가한 갱신 비용을 제한하기 위해 최대
+  40 epoch로 두었다. 전역 모델과의 비교는 동일한 업데이트 예산 실험이 아니다.
+- pandas가 반환한 읽기 전용 Boolean 마스크를 torch.as_tensor에 전달할 때
+  PyTorch 경고가 발생했다. 마스크를 수정하지 않아 기존 실행은 완료됐다.
+  객체별 학습과 복원 평가에서 to_numpy(copy=True)로 쓰기 가능한 작은
+  복사본을 만들었다. 가능한 대안은 torch.tensor로 복사하는 것이다. 명시적
+  NumPy 복사는 기존 텐서 변환·GPU 전송 방식을 유지하며, 객체당 Boolean
+  배열 한 개의 복사 비용이 생긴다. 경고를 숨기는 방식은 원인을 해결하지 못한다.
+  검증용 단일 분할 호출은 두 분할 그림을 만드는 함수의 입력 계약을 충족하지
+  않아 'no numeric data to plot'이 발생했다. Validation check와 Test를
+  함께 전달해 정상 진입점과 같은 입력으로 회귀 확인했다.
+- Optuna 평행좌표 그림의 상수 파라미터 축에서 동일한 축 범위 경고가 났다.
+  완료된 Trial의 값이 변하는 축만 그려 저장된 CSV에서 다시 생성했다. 고정값은
+  그림에서 빠지지만 trials.csv 및 best_parameters.json에 남아 있으며,
+  Trial 재학습은 필요하지 않았다.
+- Git 작업 환경에 작성자 설정이 없어 첫 커밋은 'Author identity unknown'으로
+  중단됐다. 직전 실험 커밋과 같은 GitHub 이름과 공개용 noreply 주소를
+  커밋 명령에 지정했다. 전역 또는 저장소 설정을 바꾸는 방법도 있었지만
+  다른 작업의 작성자에 영향을 줄 수 있어 이번 커밋에만 적용했다.
+- HTTPS 푸시는 이 셸에 GitHub 자격 증명이 없어 'could not read Username'으로
+  중단됐다. 등록된 SSH 에이전트에도 키가 없었다. 새 자격 증명을 발급하거나
+  저장하지 않고 연결된 GitHub 계정으로 동일한 Git 트리를 게시했다.
+  GitHub에서 생성한 커밋의 메타데이터는 로컬 커밋과 다를 수 있으므로
+  게시 전에는 커밋 ID 대신 부모 커밋과 파일 트리의 해시를 비교했다.
+
+검증에서 영상 ID와 원본 파일 기준 분할 중복 0건을 확인했다. 모든 PyTorch
+체크포인트를 다시 읽어 CUDA 추론 출력 형태를 확인했고, PNG 12개가 정상적으로
+열리는지 검사했다. 마스크 수정 후 PCA 5개와 감시카메라 AE 체크포인트의 두
+평가 분할 MSE가 저장 결과와 허용 오차 1e-6 이내로 일치했다.
+
+9. 재실행과 결과 파일
+
+작업 디렉터리 /home/rokey/ROKEY_prac/lee_seungjun
+결과 디렉터리 /home/rokey/ROKEY_prac/lee_seungjun/robot_eda/autoencoder_results
+
+저장소에는 코드, 보고서, 집계 평가표와 집계 그래프를 포함했다. 체크포인트·
+전처리기, 원본 파일과 영상 ID를 포함한 행 단위 후보 목록, 대표 자세와
+개별 관측점 그래프는 .gitignore로 관리하며 재실행 시 로컬에 생성된다.
+
+아래 명령은 기존 Python 환경과 새 출력 경로를 사용한다. 동일한 출력 경로에
+재실행하면 기존 모델 보호를 위해 종료한다.
+
+cd /home/rokey/ROKEY_prac/lee_seungjun
+export PYTHONPATH="$PWD/.venv/lib/python3.12/site-packages:$PWD/.venv/optuna-site"
+/home/rokey/venvs/ai/bin/python3 robot_eda/autoencoder_practice.py robot_eda/autoencoder_rerun
+/home/rokey/venvs/ai/bin/python3 robot_eda/autoencoder_optuna.py robot_eda/autoencoder_rerun --trials 30
+/home/rokey/venvs/ai/bin/python3 robot_eda/autoencoder_evaluation.py robot_eda/autoencoder_rerun
+
+코드
+  robot_eda/autoencoder_practice.py       Encoder/Decoder, CUDA 학습, PCA와 학습 곡선
+  robot_eda/autoencoder_optuna.py         TPE·가지치기, 결과 시각화, 시드별 재학습
+  robot_eda/autoencoder_clusters.py      객체별 군집, 안정성, 대표 자세와 잠재 그림
+  robot_eda/autoencoder_scoring.py       복원, GPU 시간, 이상치 평가와 임계값
+  robot_eda/autoencoder_evaluation.py    평가 실행, 독립 AE, 후속 MLP 학습과 비교
+
+아래는 결과 디렉터리 기준이다.
+  scaler.joblib, models/pca_d*.joblib                  Training scaler 및 PCA
+  models/base_d*_s*.pt, models/non_failure_d3_s*.pt    기본/실패 제외 AE
+  models/optuna_selected_s*.pt                         최적 설정 AE
+  epoch_losses.png, training_size_curve.png            학습 곡선
+  optuna/trials.csv, optuna/trial_epoch_mse.csv          Trial 설정 및 epoch별 목적값
+  optuna/optimization_history.png                      탐색 이력
+  optuna/parameter_importance.png                      파라미터 중요도
+  optuna/parallel_coordinate.png                        평행좌표
+  evaluation/reconstruction_metrics.csv               전체 복원 평가
+  evaluation/joint_reconstruction_metrics.csv         관절별 복원
+  evaluation/reconstruction_cuda_timing.csv            복원 추론 시간
+  evaluation/global_vs_object_reconstruction.csv       전역/객체별 비교
+  evaluation/latent_2d.png, evaluation/latent_3d.png    2D 및 3D 잠재 분포
+  evaluation/latent_cluster_centers.png                중심, 관측 대표 자세, 노이즈
+  evaluation/cluster_metrics.csv, cluster_counts.csv    군집 점수와 표본 수
+  evaluation/cluster_stability.csv, cluster_poses.csv   안정성과 관측 자세
+  evaluation/anomaly_metrics.csv, anomaly_thresholds.csv 이상치 점수와 임계값
+  evaluation/anomaly_candidates.csv                   후보 행 및 원본 추적
+  evaluation/classifier_comparison.csv                 신규 및 기존 분류 비교
+  evaluation/classifier_per_class.csv                  클래스별 성능
+  evaluation/classifier_confusion.csv                  혼동행렬 데이터
+  evaluation/classifier_cuda_timing.csv                MLP 추론 시간
+  evaluation/models/object_*                          독립 객체 AE
+  evaluation/models/behavior_*                        분류 체크포인트와 scaler
+  evaluation/cluster_models.joblib                    군집과 표현별 스케일러
+  evaluation/anomaly_reference.joblib                 이상치 모델과 기존 모델 파라미터
+
+복원 목적에서는 AE가 유리했다. 이번 6축 관측으로는 더 낮은 복원 오차가
+안정적인 군집 분리나 실패 행동 검출 성능 개선으로 이어진다는 근거가 부족했다.
+현재 데이터에서 그리퍼·압력·시계열 특성의 효과는 평가하지 않았다.

@@ -1,0 +1,697 @@
+﻿run,seed,split,joint,product,mse,mae
+pca_d1,42,Training,j1,,0.91157174,0.7130486
+pca_d1,42,Training,j2,,0.44713074,0.48297045
+pca_d1,42,Training,j3,,0.4307423,0.4909293
+pca_d1,42,Training,j4,,0.42588136,0.4831851
+pca_d1,42,Training,j5,,0.78620225,0.65864444
+pca_d1,42,Training,j6,,0.46738374,0.47953016
+pca_d1,42,Validation tune,j1,,0.9504863,0.72640437
+pca_d1,42,Validation tune,j2,,0.45905408,0.48945987
+pca_d1,42,Validation tune,j3,,0.41056776,0.47895932
+pca_d1,42,Validation tune,j4,,0.41735095,0.48291573
+pca_d1,42,Validation tune,j5,,0.76311105,0.65516436
+pca_d1,42,Validation tune,j6,,0.45365706,0.4782629
+pca_d1,42,Validation check,j1,,0.8712549,0.6954554
+pca_d1,42,Validation check,j2,,0.43175125,0.47658083
+pca_d1,42,Validation check,j3,,0.43377697,0.49538967
+pca_d1,42,Validation check,j4,,0.42810127,0.48250368
+pca_d1,42,Validation check,j5,,0.8198119,0.66471756
+pca_d1,42,Validation check,j6,,0.47387236,0.4797452
+pca_d1,42,Test,j1,,0.906063,0.71227056
+pca_d1,42,Test,j2,,0.44347543,0.48223624
+pca_d1,42,Test,j3,,0.4405465,0.49621758
+pca_d1,42,Test,j4,,0.42602655,0.47959274
+pca_d1,42,Test,j5,,0.79669994,0.6597176
+pca_d1,42,Test,j6,,0.46413857,0.4775252
+pca_d2,42,Training,j1,,0.46050015,0.5348374
+pca_d2,42,Training,j2,,0.27372092,0.38656524
+pca_d2,42,Training,j3,,0.4091319,0.47239223
+pca_d2,42,Training,j4,,0.24271202,0.3727306
+pca_d2,42,Training,j5,,0.45906493,0.46223605
+pca_d2,42,Training,j6,,0.25214136,0.32413954
+pca_d2,42,Validation tune,j1,,0.48261547,0.5461836
+pca_d2,42,Validation tune,j2,,0.28179315,0.3924254
+pca_d2,42,Validation tune,j3,,0.38919044,0.4611842
+pca_d2,42,Validation tune,j4,,0.23156045,0.3669542
+pca_d2,42,Validation tune,j5,,0.4392415,0.45709994
+pca_d2,42,Validation tune,j6,,0.23334807,0.32034922
+pca_d2,42,Validation check,j1,,0.445873,0.5239107
+pca_d2,42,Validation check,j2,,0.27329695,0.38639286
+pca_d2,42,Validation check,j3,,0.41140172,0.476276
+pca_d2,42,Validation check,j4,,0.24935643,0.37871554
+pca_d2,42,Validation check,j5,,0.47298378,0.4643558
+pca_d2,42,Validation check,j6,,0.27038625,0.33205175
+pca_d2,42,Test,j1,,0.4594351,0.5339481
+pca_d2,42,Test,j2,,0.27398038,0.38730475
+pca_d2,42,Test,j3,,0.42044136,0.47691685
+pca_d2,42,Test,j4,,0.24143022,0.37088102
+pca_d2,42,Test,j5,,0.46405187,0.46222585
+pca_d2,42,Test,j6,,0.24861106,0.32340264
+pca_d3,42,Training,j1,,0.459309,0.5397894
+pca_d3,42,Training,j2,,0.16927311,0.32852006
+pca_d3,42,Training,j3,,0.06633319,0.18959878
+pca_d3,42,Training,j4,,0.19300877,0.31004032
+pca_d3,42,Training,j5,,0.12546687,0.29392233
+pca_d3,42,Training,j6,,0.12871975,0.24947612
+pca_d3,42,Validation tune,j1,,0.48267707,0.55204844
+pca_d3,42,Validation tune,j2,,0.17534637,0.33373892
+pca_d3,42,Validation tune,j3,,0.06473847,0.18678997
+pca_d3,42,Validation tune,j4,,0.17817411,0.30502146
+pca_d3,42,Validation tune,j5,,0.13060294,0.3000668
+pca_d3,42,Validation tune,j6,,0.12072736,0.24667063
+pca_d3,42,Validation check,j1,,0.44430894,0.5291272
+pca_d3,42,Validation check,j2,,0.16416952,0.32343686
+pca_d3,42,Validation check,j3,,0.069436185,0.19446817
+pca_d3,42,Validation check,j4,,0.20638455,0.31545076
+pca_d3,42,Validation check,j5,,0.12433238,0.29091772
+pca_d3,42,Validation check,j6,,0.13563427,0.25085357
+pca_d3,42,Test,j1,,0.45842102,0.53904456
+pca_d3,42,Test,j2,,0.16761261,0.32790542
+pca_d3,42,Test,j3,,0.066710636,0.19077694
+pca_d3,42,Test,j4,,0.18813188,0.3076039
+pca_d3,42,Test,j5,,0.1266652,0.29427478
+pca_d3,42,Test,j6,,0.12441405,0.24601081
+pca_d4,42,Training,j1,,0.00011808623,0.007432923
+pca_d4,42,Training,j2,,0.04932741,0.16183221
+pca_d4,42,Training,j3,,0.06592696,0.184233
+pca_d4,42,Training,j4,,0.1713193,0.26104894
+pca_d4,42,Training,j5,,0.023468474,0.111764245
+pca_d4,42,Training,j6,,0.10711785,0.19893338
+pca_d4,42,Validation tune,j1,,0.00012109572,0.0075023053
+pca_d4,42,Validation tune,j2,,0.04922999,0.15998313
+pca_d4,42,Validation tune,j3,,0.064331114,0.18103296
+pca_d4,42,Validation tune,j4,,0.15564571,0.25344643
+pca_d4,42,Validation tune,j5,,0.023500228,0.11061159
+pca_d4,42,Validation tune,j6,,0.097854815,0.19331425
+pca_d4,42,Validation check,j1,,0.000117863994,0.007443904
+pca_d4,42,Validation check,j2,,0.0507782,0.1650641
+pca_d4,42,Validation check,j3,,0.06889749,0.18931839
+pca_d4,42,Validation check,j4,,0.18495993,0.26756394
+pca_d4,42,Validation check,j5,,0.02410497,0.11385253
+pca_d4,42,Validation check,j6,,0.11473296,0.20288356
+pca_d4,42,Test,j1,,0.000118315365,0.0074382257
+pca_d4,42,Test,j2,,0.04983372,0.1629882
+pca_d4,42,Test,j3,,0.06619449,0.18545295
+pca_d4,42,Test,j4,,0.1658322,0.25870043
+pca_d4,42,Test,j5,,0.023728304,0.11254515
+pca_d4,42,Test,j6,,0.10315066,0.19683458
+pca_d5,42,Training,j1,,0.00011807224,0.007439803
+pca_d5,42,Training,j2,,0.026570575,0.11158594
+pca_d5,42,Training,j3,,0.023092275,0.10403285
+pca_d5,42,Training,j4,,0.0047839447,0.047355786
+pca_d5,42,Training,j5,,0.01334615,0.079088494
+pca_d5,42,Training,j6,,0.017322801,0.090098724
+pca_d5,42,Validation tune,j1,,0.00012111786,0.007509372
+pca_d5,42,Validation tune,j2,,0.02725407,0.11264625
+pca_d5,42,Validation tune,j3,,0.023684677,0.10501074
+pca_d5,42,Validation tune,j4,,0.004906983,0.04779771
+pca_d5,42,Validation tune,j5,,0.013690207,0.079837
+pca_d5,42,Validation tune,j6,,0.017766058,0.090948656
+pca_d5,42,Validation check,j1,,0.000117855576,0.0074511943
+pca_d5,42,Validation check,j2,,0.026519882,0.11177317
+pca_d5,42,Validation check,j3,,0.023046693,0.10419714
+pca_d5,42,Validation check,j4,,0.0047747907,0.04742726
+pca_d5,42,Validation check,j5,,0.013321399,0.07921852
+pca_d5,42,Validation check,j6,,0.017287502,0.0902439
+pca_d5,42,Test,j1,,0.00011833416,0.007445851
+pca_d5,42,Test,j2,,0.02662771,0.11169341
+pca_d5,42,Test,j3,,0.023140298,0.10412255
+pca_d5,42,Test,j4,,0.004794207,0.047393378
+pca_d5,42,Test,j5,,0.013375514,0.07916174
+pca_d5,42,Test,j6,,0.017357742,0.090179436
+base_d1,42,Training,j1,,0.07730148,0.1406791
+base_d1,42,Training,j2,,0.15774344,0.2344868
+base_d1,42,Training,j3,,0.1680315,0.23748185
+base_d1,42,Training,j4,,0.16582935,0.23084274
+base_d1,42,Training,j5,,0.22761352,0.27372372
+base_d1,42,Training,j6,,0.17142281,0.24388206
+base_d1,42,Validation tune,j1,,0.07608695,0.14246081
+base_d1,42,Validation tune,j2,,0.17164421,0.24169156
+base_d1,42,Validation tune,j3,,0.17370658,0.23826356
+base_d1,42,Validation tune,j4,,0.16517913,0.23020549
+base_d1,42,Validation tune,j5,,0.22544132,0.2706509
+base_d1,42,Validation tune,j6,,0.16163844,0.23914352
+base_d1,42,Validation check,j1,,0.08456151,0.14297567
+base_d1,42,Validation check,j2,,0.16576016,0.2427377
+base_d1,42,Validation check,j3,,0.17170133,0.23761389
+base_d1,42,Validation check,j4,,0.16107282,0.22757123
+base_d1,42,Validation check,j5,,0.233454,0.2781054
+base_d1,42,Validation check,j6,,0.16854852,0.2420095
+base_d1,42,Test,j1,,0.08106261,0.1434028
+base_d1,42,Test,j2,,0.16492742,0.23958482
+base_d1,42,Test,j3,,0.16676377,0.2376425
+base_d1,42,Test,j4,,0.15975821,0.22993384
+base_d1,42,Test,j5,,0.22382638,0.27027702
+base_d1,42,Test,j6,,0.1692929,0.2446717
+base_d1,43,Training,j1,,0.12751684,0.18699658
+base_d1,43,Training,j2,,0.19538708,0.30010203
+base_d1,43,Training,j3,,0.19107875,0.28624985
+base_d1,43,Training,j4,,0.16823457,0.24003448
+base_d1,43,Training,j5,,0.28861836,0.30865014
+base_d1,43,Training,j6,,0.18989262,0.2557995
+base_d1,43,Validation tune,j1,,0.13856293,0.19149695
+base_d1,43,Validation tune,j2,,0.19970836,0.30402645
+base_d1,43,Validation tune,j3,,0.19574212,0.2843293
+base_d1,43,Validation tune,j4,,0.16914415,0.24045494
+base_d1,43,Validation tune,j5,,0.29318407,0.30879807
+base_d1,43,Validation tune,j6,,0.18413174,0.2567308
+base_d1,43,Validation check,j1,,0.12755154,0.18908067
+base_d1,43,Validation check,j2,,0.20452762,0.30905187
+base_d1,43,Validation check,j3,,0.19788949,0.2880972
+base_d1,43,Validation check,j4,,0.17195426,0.24126546
+base_d1,43,Validation check,j5,,0.30120015,0.31592152
+base_d1,43,Validation check,j6,,0.20415838,0.26233426
+base_d1,43,Test,j1,,0.12755343,0.18746425
+base_d1,43,Test,j2,,0.19789892,0.30294546
+base_d1,43,Test,j3,,0.19641939,0.29139948
+base_d1,43,Test,j4,,0.16415916,0.23984715
+base_d1,43,Test,j5,,0.29020843,0.30771083
+base_d1,43,Test,j6,,0.19072591,0.25836515
+base_d2,42,Training,j1,,0.022619838,0.08440563
+base_d2,42,Training,j2,,0.082758,0.15685186
+base_d2,42,Training,j3,,0.049104523,0.1299908
+base_d2,42,Training,j4,,0.09383339,0.16713049
+base_d2,42,Training,j5,,0.06329185,0.14497814
+base_d2,42,Training,j6,,0.05376967,0.12911989
+base_d2,42,Validation tune,j1,,0.020461882,0.08125107
+base_d2,42,Validation tune,j2,,0.08996289,0.1631371
+base_d2,42,Validation tune,j3,,0.05034991,0.13147241
+base_d2,42,Validation tune,j4,,0.096355006,0.16837391
+base_d2,42,Validation tune,j5,,0.06830634,0.14935026
+base_d2,42,Validation tune,j6,,0.05418712,0.1289233
+base_d2,42,Validation check,j1,,0.022911562,0.08401251
+base_d2,42,Validation check,j2,,0.08471554,0.15898517
+base_d2,42,Validation check,j3,,0.046324104,0.12757012
+base_d2,42,Validation check,j4,,0.09401576,0.1651622
+base_d2,42,Validation check,j5,,0.06267653,0.14820568
+base_d2,42,Validation check,j6,,0.051775265,0.12637548
+base_d2,42,Test,j1,,0.021844486,0.08476001
+base_d2,42,Test,j2,,0.084012575,0.1576559
+base_d2,42,Test,j3,,0.047165535,0.12939094
+base_d2,42,Test,j4,,0.08934053,0.16611017
+base_d2,42,Test,j5,,0.06251764,0.14547412
+base_d2,42,Test,j6,,0.05420441,0.13040805
+base_d2,43,Training,j1,,0.027149528,0.08562141
+base_d2,43,Training,j2,,0.087141834,0.16584699
+base_d2,43,Training,j3,,0.037873093,0.11344862
+base_d2,43,Training,j4,,0.10425046,0.18591946
+base_d2,43,Training,j5,,0.07337423,0.1583307
+base_d2,43,Training,j6,,0.049390182,0.12574704
+base_d2,43,Validation tune,j1,,0.026019383,0.0837596
+base_d2,43,Validation tune,j2,,0.098512284,0.17367585
+base_d2,43,Validation tune,j3,,0.039160848,0.11349591
+base_d2,43,Validation tune,j4,,0.10991352,0.18853016
+base_d2,43,Validation tune,j5,,0.08058199,0.16449216
+base_d2,43,Validation tune,j6,,0.050446182,0.12525642
+base_d2,43,Validation check,j1,,0.02700255,0.085209526
+base_d2,43,Validation check,j2,,0.09137981,0.16965185
+base_d2,43,Validation check,j3,,0.036690403,0.11234148
+base_d2,43,Validation check,j4,,0.10617224,0.18820031
+base_d2,43,Validation check,j5,,0.0764472,0.1620533
+base_d2,43,Validation check,j6,,0.0486145,0.12504889
+base_d2,43,Test,j1,,0.026868701,0.08585134
+base_d2,43,Test,j2,,0.09079685,0.16895954
+base_d2,43,Test,j3,,0.040110487,0.11515153
+base_d2,43,Test,j4,,0.10078893,0.1852971
+base_d2,43,Test,j5,,0.07498333,0.16000356
+base_d2,43,Test,j6,,0.05040808,0.1268316
+base_d3,42,Training,j1,,0.012034837,0.0610855
+base_d3,42,Training,j2,,0.02491838,0.0887259
+base_d3,42,Training,j3,,0.016215606,0.07536852
+base_d3,42,Training,j4,,0.044137917,0.11251687
+base_d3,42,Training,j5,,0.028272266,0.09658768
+base_d3,42,Training,j6,,0.03812596,0.11061902
+base_d3,42,Validation tune,j1,,0.011760753,0.059702132
+base_d3,42,Validation tune,j2,,0.025074491,0.08990637
+base_d3,42,Validation tune,j3,,0.016491449,0.07623751
+base_d3,42,Validation tune,j4,,0.047241215,0.1151923
+base_d3,42,Validation tune,j5,,0.029190188,0.09767643
+base_d3,42,Validation tune,j6,,0.039716166,0.11183517
+base_d3,42,Validation check,j1,,0.012694403,0.062220804
+base_d3,42,Validation check,j2,,0.025385804,0.08965308
+base_d3,42,Validation check,j3,,0.015512461,0.07479377
+base_d3,42,Validation check,j4,,0.044389803,0.112627044
+base_d3,42,Validation check,j5,,0.029696796,0.098930486
+base_d3,42,Validation check,j6,,0.036493003,0.10965707
+base_d3,42,Test,j1,,0.011776101,0.060591687
+base_d3,42,Test,j2,,0.024180632,0.0888612
+base_d3,42,Test,j3,,0.015506377,0.07506111
+base_d3,42,Test,j4,,0.041296653,0.110537246
+base_d3,42,Test,j5,,0.027964523,0.09730524
+base_d3,42,Test,j6,,0.03842937,0.11092614
+base_d3,43,Training,j1,,0.007015363,0.050642714
+base_d3,43,Training,j2,,0.02708737,0.089312
+base_d3,43,Training,j3,,0.018370565,0.08150897
+base_d3,43,Training,j4,,0.030043487,0.101690635
+base_d3,43,Training,j5,,0.022219142,0.08176533
+base_d3,43,Training,j6,,0.028521422,0.10305782
+base_d3,43,Validation tune,j1,,0.0070160152,0.050245337
+base_d3,43,Validation tune,j2,,0.026773222,0.08988255
+base_d3,43,Validation tune,j3,,0.018452946,0.08209227
+base_d3,43,Validation tune,j4,,0.032851387,0.10508534
+base_d3,43,Validation tune,j5,,0.022018645,0.08211516
+base_d3,43,Validation tune,j6,,0.029985305,0.1051813
+base_d3,43,Validation check,j1,,0.0069351085,0.050990433
+base_d3,43,Validation check,j2,,0.023918988,0.08670356
+base_d3,43,Validation check,j3,,0.016938895,0.080111995
+base_d3,43,Validation check,j4,,0.029042607,0.10096544
+base_d3,43,Validation check,j5,,0.022495627,0.08238128
+base_d3,43,Validation check,j6,,0.027932156,0.102956094
+base_d3,43,Test,j1,,0.0069607375,0.050388113
+base_d3,43,Test,j2,,0.027993467,0.08954616
+base_d3,43,Test,j3,,0.017689621,0.081258275
+base_d3,43,Test,j4,,0.030015934,0.10151762
+base_d3,43,Test,j5,,0.022540923,0.08233803
+base_d3,43,Test,j6,,0.029112255,0.10435549
+base_d4,42,Training,j1,,0.0030956806,0.038447767
+base_d4,42,Training,j2,,0.008139244,0.063615784
+base_d4,42,Training,j3,,0.01190757,0.058015928
+base_d4,42,Training,j4,,0.009257977,0.058795143
+base_d4,42,Training,j5,,0.0046252883,0.04486091
+base_d4,42,Training,j6,,0.0130209485,0.071088426
+base_d4,42,Validation tune,j1,,0.0029345306,0.03766487
+base_d4,42,Validation tune,j2,,0.007952782,0.06411586
+base_d4,42,Validation tune,j3,,0.011842673,0.058118325
+base_d4,42,Validation tune,j4,,0.0086492,0.058165383
+base_d4,42,Validation tune,j5,,0.0047025764,0.045218237
+base_d4,42,Validation tune,j6,,0.013566272,0.07299764
+base_d4,42,Validation check,j1,,0.0030861082,0.03859946
+base_d4,42,Validation check,j2,,0.008145319,0.063509755
+base_d4,42,Validation check,j3,,0.011908523,0.058166232
+base_d4,42,Validation check,j4,,0.0086060865,0.05641243
+base_d4,42,Validation check,j5,,0.004543287,0.044390514
+base_d4,42,Validation check,j6,,0.012263705,0.069226794
+base_d4,42,Test,j1,,0.0028854113,0.03750946
+base_d4,42,Test,j2,,0.007878782,0.06368978
+base_d4,42,Test,j3,,0.011911647,0.05871221
+base_d4,42,Test,j4,,0.008941545,0.058387317
+base_d4,42,Test,j5,,0.0046609393,0.04523657
+base_d4,42,Test,j6,,0.013602678,0.07250819
+base_d4,43,Training,j1,,0.0025084794,0.029945204
+base_d4,43,Training,j2,,0.0064411047,0.044694412
+base_d4,43,Training,j3,,0.01159397,0.05786536
+base_d4,43,Training,j4,,0.0052321428,0.03686945
+base_d4,43,Training,j5,,0.005725714,0.046177723
+base_d4,43,Training,j6,,0.007523959,0.045395263
+base_d4,43,Validation tune,j1,,0.002401307,0.029283334
+base_d4,43,Validation tune,j2,,0.006411917,0.04450394
+base_d4,43,Validation tune,j3,,0.011449997,0.058064446
+base_d4,43,Validation tune,j4,,0.0051174066,0.036766723
+base_d4,43,Validation tune,j5,,0.0055478015,0.045904834
+base_d4,43,Validation tune,j6,,0.007866402,0.045566194
+base_d4,43,Validation check,j1,,0.0025399826,0.030664485
+base_d4,43,Validation check,j2,,0.006330567,0.044751022
+base_d4,43,Validation check,j3,,0.011327678,0.05766273
+base_d4,43,Validation check,j4,,0.004722371,0.035772562
+base_d4,43,Validation check,j5,,0.005335708,0.045025066
+base_d4,43,Validation check,j6,,0.0068955505,0.04404818
+base_d4,43,Test,j1,,0.002396962,0.029518234
+base_d4,43,Test,j2,,0.006302596,0.044976603
+base_d4,43,Test,j3,,0.011614007,0.058730375
+base_d4,43,Test,j4,,0.0048718937,0.0371268
+base_d4,43,Test,j5,,0.00562296,0.046343252
+base_d4,43,Test,j6,,0.007788787,0.04645229
+base_d5,42,Training,j1,,0.0023079398,0.027613062
+base_d5,42,Training,j2,,0.0010059202,0.020550417
+base_d5,42,Training,j3,,0.0016561209,0.020454736
+base_d5,42,Training,j4,,0.00033741593,0.0105691645
+base_d5,42,Training,j5,,0.0010019174,0.019508185
+base_d5,42,Training,j6,,0.00092103105,0.01701314
+base_d5,42,Validation tune,j1,,0.0021902965,0.026674654
+base_d5,42,Validation tune,j2,,0.0010610853,0.020671697
+base_d5,42,Validation tune,j3,,0.0017458566,0.020211995
+base_d5,42,Validation tune,j4,,0.00026278658,0.01029594
+base_d5,42,Validation tune,j5,,0.0010182973,0.019708417
+base_d5,42,Validation tune,j6,,0.00093700364,0.017078541
+base_d5,42,Validation check,j1,,0.0023082471,0.027658775
+base_d5,42,Validation check,j2,,0.00091692444,0.020259643
+base_d5,42,Validation check,j3,,0.0015727975,0.019914668
+base_d5,42,Validation check,j4,,0.00026466814,0.010434882
+base_d5,42,Validation check,j5,,0.00096737564,0.01941718
+base_d5,42,Validation check,j6,,0.00086939026,0.016686719
+base_d5,42,Test,j1,,0.0022911304,0.027603589
+base_d5,42,Test,j2,,0.0009926251,0.020579048
+base_d5,42,Test,j3,,0.0017871149,0.02109143
+base_d5,42,Test,j4,,0.0002544839,0.010438257
+base_d5,42,Test,j5,,0.0010760239,0.019858895
+base_d5,42,Test,j6,,0.0010113935,0.017413642
+base_d5,43,Training,j1,,0.002078681,0.026075313
+base_d5,43,Training,j2,,0.00084938353,0.018691134
+base_d5,43,Training,j3,,0.0014423721,0.02126327
+base_d5,43,Training,j4,,0.00047585968,0.013295302
+base_d5,43,Training,j5,,0.00066989707,0.014278153
+base_d5,43,Training,j6,,0.0012793083,0.016329154
+base_d5,43,Validation tune,j1,,0.0019379524,0.025393737
+base_d5,43,Validation tune,j2,,0.00088144356,0.018737294
+base_d5,43,Validation tune,j3,,0.0014960585,0.021260679
+base_d5,43,Validation tune,j4,,0.00045724533,0.013239442
+base_d5,43,Validation tune,j5,,0.0006443532,0.014051424
+base_d5,43,Validation tune,j6,,0.0014037808,0.016675439
+base_d5,43,Validation check,j1,,0.0020357317,0.026005432
+base_d5,43,Validation check,j2,,0.00079365284,0.018345376
+base_d5,43,Validation check,j3,,0.0013159757,0.020729747
+base_d5,43,Validation check,j4,,0.00037045006,0.012730879
+base_d5,43,Validation check,j5,,0.0006389665,0.014091271
+base_d5,43,Validation check,j6,,0.0011439212,0.01573257
+base_d5,43,Test,j1,,0.0019918333,0.025900798
+base_d5,43,Test,j2,,0.0008461941,0.018782353
+base_d5,43,Test,j3,,0.0014182392,0.021466617
+base_d5,43,Test,j4,,0.00047116718,0.013399912
+base_d5,43,Test,j5,,0.00064571615,0.014326002
+base_d5,43,Test,j6,,0.0014040145,0.016836032
+non_failure_d3,42,Training,j1,,0.006380423,0.0481226
+non_failure_d3,42,Training,j2,,0.023254713,0.08348709
+non_failure_d3,42,Training,j3,,0.017138276,0.075892076
+non_failure_d3,42,Training,j4,,0.04971549,0.118298166
+non_failure_d3,42,Training,j5,,0.030960599,0.10547651
+non_failure_d3,42,Training,j6,,0.036226884,0.10405161
+non_failure_d3,42,Validation tune,j1,,0.0062995316,0.047775723
+non_failure_d3,42,Validation tune,j2,,0.024582902,0.08435173
+non_failure_d3,42,Validation tune,j3,,0.0185924,0.077642985
+non_failure_d3,42,Validation tune,j4,,0.05381852,0.12266768
+non_failure_d3,42,Validation tune,j5,,0.032903537,0.10754698
+non_failure_d3,42,Validation tune,j6,,0.038042586,0.10563923
+non_failure_d3,42,Validation check,j1,,0.0066352147,0.04896958
+non_failure_d3,42,Validation check,j2,,0.02495001,0.08545956
+non_failure_d3,42,Validation check,j3,,0.016625889,0.074723184
+non_failure_d3,42,Validation check,j4,,0.051424053,0.11924919
+non_failure_d3,42,Validation check,j5,,0.031537205,0.10602118
+non_failure_d3,42,Validation check,j6,,0.034412563,0.102195896
+non_failure_d3,42,Test,j1,,0.0063604806,0.047995202
+non_failure_d3,42,Test,j2,,0.024192385,0.08414495
+non_failure_d3,42,Test,j3,,0.016980182,0.07518929
+non_failure_d3,42,Test,j4,,0.04712269,0.118053995
+non_failure_d3,42,Test,j5,,0.032087777,0.10653468
+non_failure_d3,42,Test,j6,,0.03698945,0.1058506
+non_failure_d3,43,Training,j1,,0.008702209,0.054042354
+non_failure_d3,43,Training,j2,,0.026030162,0.08870753
+non_failure_d3,43,Training,j3,,0.014820394,0.06733487
+non_failure_d3,43,Training,j4,,0.03682004,0.100689374
+non_failure_d3,43,Training,j5,,0.029924925,0.09472579
+non_failure_d3,43,Training,j6,,0.03657203,0.11085284
+non_failure_d3,43,Validation tune,j1,,0.008507344,0.05322648
+non_failure_d3,43,Validation tune,j2,,0.02632528,0.089050144
+non_failure_d3,43,Validation tune,j3,,0.014787176,0.06784003
+non_failure_d3,43,Validation tune,j4,,0.04146159,0.10486683
+non_failure_d3,43,Validation tune,j5,,0.030026283,0.09477351
+non_failure_d3,43,Validation tune,j6,,0.039576247,0.113829926
+non_failure_d3,43,Validation check,j1,,0.009574118,0.055600718
+non_failure_d3,43,Validation check,j2,,0.027356647,0.090544015
+non_failure_d3,43,Validation check,j3,,0.014855057,0.068083204
+non_failure_d3,43,Validation check,j4,,0.039141312,0.1034417
+non_failure_d3,43,Validation check,j5,,0.030493762,0.09640744
+non_failure_d3,43,Validation check,j6,,0.037053984,0.11104319
+non_failure_d3,43,Test,j1,,0.009080961,0.054740217
+non_failure_d3,43,Test,j2,,0.026240196,0.0896385
+non_failure_d3,43,Test,j3,,0.0146249905,0.067738965
+non_failure_d3,43,Test,j4,,0.03648343,0.10117473
+non_failure_d3,43,Test,j5,,0.029635897,0.09589143
+non_failure_d3,43,Test,j6,,0.036488555,0.111557074
+optuna_selected,42,Training,j1,,0.0018981646,0.024753492
+optuna_selected,42,Training,j2,,0.00053950737,0.013632009
+optuna_selected,42,Training,j3,,0.00060137204,0.015849227
+optuna_selected,42,Training,j4,,0.00019940989,0.009287587
+optuna_selected,42,Training,j5,,0.0003688792,0.012925938
+optuna_selected,42,Training,j6,,0.00026960275,0.010794647
+optuna_selected,42,Validation tune,j1,,0.0017512331,0.023960713
+optuna_selected,42,Validation tune,j2,,0.0005076402,0.013478098
+optuna_selected,42,Validation tune,j3,,0.0005555642,0.015939709
+optuna_selected,42,Validation tune,j4,,0.00020278002,0.009297873
+optuna_selected,42,Validation tune,j5,,0.0004021339,0.01325442
+optuna_selected,42,Validation tune,j6,,0.0003210392,0.0110903075
+optuna_selected,42,Validation check,j1,,0.0019136448,0.025048757
+optuna_selected,42,Validation check,j2,,0.0005205003,0.013744125
+optuna_selected,42,Validation check,j3,,0.00061428355,0.016091602
+optuna_selected,42,Validation check,j4,,0.00020421273,0.009408622
+optuna_selected,42,Validation check,j5,,0.0003586296,0.012855612
+optuna_selected,42,Validation check,j6,,0.00027026536,0.010674133
+optuna_selected,42,Test,j1,,0.0018300907,0.024492748
+optuna_selected,42,Test,j2,,0.0005044238,0.013783633
+optuna_selected,42,Test,j3,,0.0005769432,0.015903434
+optuna_selected,42,Test,j4,,0.00019858354,0.009319087
+optuna_selected,42,Test,j5,,0.00038795243,0.0130575
+optuna_selected,42,Test,j6,,0.00031381092,0.010996869
+optuna_selected,43,Training,j1,,0.0018995049,0.02656698
+optuna_selected,43,Training,j2,,0.0008841749,0.022676257
+optuna_selected,43,Training,j3,,0.0005579055,0.013802974
+optuna_selected,43,Training,j4,,0.00058047817,0.012706596
+optuna_selected,43,Training,j5,,0.00044197726,0.0119594
+optuna_selected,43,Training,j6,,0.00050460786,0.015399622
+optuna_selected,43,Validation tune,j1,,0.00179566,0.026114468
+optuna_selected,43,Validation tune,j2,,0.0008918204,0.022490403
+optuna_selected,43,Validation tune,j3,,0.00054888,0.013582129
+optuna_selected,43,Validation tune,j4,,0.0006010512,0.01275866
+optuna_selected,43,Validation tune,j5,,0.00046070127,0.012091381
+optuna_selected,43,Validation tune,j6,,0.00058186305,0.015873939
+optuna_selected,43,Validation check,j1,,0.0019170931,0.026791172
+optuna_selected,43,Validation check,j2,,0.0008483033,0.02231775
+optuna_selected,43,Validation check,j3,,0.0005694831,0.013751916
+optuna_selected,43,Validation check,j4,,0.0005735671,0.012652357
+optuna_selected,43,Validation check,j5,,0.0004497547,0.012040098
+optuna_selected,43,Validation check,j6,,0.0005544049,0.015312659
+optuna_selected,43,Test,j1,,0.001853632,0.02639624
+optuna_selected,43,Test,j2,,0.0008619225,0.022482608
+optuna_selected,43,Test,j3,,0.00054480357,0.013803972
+optuna_selected,43,Test,j4,,0.0005742193,0.012727402
+optuna_selected,43,Test,j5,,0.00045497407,0.012119567
+optuna_selected,43,Test,j6,,0.0005308201,0.015378191
+object_cctv_d3,42,Training,j1,감시카메라,0.010278987,0.062371314
+object_cctv_d3,42,Training,j2,감시카메라,0.089713186,0.17026189
+object_cctv_d3,42,Training,j3,감시카메라,0.032428823,0.10889219
+object_cctv_d3,42,Training,j4,감시카메라,0.06647267,0.14628522
+object_cctv_d3,42,Training,j5,감시카메라,0.05620093,0.13519399
+object_cctv_d3,42,Training,j6,감시카메라,0.05175021,0.13558175
+object_cctv_d3,42,Validation tune,j1,감시카메라,0.005732473,0.049669232
+object_cctv_d3,42,Validation tune,j2,감시카메라,0.08022668,0.15219046
+object_cctv_d3,42,Validation tune,j3,감시카메라,0.013331517,0.06932936
+object_cctv_d3,42,Validation tune,j4,감시카메라,0.04619173,0.12932129
+object_cctv_d3,42,Validation tune,j5,감시카메라,0.04417565,0.1253772
+object_cctv_d3,42,Validation tune,j6,감시카메라,0.04129975,0.11589144
+object_cctv_d3,42,Validation check,j1,감시카메라,0.01017237,0.067952074
+object_cctv_d3,42,Validation check,j2,감시카메라,0.06694821,0.15320757
+object_cctv_d3,42,Validation check,j3,감시카메라,0.049342006,0.1472753
+object_cctv_d3,42,Validation check,j4,감시카메라,0.07612264,0.2033083
+object_cctv_d3,42,Validation check,j5,감시카메라,0.27524632,0.21099456
+object_cctv_d3,42,Validation check,j6,감시카메라,0.18179272,0.19064829
+object_cctv_d3,42,Test,j1,감시카메라,0.0042253523,0.04847824
+object_cctv_d3,42,Test,j2,감시카메라,0.07888599,0.18333001
+object_cctv_d3,42,Test,j3,감시카메라,0.025564257,0.0952865
+object_cctv_d3,42,Test,j4,감시카메라,0.050114322,0.14695646
+object_cctv_d3,42,Test,j5,감시카메라,0.060240794,0.14368145
+object_cctv_d3,42,Test,j6,감시카메라,0.08211827,0.18361403
+object_cctv_d3,43,Training,j1,감시카메라,0.027202658,0.094416894
+object_cctv_d3,43,Training,j2,감시카메라,0.082712315,0.16824156
+object_cctv_d3,43,Training,j3,감시카메라,0.02323027,0.09982468
+object_cctv_d3,43,Training,j4,감시카메라,0.07590576,0.1602033
+object_cctv_d3,43,Training,j5,감시카메라,0.032732643,0.110806964
+object_cctv_d3,43,Training,j6,감시카메라,0.046554253,0.1335551
+object_cctv_d3,43,Validation tune,j1,감시카메라,0.047010165,0.13524912
+object_cctv_d3,43,Validation tune,j2,감시카메라,0.118713304,0.20369518
+object_cctv_d3,43,Validation tune,j3,감시카메라,0.009910903,0.063989826
+object_cctv_d3,43,Validation tune,j4,감시카메라,0.048167344,0.14141904
+object_cctv_d3,43,Validation tune,j5,감시카메라,0.035385218,0.11585682
+object_cctv_d3,43,Validation tune,j6,감시카메라,0.052768815,0.12548086
+object_cctv_d3,43,Validation check,j1,감시카메라,0.018735643,0.1028785
+object_cctv_d3,43,Validation check,j2,감시카메라,0.08806414,0.19657192
+object_cctv_d3,43,Validation check,j3,감시카메라,0.059594024,0.15542184
+object_cctv_d3,43,Validation check,j4,감시카메라,0.10962264,0.23993239
+object_cctv_d3,43,Validation check,j5,감시카메라,0.11101671,0.15992525
+object_cctv_d3,43,Validation check,j6,감시카메라,0.05899116,0.15911932
+object_cctv_d3,43,Test,j1,감시카메라,0.022496903,0.10028105
+object_cctv_d3,43,Test,j2,감시카메라,0.07612119,0.17104207
+object_cctv_d3,43,Test,j3,감시카메라,0.018432276,0.08961434
+object_cctv_d3,43,Test,j4,감시카메라,0.059545822,0.15808283
+object_cctv_d3,43,Test,j5,감시카메라,0.020211935,0.092925504
+object_cctv_d3,43,Test,j6,감시카메라,0.033328738,0.12310766
+object_mouse_d3,42,Training,j1,마우스,0.1195493,0.18905067
+object_mouse_d3,42,Training,j2,마우스,0.02082583,0.09044661
+object_mouse_d3,42,Training,j3,마우스,0.026223246,0.09657622
+object_mouse_d3,42,Training,j4,마우스,0.07504776,0.158262
+object_mouse_d3,42,Training,j5,마우스,0.024853036,0.09069702
+object_mouse_d3,42,Training,j6,마우스,0.028392792,0.09679833
+object_mouse_d3,42,Validation tune,j1,마우스,0.30897224,0.3219283
+object_mouse_d3,42,Validation tune,j2,마우스,0.016467003,0.084906965
+object_mouse_d3,42,Validation tune,j3,마우스,0.020223437,0.08292542
+object_mouse_d3,42,Validation tune,j4,마우스,0.08298015,0.18857783
+object_mouse_d3,42,Validation tune,j5,마우스,0.015036846,0.07399757
+object_mouse_d3,42,Validation tune,j6,마우스,0.040412005,0.117870025
+object_mouse_d3,42,Validation check,j1,마우스,0.14381832,0.20646736
+object_mouse_d3,42,Validation check,j2,마우스,0.03717617,0.13038746
+object_mouse_d3,42,Validation check,j3,마우스,0.024367172,0.106038034
+object_mouse_d3,42,Validation check,j4,마우스,0.11998549,0.23593622
+object_mouse_d3,42,Validation check,j5,마우스,0.044134334,0.1454971
+object_mouse_d3,42,Validation check,j6,마우스,0.033136,0.10685751
+object_mouse_d3,42,Test,j1,마우스,0.17017283,0.20751564
+object_mouse_d3,42,Test,j2,마우스,0.026468955,0.09153968
+object_mouse_d3,42,Test,j3,마우스,0.03221668,0.1089332
+object_mouse_d3,42,Test,j4,마우스,0.06111349,0.15440029
+object_mouse_d3,42,Test,j5,마우스,0.017126214,0.07517992
+object_mouse_d3,42,Test,j6,마우스,0.038583048,0.10858481
+object_mouse_d3,43,Training,j1,마우스,0.10201403,0.18222502
+object_mouse_d3,43,Training,j2,마우스,0.025729394,0.095521115
+object_mouse_d3,43,Training,j3,마우스,0.022621393,0.09800943
+object_mouse_d3,43,Training,j4,마우스,0.08862868,0.17454736
+object_mouse_d3,43,Training,j5,마우스,0.034339525,0.10990357
+object_mouse_d3,43,Training,j6,마우스,0.028304297,0.10090329
+object_mouse_d3,43,Validation tune,j1,마우스,0.15928271,0.20716403
+object_mouse_d3,43,Validation tune,j2,마우스,0.052650023,0.12649974
+object_mouse_d3,43,Validation tune,j3,마우스,0.022560015,0.09850765
+object_mouse_d3,43,Validation tune,j4,마우스,0.06534704,0.18135439
+object_mouse_d3,43,Validation tune,j5,마우스,0.015644886,0.08516307
+object_mouse_d3,43,Validation tune,j6,마우스,0.033782173,0.11956365
+object_mouse_d3,43,Validation check,j1,마우스,0.15653288,0.2398941
+object_mouse_d3,43,Validation check,j2,마우스,0.033459622,0.120085604
+object_mouse_d3,43,Validation check,j3,마우스,0.029866423,0.13681264
+object_mouse_d3,43,Validation check,j4,마우스,0.15021254,0.2593199
+object_mouse_d3,43,Validation check,j5,마우스,0.06858738,0.15713136
+object_mouse_d3,43,Validation check,j6,마우스,0.019562451,0.09107626
+object_mouse_d3,43,Test,j1,마우스,0.14608082,0.20248397
+object_mouse_d3,43,Test,j2,마우스,0.04316099,0.10616153
+object_mouse_d3,43,Test,j3,마우스,0.0153128,0.08012141
+object_mouse_d3,43,Test,j4,마우스,0.058631476,0.14498107
+object_mouse_d3,43,Test,j5,마우스,0.019759994,0.09245158
+object_mouse_d3,43,Test,j6,마우스,0.03859445,0.106763005
+object_egg_d3,42,Training,j1,계란,0.044101413,0.12264254
+object_egg_d3,42,Training,j2,계란,0.015731752,0.08036507
+object_egg_d3,42,Training,j3,계란,0.022012245,0.0860975
+object_egg_d3,42,Training,j4,계란,0.063900754,0.14035465
+object_egg_d3,42,Training,j5,계란,0.038943417,0.12675321
+object_egg_d3,42,Training,j6,계란,0.038260497,0.11212904
+object_egg_d3,42,Validation tune,j1,계란,0.08740589,0.15831605
+object_egg_d3,42,Validation tune,j2,계란,0.017817046,0.08283161
+object_egg_d3,42,Validation tune,j3,계란,0.03408015,0.11545404
+object_egg_d3,42,Validation tune,j4,계란,0.06276328,0.15432763
+object_egg_d3,42,Validation tune,j5,계란,0.040571652,0.14270465
+object_egg_d3,42,Validation tune,j6,계란,0.03505852,0.10437739
+object_egg_d3,42,Validation check,j1,계란,0.04715437,0.13138166
+object_egg_d3,42,Validation check,j2,계란,0.014692983,0.09202139
+object_egg_d3,42,Validation check,j3,계란,0.031010933,0.11659435
+object_egg_d3,42,Validation check,j4,계란,0.057324287,0.15545963
+object_egg_d3,42,Validation check,j5,계란,0.047377102,0.14610416
+object_egg_d3,42,Validation check,j6,계란,0.03145428,0.12101218
+object_egg_d3,42,Test,j1,계란,0.07595965,0.13514441
+object_egg_d3,42,Test,j2,계란,0.011281921,0.07089041
+object_egg_d3,42,Test,j3,계란,0.01981351,0.081838906
+object_egg_d3,42,Test,j4,계란,0.06626329,0.15525371
+object_egg_d3,42,Test,j5,계란,0.042036284,0.12457051
+object_egg_d3,42,Test,j6,계란,0.049251128,0.12859723
+object_egg_d3,43,Training,j1,계란,0.007755269,0.056571223
+object_egg_d3,43,Training,j2,계란,0.045046076,0.120941296
+object_egg_d3,43,Training,j3,계란,0.017628917,0.083395414
+object_egg_d3,43,Training,j4,계란,0.05428263,0.13065676
+object_egg_d3,43,Training,j5,계란,0.027774587,0.10901402
+object_egg_d3,43,Training,j6,계란,0.044580504,0.13623436
+object_egg_d3,43,Validation tune,j1,계란,0.008536682,0.057576068
+object_egg_d3,43,Validation tune,j2,계란,0.06915695,0.16032012
+object_egg_d3,43,Validation tune,j3,계란,0.024119774,0.096002296
+object_egg_d3,43,Validation tune,j4,계란,0.055975255,0.13427503
+object_egg_d3,43,Validation tune,j5,계란,0.036102064,0.13372844
+object_egg_d3,43,Validation tune,j6,계란,0.030893166,0.12102526
+object_egg_d3,43,Validation check,j1,계란,0.011087642,0.07128975
+object_egg_d3,43,Validation check,j2,계란,0.09324009,0.20294356
+object_egg_d3,43,Validation check,j3,계란,0.026886193,0.1204163
+object_egg_d3,43,Validation check,j4,계란,0.08260604,0.1801398
+object_egg_d3,43,Validation check,j5,계란,0.039283533,0.14815158
+object_egg_d3,43,Validation check,j6,계란,0.047410898,0.16245613
+object_egg_d3,43,Test,j1,계란,0.015775684,0.074047595
+object_egg_d3,43,Test,j2,계란,0.07570474,0.14773475
+object_egg_d3,43,Test,j3,계란,0.017105175,0.083979346
+object_egg_d3,43,Test,j4,계란,0.08888184,0.17888533
+object_egg_d3,43,Test,j5,계란,0.031384293,0.11719958
+object_egg_d3,43,Test,j6,계란,0.04813194,0.14262776
+object_air_pump_d3,42,Training,j1,휴대용에어펌프,0.011320423,0.06425368
+object_air_pump_d3,42,Training,j2,휴대용에어펌프,0.03620868,0.115996644
+object_air_pump_d3,42,Training,j3,휴대용에어펌프,0.0183877,0.082044244
+object_air_pump_d3,42,Training,j4,휴대용에어펌프,0.055116717,0.11891516
+object_air_pump_d3,42,Training,j5,휴대용에어펌프,0.037978563,0.11732567
+object_air_pump_d3,42,Training,j6,휴대용에어펌프,0.037820116,0.10820703
+object_air_pump_d3,42,Validation tune,j1,휴대용에어펌프,0.0032499766,0.040273443
+object_air_pump_d3,42,Validation tune,j2,휴대용에어펌프,0.050864242,0.13371325
+object_air_pump_d3,42,Validation tune,j3,휴대용에어펌프,0.021075023,0.09005051
+object_air_pump_d3,42,Validation tune,j4,휴대용에어펌프,0.046672806,0.10798984
+object_air_pump_d3,42,Validation tune,j5,휴대용에어펌프,0.048647583,0.132626
+object_air_pump_d3,42,Validation tune,j6,휴대용에어펌프,0.031546522,0.097403
+object_air_pump_d3,42,Validation check,j1,휴대용에어펌프,0.021850593,0.07759576
+object_air_pump_d3,42,Validation check,j2,휴대용에어펌프,0.054059546,0.14398205
+object_air_pump_d3,42,Validation check,j3,휴대용에어펌프,0.011143548,0.07234658
+object_air_pump_d3,42,Validation check,j4,휴대용에어펌프,0.03287798,0.09701448
+object_air_pump_d3,42,Validation check,j5,휴대용에어펌프,0.070404105,0.14978912
+object_air_pump_d3,42,Validation check,j6,휴대용에어펌프,0.05700435,0.12594756
+object_air_pump_d3,42,Test,j1,휴대용에어펌프,0.0071085067,0.0536225
+object_air_pump_d3,42,Test,j2,휴대용에어펌프,0.046960037,0.12072049
+object_air_pump_d3,42,Test,j3,휴대용에어펌프,0.01992317,0.08040522
+object_air_pump_d3,42,Test,j4,휴대용에어펌프,0.043900065,0.11710871
+object_air_pump_d3,42,Test,j5,휴대용에어펌프,0.04684825,0.123340234
+object_air_pump_d3,42,Test,j6,휴대용에어펌프,0.033732224,0.11201446
+object_air_pump_d3,43,Training,j1,휴대용에어펌프,0.0050170426,0.046161637
+object_air_pump_d3,43,Training,j2,휴대용에어펌프,0.059514787,0.13349302
+object_air_pump_d3,43,Training,j3,휴대용에어펌프,0.017444942,0.074676216
+object_air_pump_d3,43,Training,j4,휴대용에어펌프,0.03245626,0.09861196
+object_air_pump_d3,43,Training,j5,휴대용에어펌프,0.041847814,0.13344614
+object_air_pump_d3,43,Training,j6,휴대용에어펌프,0.018993922,0.07882421
+object_air_pump_d3,43,Validation tune,j1,휴대용에어펌프,0.0068757785,0.042538792
+object_air_pump_d3,43,Validation tune,j2,휴대용에어펌프,0.09485788,0.1530475
+object_air_pump_d3,43,Validation tune,j3,휴대용에어펌프,0.02920193,0.09838789
+object_air_pump_d3,43,Validation tune,j4,휴대용에어펌프,0.049377378,0.11320302
+object_air_pump_d3,43,Validation tune,j5,휴대용에어펌프,0.05678366,0.15618089
+object_air_pump_d3,43,Validation tune,j6,휴대용에어펌프,0.02404326,0.08474653
+object_air_pump_d3,43,Validation check,j1,휴대용에어펌프,0.010733356,0.059496075
+object_air_pump_d3,43,Validation check,j2,휴대용에어펌프,0.09519219,0.1743113
+object_air_pump_d3,43,Validation check,j3,휴대용에어펌프,0.027593244,0.09085711
+object_air_pump_d3,43,Validation check,j4,휴대용에어펌프,0.050562892,0.11557908
+object_air_pump_d3,43,Validation check,j5,휴대용에어펌프,0.07944045,0.16898261
+object_air_pump_d3,43,Validation check,j6,휴대용에어펌프,0.040106732,0.10798836
+object_air_pump_d3,43,Test,j1,휴대용에어펌프,0.0032042929,0.039428633
+object_air_pump_d3,43,Test,j2,휴대용에어펌프,0.10083187,0.17312297
+object_air_pump_d3,43,Test,j3,휴대용에어펌프,0.018693436,0.07638639
+object_air_pump_d3,43,Test,j4,휴대용에어펌프,0.020663919,0.08134753
+object_air_pump_d3,43,Test,j5,휴대용에어펌프,0.059658237,0.14784484
+object_air_pump_d3,43,Test,j6,휴대용에어펌프,0.019626964,0.08385132
+object_headband_d3,42,Training,j1,헤어밴드,0.005177694,0.047280874
+object_headband_d3,42,Training,j2,헤어밴드,0.032877672,0.10897397
+object_headband_d3,42,Training,j3,헤어밴드,0.016968051,0.08564556
+object_headband_d3,42,Training,j4,헤어밴드,0.050398428,0.13527922
+object_headband_d3,42,Training,j5,헤어밴드,0.034376457,0.121126294
+object_headband_d3,42,Training,j6,헤어밴드,0.032688707,0.10590803
+object_headband_d3,42,Validation tune,j1,헤어밴드,0.004726662,0.0439963
+object_headband_d3,42,Validation tune,j2,헤어밴드,0.016621657,0.08925694
+object_headband_d3,42,Validation tune,j3,헤어밴드,0.024297427,0.094160646
+object_headband_d3,42,Validation tune,j4,헤어밴드,0.10800689,0.20237866
+object_headband_d3,42,Validation tune,j5,헤어밴드,0.04104525,0.14245887
+object_headband_d3,42,Validation tune,j6,헤어밴드,0.042228553,0.12402406
+object_headband_d3,42,Validation check,j1,헤어밴드,0.0044473927,0.04930279
+object_headband_d3,42,Validation check,j2,헤어밴드,0.024129862,0.1060487
+object_headband_d3,42,Validation check,j3,헤어밴드,0.0119020175,0.07678837
+object_headband_d3,42,Validation check,j4,헤어밴드,0.020230042,0.10395286
+object_headband_d3,42,Validation check,j5,헤어밴드,0.02539243,0.1157795
+object_headband_d3,42,Validation check,j6,헤어밴드,0.020026146,0.091625094
+object_headband_d3,42,Test,j1,헤어밴드,0.004177833,0.04383951
+object_headband_d3,42,Test,j2,헤어밴드,0.034565594,0.117615886
+object_headband_d3,42,Test,j3,헤어밴드,0.020379614,0.09749259
+object_headband_d3,42,Test,j4,헤어밴드,0.044877328,0.13944182
+object_headband_d3,42,Test,j5,헤어밴드,0.03485282,0.12161827
+object_headband_d3,42,Test,j6,헤어밴드,0.052314397,0.13145438
+object_headband_d3,43,Training,j1,헤어밴드,0.004897635,0.04431357
+object_headband_d3,43,Training,j2,헤어밴드,0.033861082,0.10748817
+object_headband_d3,43,Training,j3,헤어밴드,0.019076148,0.08352731
+object_headband_d3,43,Training,j4,헤어밴드,0.053436875,0.1320727
+object_headband_d3,43,Training,j5,헤어밴드,0.022081912,0.08977722
+object_headband_d3,43,Training,j6,헤어밴드,0.02857569,0.09891765
+object_headband_d3,43,Validation tune,j1,헤어밴드,0.005433104,0.046901733
+object_headband_d3,43,Validation tune,j2,헤어밴드,0.013285478,0.076329656
+object_headband_d3,43,Validation tune,j3,헤어밴드,0.018263552,0.08711424
+object_headband_d3,43,Validation tune,j4,헤어밴드,0.114240535,0.20582259
+object_headband_d3,43,Validation tune,j5,헤어밴드,0.032793555,0.118824266
+object_headband_d3,43,Validation tune,j6,헤어밴드,0.046236027,0.134831
+object_headband_d3,43,Validation check,j1,헤어밴드,0.0040623755,0.04250877
+object_headband_d3,43,Validation check,j2,헤어밴드,0.02124996,0.09708824
+object_headband_d3,43,Validation check,j3,헤어밴드,0.016289229,0.08543992
+object_headband_d3,43,Validation check,j4,헤어밴드,0.026418472,0.097409815
+object_headband_d3,43,Validation check,j5,헤어밴드,0.015950324,0.08176077
+object_headband_d3,43,Validation check,j6,헤어밴드,0.0196119,0.08751621
+object_headband_d3,43,Test,j1,헤어밴드,0.0051235096,0.041789684
+object_headband_d3,43,Test,j2,헤어밴드,0.037644546,0.10428619
+object_headband_d3,43,Test,j3,헤어밴드,0.016828591,0.0839887
+object_headband_d3,43,Test,j4,헤어밴드,0.055916585,0.15237136
+object_headband_d3,43,Test,j5,헤어밴드,0.018020097,0.08334934
+object_headband_d3,43,Test,j6,헤어밴드,0.039555024,0.123689644

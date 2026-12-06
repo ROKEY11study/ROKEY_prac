@@ -40,6 +40,7 @@ __pycache__/
 /robot_eda/**/*_original_json_audit.csv
 /robot_eda/**/conflict_examples.csv
 /robot_eda/**/paired_nearest_neighbors.csv
+/robot_eda/autoencoder_results/evaluation/anomaly_candidates.csv
 
 # Point-level figures and detailed outputs regenerated locally
 /robot_eda/**/pca_2d.png
@@ -52,4 +53,7 @@ __pycache__/
 /robot_eda/**/epoch_history.csv
 /robot_eda/**/learning_history.csv
 /robot_eda/**/confusion_counts.csv
+/robot_eda/autoencoder_results/evaluation/latent_2d.png
+/robot_eda/autoencoder_results/evaluation/latent_3d.png
+/robot_eda/autoencoder_results/evaluation/latent_cluster_centers.png
 /robot_eda/*_rerun*/
