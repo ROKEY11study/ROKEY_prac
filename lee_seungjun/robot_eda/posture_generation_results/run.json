@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-12-06T17:42:39.237975+09:00",
+  "seconds": 27.68731594899964,
+  "seed": [
+    42,
+    43
+  ],
+  "trained_conditions": 23,
+  "generated_rows": 164864,
+  "sampled_per_condition_seed": 512,
+  "encoder_device": "cuda",
+  "encoders": {
+    "scaler": {
+      "filename": "autoencoder_results/scaler.joblib",
+      "sha256": "d99ec335d963b076b140b709ad853923290f45eba135f8ddd4dec329694c7cd2"
+    },
+    "pca": {
+      "filename": "autoencoder_results/models/pca_d3.joblib",
+      "sha256": "65a883701599683aca0d03ed29dd8ff03eca41039c47586b6893e8b972187112"
+    },
+    "ae": {
+      "filename": "autoencoder_results/models/base_d3_s42.pt",
+      "sha256": "bb905d2e603d1d4b23036e01c26c9047b03b14f3cebb1b8dcdad4caaba9bf99f"
+    },
+    "object_models": {
+      "filename": "autoencoder_results/evaluation/cluster_models.joblib",
+      "sha256": "851c8c81ea8b396f06db48beb268fbe111baeee9096d65ef439993248e284db4"
+    }
+  },
+  "gmm_fitting_device": "cpu",
+  "min_train_videos": 20,
+  "min_tune_videos": 5,
+  "test_status": "exploratory reuse; model locked before evaluation",
+  "split_manifest_sha256": "a2801690c9dfc33f0af9b69954bc3f340e2cae83d9acf2078b2dee3c9c8109a1",
+  "role_manifest_sha256": "c01b97e911e95926fbc09b3454d1e666145623152b1124c3a272cc4339902bb9"
+}

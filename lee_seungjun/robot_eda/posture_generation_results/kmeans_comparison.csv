@@ -1,0 +1,409 @@
+﻿split,view,conditioning,product,behavior,centers,rows,videos,raw6_mean_distance
+Validation tune,raw6,object_only,감시카메라,상품 이송,4,5,5,1.3702222423446107
+Validation tune,raw6,object_behavior,감시카메라,상품 이송,1,5,5,1.3939620917736941
+Validation tune,pca3,object_only,감시카메라,상품 이송,4,5,5,1.7728333980530693
+Validation tune,pca3,object_behavior,감시카메라,상품 이송,1,5,5,1.5732561044321731
+Validation tune,ae3,object_only,감시카메라,상품 이송,4,5,5,1.845983526513343
+Validation tune,ae3,object_behavior,감시카메라,상품 이송,1,5,5,1.530166121210049
+Validation tune,raw6,object_only,감시카메라,상품 파지,4,6,6,1.9776514695221497
+Validation tune,raw6,object_behavior,감시카메라,상품 파지,4,6,6,1.6355152966307127
+Validation tune,pca3,object_only,감시카메라,상품 파지,4,6,6,2.047008618198253
+Validation tune,pca3,object_behavior,감시카메라,상품 파지,2,6,6,2.3166159821101577
+Validation tune,ae3,object_only,감시카메라,상품 파지,4,6,6,2.043045734097495
+Validation tune,ae3,object_behavior,감시카메라,상품 파지,4,6,6,1.780656126611025
+Validation tune,raw6,object_only,감시카메라,이송 위치로 이동,4,12,10,0.9104245503651952
+Validation tune,raw6,object_behavior,감시카메라,이송 위치로 이동,3,12,10,0.1346005588205668
+Validation tune,pca3,object_only,감시카메라,이송 위치로 이동,4,12,10,0.8832391549251738
+Validation tune,pca3,object_behavior,감시카메라,이송 위치로 이동,3,12,10,0.5767939545132681
+Validation tune,ae3,object_only,감시카메라,이송 위치로 이동,4,12,10,0.6437509296027383
+Validation tune,ae3,object_behavior,감시카메라,이송 위치로 이동,3,12,10,0.1456213179863057
+Validation tune,raw6,object_only,감시카메라,파지 실패,4,5,5,1.0894228876316039
+Validation tune,raw6,object_behavior,감시카메라,파지 실패,4,5,5,0.5931690810310751
+Validation tune,pca3,object_only,감시카메라,파지 실패,4,5,5,0.9052791368451164
+Validation tune,pca3,object_behavior,감시카메라,파지 실패,4,5,5,0.9474159773886349
+Validation tune,ae3,object_only,감시카메라,파지 실패,4,5,5,0.9809232109772333
+Validation tune,ae3,object_behavior,감시카메라,파지 실패,4,5,5,0.5064114890191561
+Validation tune,raw6,object_only,마우스,상품 이송,4,8,7,1.9943376294585098
+Validation tune,raw6,object_behavior,마우스,상품 이송,1,8,7,1.492636899952841
+Validation tune,pca3,object_only,마우스,상품 이송,4,8,7,1.540172473381654
+Validation tune,pca3,object_behavior,마우스,상품 이송,3,8,7,1.3244675493033724
+Validation tune,ae3,object_only,마우스,상품 이송,4,8,7,2.0861035134565418
+Validation tune,ae3,object_behavior,마우스,상품 이송,1,8,7,1.5254866010516746
+Validation tune,raw6,object_only,마우스,상품 파지,4,3,3,2.0151648509003155
+Validation tune,raw6,object_behavior,마우스,상품 파지,1,3,3,2.174632694532987
+Validation tune,pca3,object_only,마우스,상품 파지,4,3,3,2.001419919772878
+Validation tune,pca3,object_behavior,마우스,상품 파지,1,3,3,2.3374662404977147
+Validation tune,ae3,object_only,마우스,상품 파지,4,3,3,1.7922904929549148
+Validation tune,ae3,object_behavior,마우스,상품 파지,1,3,3,2.0149396295252626
+Validation tune,raw6,object_only,마우스,이송 위치로 이동,4,10,10,0.5526338198827264
+Validation tune,raw6,object_behavior,마우스,이송 위치로 이동,4,10,10,0.112187578272485
+Validation tune,pca3,object_only,마우스,이송 위치로 이동,4,10,10,0.8642960465920355
+Validation tune,pca3,object_behavior,마우스,이송 위치로 이동,4,10,10,0.6657932781827574
+Validation tune,ae3,object_only,마우스,이송 위치로 이동,4,10,10,0.518205051835463
+Validation tune,ae3,object_behavior,마우스,이송 위치로 이동,4,10,10,0.1468313822754596
+Validation tune,raw6,object_only,마우스,파지 실패,4,4,3,1.5199079493460006
+Validation tune,raw6,object_behavior,마우스,파지 실패,1,4,3,2.074042419826885
+Validation tune,pca3,object_only,마우스,파지 실패,4,4,3,1.6659208414413362
+Validation tune,pca3,object_behavior,마우스,파지 실패,1,4,3,2.154502225302607
+Validation tune,ae3,object_only,마우스,파지 실패,4,4,3,1.3663100734082099
+Validation tune,ae3,object_behavior,마우스,파지 실패,1,4,3,2.2348475337667173
+Validation tune,raw6,object_only,계란,상품 이송,4,12,12,0.8848455538904069
+Validation tune,raw6,object_behavior,계란,상품 이송,2,12,12,0.8682423731398027
+Validation tune,pca3,object_only,계란,상품 이송,4,12,12,1.0347198957868236
+Validation tune,pca3,object_behavior,계란,상품 이송,3,12,12,1.0843630691375359
+Validation tune,ae3,object_only,계란,상품 이송,4,12,12,1.1368181078077007
+Validation tune,ae3,object_behavior,계란,상품 이송,2,12,12,0.9939858709766023
+Validation tune,raw6,object_only,계란,상품 파지,4,16,16,2.152751254988967
+Validation tune,raw6,object_behavior,계란,상품 파지,3,16,16,1.928168847437948
+Validation tune,pca3,object_only,계란,상품 파지,4,16,16,2.282616820148717
+Validation tune,pca3,object_behavior,계란,상품 파지,4,16,16,2.095680841085634
+Validation tune,ae3,object_only,계란,상품 파지,4,16,16,2.069677057459031
+Validation tune,ae3,object_behavior,계란,상품 파지,4,16,16,1.7805708956513504
+Validation tune,raw6,object_only,계란,상품 하역,4,11,11,0.6710553644793158
+Validation tune,raw6,object_behavior,계란,상품 하역,4,11,11,0.21699672754762736
+Validation tune,pca3,object_only,계란,상품 하역,4,11,11,1.5733007359664988
+Validation tune,pca3,object_behavior,계란,상품 하역,3,11,11,1.1707524021964006
+Validation tune,ae3,object_only,계란,상품 하역,4,11,11,0.5086727684860293
+Validation tune,ae3,object_behavior,계란,상품 하역,3,11,11,0.3458991816212684
+Validation tune,raw6,object_only,계란,이송 위치로 이동,4,8,8,1.19762705112619
+Validation tune,raw6,object_behavior,계란,이송 위치로 이동,3,8,8,0.8612601201808623
+Validation tune,pca3,object_only,계란,이송 위치로 이동,4,8,8,1.1158866716617595
+Validation tune,pca3,object_behavior,계란,이송 위치로 이동,4,8,8,0.9382186407851608
+Validation tune,ae3,object_only,계란,이송 위치로 이동,4,8,8,1.4583010386917805
+Validation tune,ae3,object_behavior,계란,이송 위치로 이동,3,8,8,0.7479381220095984
+Validation tune,raw6,object_only,계란,파지 실패,4,5,4,1.4799616986537911
+Validation tune,raw6,object_behavior,계란,파지 실패,1,5,4,1.9409218733590496
+Validation tune,pca3,object_only,계란,파지 실패,4,5,4,1.5437684078798348
+Validation tune,pca3,object_behavior,계란,파지 실패,1,5,4,1.9493212846023575
+Validation tune,ae3,object_only,계란,파지 실패,4,5,4,1.7408450969558955
+Validation tune,ae3,object_behavior,계란,파지 실패,1,5,4,2.0950080078645392
+Validation tune,raw6,object_only,휴대용에어펌프,상품 이송,4,10,10,0.7170565302400115
+Validation tune,raw6,object_behavior,휴대용에어펌프,상품 이송,4,10,10,0.5061766007069133
+Validation tune,pca3,object_only,휴대용에어펌프,상품 이송,4,10,10,1.0486716654014332
+Validation tune,pca3,object_behavior,휴대용에어펌프,상품 이송,4,10,10,0.9104579961561792
+Validation tune,ae3,object_only,휴대용에어펌프,상품 이송,4,10,10,1.04561596737209
+Validation tune,ae3,object_behavior,휴대용에어펌프,상품 이송,2,10,10,0.7143880444792318
+Validation tune,raw6,object_only,휴대용에어펌프,상품 파지,4,14,14,1.8781594474922707
+Validation tune,raw6,object_behavior,휴대용에어펌프,상품 파지,3,14,14,1.7469916926882445
+Validation tune,pca3,object_only,휴대용에어펌프,상품 파지,4,14,14,1.875179629129539
+Validation tune,pca3,object_behavior,휴대용에어펌프,상품 파지,2,14,14,2.1047079952169456
+Validation tune,ae3,object_only,휴대용에어펌프,상품 파지,4,14,14,1.9772363437792009
+Validation tune,ae3,object_behavior,휴대용에어펌프,상품 파지,3,14,14,1.8848070309507874
+Validation tune,raw6,object_only,휴대용에어펌프,상품 하역,4,2,2,0.6360990792991605
+Validation tune,raw6,object_behavior,휴대용에어펌프,상품 하역,1,2,2,0.0007460341754121755
+Validation tune,pca3,object_only,휴대용에어펌프,상품 하역,4,2,2,1.1732272118462994
+Validation tune,pca3,object_behavior,휴대용에어펌프,상품 하역,1,2,2,1.122706169905935
+Validation tune,ae3,object_only,휴대용에어펌프,상품 하역,4,2,2,0.09648559817983052
+Validation tune,ae3,object_behavior,휴대용에어펌프,상품 하역,1,2,2,0.041393652530590026
+Validation tune,raw6,object_only,휴대용에어펌프,이송 위치로 이동,4,9,8,1.0340482628524024
+Validation tune,raw6,object_behavior,휴대용에어펌프,이송 위치로 이동,4,9,8,0.2185841665782155
+Validation tune,pca3,object_only,휴대용에어펌프,이송 위치로 이동,4,9,8,1.3847772997562229
+Validation tune,pca3,object_behavior,휴대용에어펌프,이송 위치로 이동,3,9,8,0.7030674058384427
+Validation tune,ae3,object_only,휴대용에어펌프,이송 위치로 이동,4,9,8,1.8150304710903942
+Validation tune,ae3,object_behavior,휴대용에어펌프,이송 위치로 이동,4,9,8,0.2431799939235763
+Validation tune,raw6,object_only,휴대용에어펌프,파지 실패,4,9,9,1.0681647328765878
+Validation tune,raw6,object_behavior,휴대용에어펌프,파지 실패,2,9,9,1.2269655330905997
+Validation tune,pca3,object_only,휴대용에어펌프,파지 실패,4,9,9,1.2085722721929228
+Validation tune,pca3,object_behavior,휴대용에어펌프,파지 실패,3,9,9,1.053356608832873
+Validation tune,ae3,object_only,휴대용에어펌프,파지 실패,4,9,9,1.2296000057604468
+Validation tune,ae3,object_behavior,휴대용에어펌프,파지 실패,3,9,9,0.9595285268022705
+Validation tune,raw6,object_only,헤어밴드,상품 이송,4,6,6,1.382126606590876
+Validation tune,raw6,object_behavior,헤어밴드,상품 이송,2,6,6,1.137482161401218
+Validation tune,pca3,object_only,헤어밴드,상품 이송,4,6,6,1.6717739804211325
+Validation tune,pca3,object_behavior,헤어밴드,상품 이송,1,6,6,1.7852912019777805
+Validation tune,ae3,object_only,헤어밴드,상품 이송,4,6,6,1.5498792629257825
+Validation tune,ae3,object_behavior,헤어밴드,상품 이송,2,6,6,1.2263344828891567
+Validation tune,raw6,object_only,헤어밴드,상품 파지,4,15,15,1.5466745228715533
+Validation tune,raw6,object_behavior,헤어밴드,상품 파지,3,15,15,1.32404368536908
+Validation tune,pca3,object_only,헤어밴드,상품 파지,4,15,15,1.6279274208038288
+Validation tune,pca3,object_behavior,헤어밴드,상품 파지,4,15,15,1.4551937008172444
+Validation tune,ae3,object_only,헤어밴드,상품 파지,4,15,15,1.5851177865432864
+Validation tune,ae3,object_behavior,헤어밴드,상품 파지,4,15,15,1.3710587183543577
+Validation tune,raw6,object_only,헤어밴드,상품 하역,4,2,2,0.5268191384195633
+Validation tune,raw6,object_behavior,헤어밴드,상품 하역,1,2,2,0.007357447306620215
+Validation tune,pca3,object_only,헤어밴드,상품 하역,4,2,2,1.6839132861425024
+Validation tune,pca3,object_behavior,헤어밴드,상품 하역,1,2,2,1.1251742412569663
+Validation tune,ae3,object_only,헤어밴드,상품 하역,4,2,2,0.12325792187871407
+Validation tune,ae3,object_behavior,헤어밴드,상품 하역,1,2,2,0.04320711815777151
+Validation tune,raw6,object_only,헤어밴드,이송 위치로 이동,4,14,14,1.4107187125879581
+Validation tune,raw6,object_behavior,헤어밴드,이송 위치로 이동,4,14,14,0.387264333543507
+Validation tune,pca3,object_only,헤어밴드,이송 위치로 이동,4,14,14,0.9320706770713799
+Validation tune,pca3,object_behavior,헤어밴드,이송 위치로 이동,2,14,14,0.8976626589584219
+Validation tune,ae3,object_only,헤어밴드,이송 위치로 이동,4,14,14,1.988297616033525
+Validation tune,ae3,object_behavior,헤어밴드,이송 위치로 이동,4,14,14,0.549387800781745
+Validation tune,raw6,object_only,헤어밴드,파지 실패,4,5,5,1.357750807836211
+Validation tune,raw6,object_behavior,헤어밴드,파지 실패,2,5,5,1.4747623054964687
+Validation tune,pca3,object_only,헤어밴드,파지 실패,4,5,5,1.0922899888368467
+Validation tune,pca3,object_behavior,헤어밴드,파지 실패,3,5,5,1.1380039613190955
+Validation tune,ae3,object_only,헤어밴드,파지 실패,4,5,5,1.0782353271720897
+Validation tune,ae3,object_behavior,헤어밴드,파지 실패,4,5,5,0.8568965495005088
+Validation check,raw6,object_only,감시카메라,상품 이송,4,4,4,1.050658226010648
+Validation check,raw6,object_behavior,감시카메라,상품 이송,1,4,4,1.1809507669653807
+Validation check,pca3,object_only,감시카메라,상품 이송,4,4,4,1.706843896932389
+Validation check,pca3,object_behavior,감시카메라,상품 이송,1,4,4,1.4599821454615403
+Validation check,ae3,object_only,감시카메라,상품 이송,4,4,4,1.882732158736402
+Validation check,ae3,object_behavior,감시카메라,상품 이송,1,4,4,1.2889393057176644
+Validation check,raw6,object_only,감시카메라,상품 파지,4,11,9,1.8305309529851308
+Validation check,raw6,object_behavior,감시카메라,상품 파지,4,11,9,1.4750443204737835
+Validation check,pca3,object_only,감시카메라,상품 파지,4,11,9,1.5966411128020077
+Validation check,pca3,object_behavior,감시카메라,상품 파지,2,11,9,2.080777991447648
+Validation check,ae3,object_only,감시카메라,상품 파지,4,11,9,1.4950849530351265
+Validation check,ae3,object_behavior,감시카메라,상품 파지,4,11,9,1.4691576502772548
+Validation check,raw6,object_only,감시카메라,이송 위치로 이동,4,8,8,0.8518987375757224
+Validation check,raw6,object_behavior,감시카메라,이송 위치로 이동,3,8,8,0.13692703932199568
+Validation check,pca3,object_only,감시카메라,이송 위치로 이동,4,8,8,0.8499629156561204
+Validation check,pca3,object_behavior,감시카메라,이송 위치로 이동,3,8,8,0.5742464012120199
+Validation check,ae3,object_only,감시카메라,이송 위치로 이동,4,8,8,0.5624370913228948
+Validation check,ae3,object_behavior,감시카메라,이송 위치로 이동,3,8,8,0.15488213521864558
+Validation check,raw6,object_only,감시카메라,파지 실패,4,5,5,2.475825010091241
+Validation check,raw6,object_behavior,감시카메라,파지 실패,4,5,5,1.732188532731532
+Validation check,pca3,object_only,감시카메라,파지 실패,4,5,5,2.343878820512207
+Validation check,pca3,object_behavior,감시카메라,파지 실패,4,5,5,2.002582510753493
+Validation check,ae3,object_only,감시카메라,파지 실패,4,5,5,2.189259830008599
+Validation check,ae3,object_behavior,감시카메라,파지 실패,4,5,5,1.734154929056214
+Validation check,raw6,object_only,마우스,상품 이송,4,3,3,1.8930956002034343
+Validation check,raw6,object_behavior,마우스,상품 이송,1,3,3,1.460313873051896
+Validation check,pca3,object_only,마우스,상품 이송,4,3,3,1.866283177981001
+Validation check,pca3,object_behavior,마우스,상품 이송,3,3,3,1.448732219144502
+Validation check,ae3,object_only,마우스,상품 이송,4,3,3,1.9037565664008387
+Validation check,ae3,object_behavior,마우스,상품 이송,1,3,3,1.4158344988864429
+Validation check,raw6,object_only,마우스,상품 파지,4,10,9,1.434734186547304
+Validation check,raw6,object_behavior,마우스,상품 파지,1,10,9,2.582298027700593
+Validation check,pca3,object_only,마우스,상품 파지,4,10,9,1.7760539527003882
+Validation check,pca3,object_behavior,마우스,상품 파지,1,10,9,2.7112752820415364
+Validation check,ae3,object_only,마우스,상품 파지,4,10,9,1.8197845022611507
+Validation check,ae3,object_behavior,마우스,상품 파지,1,10,9,2.7798175041986126
+Validation check,raw6,object_only,마우스,이송 위치로 이동,4,9,9,0.43182946165254965
+Validation check,raw6,object_behavior,마우스,이송 위치로 이동,4,9,9,0.027384053979122695
+Validation check,pca3,object_only,마우스,이송 위치로 이동,4,9,9,0.8567545401793867
+Validation check,pca3,object_behavior,마우스,이송 위치로 이동,4,9,9,0.7356236156765584
+Validation check,ae3,object_only,마우스,이송 위치로 이동,4,9,9,0.43513261570979583
+Validation check,ae3,object_behavior,마우스,이송 위치로 이동,4,9,9,0.08392498422634695
+Validation check,raw6,object_only,마우스,파지 실패,4,3,3,1.7861596516297054
+Validation check,raw6,object_behavior,마우스,파지 실패,1,3,3,2.3098292335982893
+Validation check,pca3,object_only,마우스,파지 실패,4,3,3,1.8363947021708196
+Validation check,pca3,object_behavior,마우스,파지 실패,1,3,3,2.4195855140601417
+Validation check,ae3,object_only,마우스,파지 실패,4,3,3,2.252727165357396
+Validation check,ae3,object_behavior,마우스,파지 실패,1,3,3,2.5045981904045425
+Validation check,raw6,object_only,계란,상품 이송,4,11,11,0.7689529464324806
+Validation check,raw6,object_behavior,계란,상품 이송,2,11,11,0.7358850205323499
+Validation check,pca3,object_only,계란,상품 이송,4,11,11,1.294841911784679
+Validation check,pca3,object_behavior,계란,상품 이송,3,11,11,1.1374262429108482
+Validation check,ae3,object_only,계란,상품 이송,4,11,11,0.9159764759135508
+Validation check,ae3,object_behavior,계란,상품 이송,2,11,11,0.8179200610648316
+Validation check,raw6,object_only,계란,상품 파지,4,24,22,1.688142867592462
+Validation check,raw6,object_behavior,계란,상품 파지,3,24,22,1.741940907104146
+Validation check,pca3,object_only,계란,상품 파지,4,24,22,1.8489022360116056
+Validation check,pca3,object_behavior,계란,상품 파지,4,24,22,1.7184989996322184
+Validation check,ae3,object_only,계란,상품 파지,4,24,22,1.9657137099141615
+Validation check,ae3,object_behavior,계란,상품 파지,4,24,22,1.720520593726959
+Validation check,raw6,object_only,계란,상품 하역,4,5,5,0.647749187151101
+Validation check,raw6,object_behavior,계란,상품 하역,4,5,5,0.0018999751798642595
+Validation check,pca3,object_only,계란,상품 하역,4,5,5,1.6436245088804617
+Validation check,pca3,object_behavior,계란,상품 하역,3,5,5,1.1241236653295181
+Validation check,ae3,object_only,계란,상품 하역,4,5,5,0.3616237801464814
+Validation check,ae3,object_behavior,계란,상품 하역,3,5,5,0.05854007453217687
+Validation check,raw6,object_only,계란,이송 위치로 이동,4,8,8,1.3692752584930463
+Validation check,raw6,object_behavior,계란,이송 위치로 이동,3,8,8,0.6417112928844271
+Validation check,pca3,object_only,계란,이송 위치로 이동,4,8,8,1.0426689414094674
+Validation check,pca3,object_behavior,계란,이송 위치로 이동,4,8,8,0.7259371406913844
+Validation check,ae3,object_only,계란,이송 위치로 이동,4,8,8,1.8962968695411793
+Validation check,ae3,object_behavior,계란,이송 위치로 이동,3,8,8,0.6877029665512298
+Validation check,raw6,object_only,계란,파지 실패,4,4,4,1.7071494325037335
+Validation check,raw6,object_behavior,계란,파지 실패,1,4,4,4.274869557837617
+Validation check,pca3,object_only,계란,파지 실패,4,4,4,1.9210910504601204
+Validation check,pca3,object_behavior,계란,파지 실패,1,4,4,4.240517627942649
+Validation check,ae3,object_only,계란,파지 실패,4,4,4,2.1160805339410045
+Validation check,ae3,object_behavior,계란,파지 실패,1,4,4,4.3973622582492755
+Validation check,raw6,object_only,휴대용에어펌프,상품 이송,4,14,14,0.783562912074386
+Validation check,raw6,object_behavior,휴대용에어펌프,상품 이송,4,14,14,0.6614878221108352
+Validation check,pca3,object_only,휴대용에어펌프,상품 이송,4,14,14,0.9908672690292316
+Validation check,pca3,object_behavior,휴대용에어펌프,상품 이송,4,14,14,0.9236674882384589
+Validation check,ae3,object_only,휴대용에어펌프,상품 이송,4,14,14,0.9839283015559095
+Validation check,ae3,object_behavior,휴대용에어펌프,상품 이송,2,14,14,0.7475002960413356
+Validation check,raw6,object_only,휴대용에어펌프,상품 파지,4,10,10,1.3651528448835746
+Validation check,raw6,object_behavior,휴대용에어펌프,상품 파지,3,10,10,1.306363764974154
+Validation check,pca3,object_only,휴대용에어펌프,상품 파지,4,10,10,1.3898390764895996
+Validation check,pca3,object_behavior,휴대용에어펌프,상품 파지,2,10,10,1.633784230159717
+Validation check,ae3,object_only,휴대용에어펌프,상품 파지,4,10,10,1.4543963365874137
+Validation check,ae3,object_behavior,휴대용에어펌프,상품 파지,3,10,10,1.4503896983279028
+Validation check,raw6,object_only,휴대용에어펌프,상품 하역,4,4,4,0.6373463200957665
+Validation check,raw6,object_behavior,휴대용에어펌프,상품 하역,1,4,4,0.0018095954969239245
+Validation check,pca3,object_only,휴대용에어펌프,상품 하역,4,4,4,1.173461094601921
+Validation check,pca3,object_behavior,휴대용에어펌프,상품 하역,1,4,4,1.1225569868245047
+Validation check,ae3,object_only,휴대용에어펌프,상품 하역,4,4,4,0.09694980071204198
+Validation check,ae3,object_behavior,휴대용에어펌프,상품 하역,1,4,4,0.04176047884909437
+Validation check,raw6,object_only,휴대용에어펌프,이송 위치로 이동,4,5,5,1.2116482159511555
+Validation check,raw6,object_behavior,휴대용에어펌프,이송 위치로 이동,4,5,5,0.39295105830391625
+Validation check,pca3,object_only,휴대용에어펌프,이송 위치로 이동,4,5,5,1.3603182163970515
+Validation check,pca3,object_behavior,휴대용에어펌프,이송 위치로 이동,3,5,5,0.9620276752118239
+Validation check,ae3,object_only,휴대용에어펌프,이송 위치로 이동,4,5,5,1.8203503817124218
+Validation check,ae3,object_behavior,휴대용에어펌프,이송 위치로 이동,4,5,5,0.7053128753347477
+Validation check,raw6,object_only,휴대용에어펌프,파지 실패,4,11,11,0.9273812173052002
+Validation check,raw6,object_behavior,휴대용에어펌프,파지 실패,2,11,11,0.6208148424889061
+Validation check,pca3,object_only,휴대용에어펌프,파지 실패,4,11,11,1.0441603016817942
+Validation check,pca3,object_behavior,휴대용에어펌프,파지 실패,3,11,11,0.8985876902938766
+Validation check,ae3,object_only,휴대용에어펌프,파지 실패,4,11,11,0.9539900697973682
+Validation check,ae3,object_behavior,휴대용에어펌프,파지 실패,3,11,11,0.7017699374407197
+Validation check,raw6,object_only,헤어밴드,상품 이송,4,7,7,1.1797287976645612
+Validation check,raw6,object_behavior,헤어밴드,상품 이송,2,7,7,1.0859444479673819
+Validation check,pca3,object_only,헤어밴드,상품 이송,4,7,7,1.496577915312222
+Validation check,pca3,object_behavior,헤어밴드,상품 이송,1,7,7,1.6426499644206856
+Validation check,ae3,object_only,헤어밴드,상품 이송,4,7,7,1.4496763309466723
+Validation check,ae3,object_behavior,헤어밴드,상품 이송,2,7,7,1.2408157147115477
+Validation check,raw6,object_only,헤어밴드,상품 파지,4,15,15,1.7019139069318425
+Validation check,raw6,object_behavior,헤어밴드,상품 파지,3,15,15,1.6512515949970819
+Validation check,pca3,object_only,헤어밴드,상품 파지,4,15,15,1.7450045511299426
+Validation check,pca3,object_behavior,헤어밴드,상품 파지,4,15,15,1.6943911064039672
+Validation check,ae3,object_only,헤어밴드,상품 파지,4,15,15,1.7749394005160055
+Validation check,ae3,object_behavior,헤어밴드,상품 파지,4,15,15,1.7839875768160207
+Validation check,raw6,object_only,헤어밴드,상품 하역,4,8,8,0.5269983230552754
+Validation check,raw6,object_behavior,헤어밴드,상품 하역,1,8,8,0.002859650272978527
+Validation check,pca3,object_only,헤어밴드,상품 하역,4,8,8,1.6852102716964796
+Validation check,pca3,object_behavior,헤어밴드,상품 하역,1,8,8,1.1274708234132986
+Validation check,ae3,object_only,헤어밴드,상품 하역,4,8,8,0.12710275575040658
+Validation check,ae3,object_behavior,헤어밴드,상품 하역,1,8,8,0.04787854953712786
+Validation check,raw6,object_only,헤어밴드,이송 위치로 이동,4,13,13,1.2389500343558193
+Validation check,raw6,object_behavior,헤어밴드,이송 위치로 이동,4,13,13,0.4790409322645918
+Validation check,pca3,object_only,헤어밴드,이송 위치로 이동,4,13,13,0.8570114289312105
+Validation check,pca3,object_behavior,헤어밴드,이송 위치로 이동,2,13,13,0.8534818318131497
+Validation check,ae3,object_only,헤어밴드,이송 위치로 이동,4,13,13,1.7639902232132922
+Validation check,ae3,object_behavior,헤어밴드,이송 위치로 이동,4,13,13,0.6009896151901684
+Test,raw6,object_only,감시카메라,상품 이송,4,5,5,0.8875518995605345
+Test,raw6,object_behavior,감시카메라,상품 이송,1,5,5,1.3006543956204695
+Test,pca3,object_only,감시카메라,상품 이송,4,5,5,0.9845654016472192
+Test,pca3,object_behavior,감시카메라,상품 이송,1,5,5,1.2911119590964808
+Test,ae3,object_only,감시카메라,상품 이송,4,5,5,1.0905747475236018
+Test,ae3,object_behavior,감시카메라,상품 이송,1,5,5,1.5635020523499352
+Test,raw6,object_only,감시카메라,상품 파지,4,21,21,1.7400392385806007
+Test,raw6,object_behavior,감시카메라,상품 파지,4,21,21,1.4785826649163925
+Test,pca3,object_only,감시카메라,상품 파지,4,21,21,1.7139829070910597
+Test,pca3,object_behavior,감시카메라,상품 파지,2,21,21,2.034548121532553
+Test,ae3,object_only,감시카메라,상품 파지,4,21,21,1.7521433812043061
+Test,ae3,object_behavior,감시카메라,상품 파지,4,21,21,1.4792421415415784
+Test,raw6,object_only,감시카메라,이송 위치로 이동,4,22,21,0.8734826613887691
+Test,raw6,object_behavior,감시카메라,이송 위치로 이동,3,22,21,0.11653588558837881
+Test,pca3,object_only,감시카메라,이송 위치로 이동,4,22,21,0.7834401036495937
+Test,pca3,object_behavior,감시카메라,이송 위치로 이동,3,22,21,0.6836768947307585
+Test,ae3,object_only,감시카메라,이송 위치로 이동,4,22,21,0.4689934772037509
+Test,ae3,object_behavior,감시카메라,이송 위치로 이동,3,22,21,0.13511974161348037
+Test,raw6,object_only,감시카메라,파지 실패,4,8,8,0.9089918862193844
+Test,raw6,object_behavior,감시카메라,파지 실패,4,8,8,0.8213574866734893
+Test,pca3,object_only,감시카메라,파지 실패,4,8,8,0.9522181331761728
+Test,pca3,object_behavior,감시카메라,파지 실패,4,8,8,0.9066666192858261
+Test,ae3,object_only,감시카메라,파지 실패,4,8,8,0.926034137529352
+Test,ae3,object_behavior,감시카메라,파지 실패,4,8,8,0.8750771229570449
+Test,raw6,object_only,마우스,상품 이송,4,5,4,2.0251537097656622
+Test,raw6,object_behavior,마우스,상품 이송,1,5,4,1.8400103604076001
+Test,pca3,object_only,마우스,상품 이송,4,5,4,1.7597235518575076
+Test,pca3,object_behavior,마우스,상품 이송,3,5,4,1.4322623617749337
+Test,ae3,object_only,마우스,상품 이송,4,5,4,2.0643819811887414
+Test,ae3,object_behavior,마우스,상품 이송,1,5,4,1.813173594908568
+Test,raw6,object_only,마우스,상품 파지,4,15,15,1.856240499992276
+Test,raw6,object_behavior,마우스,상품 파지,1,15,15,2.3073796708582903
+Test,pca3,object_only,마우스,상품 파지,4,15,15,2.0195749047914218
+Test,pca3,object_behavior,마우스,상품 파지,1,15,15,2.481534134307869
+Test,ae3,object_only,마우스,상품 파지,4,15,15,1.8867246726449884
+Test,ae3,object_behavior,마우스,상품 파지,1,15,15,2.348103087033867
+Test,raw6,object_only,마우스,이송 위치로 이동,4,25,23,0.34850215355335246
+Test,raw6,object_behavior,마우스,이송 위치로 이동,4,25,23,0.03741775453062206
+Test,pca3,object_only,마우스,이송 위치로 이동,4,25,23,0.8124379728349537
+Test,pca3,object_behavior,마우스,이송 위치로 이동,4,25,23,0.7130500303496359
+Test,ae3,object_only,마우스,이송 위치로 이동,4,25,23,0.3421468969104594
+Test,ae3,object_behavior,마우스,이송 위치로 이동,4,25,23,0.08432173295736917
+Test,raw6,object_only,마우스,파지 실패,4,5,5,1.6152181656848845
+Test,raw6,object_behavior,마우스,파지 실패,1,5,5,2.962673651338779
+Test,pca3,object_only,마우스,파지 실패,4,5,5,1.8885210699929373
+Test,pca3,object_behavior,마우스,파지 실패,1,5,5,3.045682274053609
+Test,ae3,object_only,마우스,파지 실패,4,5,5,1.516739154470678
+Test,ae3,object_behavior,마우스,파지 실패,1,5,5,3.0974376754019866
+Test,raw6,object_only,계란,상품 이송,4,34,30,1.0150561562783385
+Test,raw6,object_behavior,계란,상품 이송,2,34,30,0.974231506949099
+Test,pca3,object_only,계란,상품 이송,4,34,30,1.3410062508466305
+Test,pca3,object_behavior,계란,상품 이송,3,34,30,1.1924782236526943
+Test,ae3,object_only,계란,상품 이송,4,34,30,1.151348080476528
+Test,ae3,object_behavior,계란,상품 이송,2,34,30,1.0966520570033589
+Test,raw6,object_only,계란,상품 파지,4,32,32,1.5818557447406945
+Test,raw6,object_behavior,계란,상품 파지,3,32,32,1.4914633471966803
+Test,pca3,object_only,계란,상품 파지,4,32,32,1.6353568970550962
+Test,pca3,object_behavior,계란,상품 파지,4,32,32,1.5575630677540389
+Test,ae3,object_only,계란,상품 파지,4,32,32,1.8028756537321873
+Test,ae3,object_behavior,계란,상품 파지,4,32,32,1.522564241467691
+Test,raw6,object_only,계란,상품 하역,4,14,14,0.6474947723844766
+Test,raw6,object_behavior,계란,상품 하역,4,14,14,0.0008607817645323498
+Test,pca3,object_only,계란,상품 하역,4,14,14,1.6433758831804808
+Test,pca3,object_behavior,계란,상품 하역,3,14,14,1.1245945191670954
+Test,ae3,object_only,계란,상품 하역,4,14,14,0.36191840927098945
+Test,ae3,object_behavior,계란,상품 하역,3,14,14,0.058750498343957305
+Test,raw6,object_only,계란,이송 위치로 이동,4,24,21,0.8755568816483402
+Test,raw6,object_behavior,계란,이송 위치로 이동,3,24,21,0.46566851916237967
+Test,pca3,object_only,계란,이송 위치로 이동,4,24,21,0.8021366519316228
+Test,pca3,object_behavior,계란,이송 위치로 이동,4,24,21,0.6998249235375207
+Test,ae3,object_only,계란,이송 위치로 이동,4,24,21,1.2289158755102785
+Test,ae3,object_behavior,계란,이송 위치로 이동,3,24,21,0.5643682206384333
+Test,raw6,object_only,계란,파지 실패,4,12,12,1.0990972320098922
+Test,raw6,object_behavior,계란,파지 실패,1,12,12,1.8885568218178095
+Test,pca3,object_only,계란,파지 실패,4,12,12,1.282094531559919
+Test,pca3,object_behavior,계란,파지 실패,1,12,12,1.90003642073091
+Test,ae3,object_only,계란,파지 실패,4,12,12,1.2499049145255645
+Test,ae3,object_behavior,계란,파지 실패,1,12,12,2.0368674145454198
+Test,raw6,object_only,휴대용에어펌프,상품 이송,4,27,27,0.8385952726702011
+Test,raw6,object_behavior,휴대용에어펌프,상품 이송,4,27,27,0.5626855998431485
+Test,pca3,object_only,휴대용에어펌프,상품 이송,4,27,27,1.2946285967757698
+Test,pca3,object_behavior,휴대용에어펌프,상품 이송,4,27,27,1.1212691884001356
+Test,ae3,object_only,휴대용에어펌프,상품 이송,4,27,27,1.0906629413384423
+Test,ae3,object_behavior,휴대용에어펌프,상품 이송,2,27,27,0.8274071742151017
+Test,raw6,object_only,휴대용에어펌프,상품 파지,4,37,36,1.3918644645434355
+Test,raw6,object_behavior,휴대용에어펌프,상품 파지,3,37,36,1.2783106047378043
+Test,pca3,object_only,휴대용에어펌프,상품 파지,4,37,36,1.483921099116714
+Test,pca3,object_behavior,휴대용에어펌프,상품 파지,2,37,36,1.7674371959585704
+Test,ae3,object_only,휴대용에어펌프,상품 파지,4,37,36,1.4210959891675676
+Test,ae3,object_behavior,휴대용에어펌프,상품 파지,3,37,36,1.368573960970686
+Test,raw6,object_only,휴대용에어펌프,상품 하역,4,11,11,0.6374118850140861
+Test,raw6,object_behavior,휴대용에어펌프,상품 하역,1,11,11,0.0019015430027748941
+Test,pca3,object_only,휴대용에어펌프,상품 하역,4,11,11,1.1734527809780253
+Test,pca3,object_behavior,휴대용에어펌프,상품 하역,1,11,11,1.1225180230705456
+Test,ae3,object_only,휴대용에어펌프,상품 하역,4,11,11,0.09697781709645557
+Test,ae3,object_behavior,휴대용에어펌프,상품 하역,1,11,11,0.04177735194110498
+Test,raw6,object_only,휴대용에어펌프,이송 위치로 이동,4,23,22,1.04204911313788
+Test,raw6,object_behavior,휴대용에어펌프,이송 위치로 이동,4,23,22,0.4048464431858726
+Test,pca3,object_only,휴대용에어펌프,이송 위치로 이동,4,23,22,1.2762780106117628
+Test,pca3,object_behavior,휴대용에어펌프,이송 위치로 이동,3,23,22,0.8410634546648543
+Test,ae3,object_only,휴대용에어펌프,이송 위치로 이동,4,23,22,1.5961383715867479
+Test,ae3,object_behavior,휴대용에어펌프,이송 위치로 이동,4,23,22,0.46063115628255724
+Test,raw6,object_only,휴대용에어펌프,파지 실패,4,11,11,0.6719017593752846
+Test,raw6,object_behavior,휴대용에어펌프,파지 실패,2,11,11,0.5726735259048029
+Test,pca3,object_only,휴대용에어펌프,파지 실패,4,11,11,0.7527560243632344
+Test,pca3,object_behavior,휴대용에어펌프,파지 실패,3,11,11,0.7753170489081989
+Test,ae3,object_only,휴대용에어펌프,파지 실패,4,11,11,0.8539389422204262
+Test,ae3,object_behavior,휴대용에어펌프,파지 실패,3,11,11,0.5101288892598977
+Test,raw6,object_only,헤어밴드,상품 이송,4,23,22,1.404582282807493
+Test,raw6,object_behavior,헤어밴드,상품 이송,2,23,22,1.2042573456050687
+Test,pca3,object_only,헤어밴드,상품 이송,4,23,22,1.553474944297882
+Test,pca3,object_behavior,헤어밴드,상품 이송,1,23,22,1.8177280278020234
+Test,ae3,object_only,헤어밴드,상품 이송,4,23,22,1.5829136301429643
+Test,ae3,object_behavior,헤어밴드,상품 이송,2,23,22,1.3396207018137978
+Test,raw6,object_only,헤어밴드,상품 파지,4,25,24,1.8053173432586025
+Test,raw6,object_behavior,헤어밴드,상품 파지,3,25,24,1.6458808006695296
+Test,pca3,object_only,헤어밴드,상품 파지,4,25,24,1.8109578178677035
+Test,pca3,object_behavior,헤어밴드,상품 파지,4,25,24,1.707846888269737
+Test,ae3,object_only,헤어밴드,상품 파지,4,25,24,1.764158714734562
+Test,ae3,object_behavior,헤어밴드,상품 파지,4,25,24,1.579088310514359
+Test,raw6,object_only,헤어밴드,상품 하역,4,11,11,0.527137743705683
+Test,raw6,object_behavior,헤어밴드,상품 하역,1,11,11,0.0013427618665798821
+Test,pca3,object_only,헤어밴드,상품 하역,4,11,11,1.6857056713635385
+Test,pca3,object_behavior,헤어밴드,상품 하역,1,11,11,1.1282108533208066
+Test,ae3,object_only,헤어밴드,상품 하역,4,11,11,0.1283664498884032
+Test,ae3,object_behavior,헤어밴드,상품 하역,1,11,11,0.04941979408668234
+Test,raw6,object_only,헤어밴드,이송 위치로 이동,4,20,18,1.106205434645804
+Test,raw6,object_behavior,헤어밴드,이송 위치로 이동,4,20,18,0.364672452254228
+Test,pca3,object_only,헤어밴드,이송 위치로 이동,4,20,18,0.74946011200388
+Test,pca3,object_behavior,헤어밴드,이송 위치로 이동,2,20,18,0.8138611079093847
+Test,ae3,object_only,헤어밴드,이송 위치로 이동,4,20,18,1.6118613237813364
+Test,ae3,object_behavior,헤어밴드,이송 위치로 이동,4,20,18,0.4771770125207655
+Test,raw6,object_only,헤어밴드,파지 실패,4,8,8,1.0721259560452048
+Test,raw6,object_behavior,헤어밴드,파지 실패,2,8,8,1.1593613898178674
+Test,pca3,object_only,헤어밴드,파지 실패,4,8,8,1.1487666343363627
+Test,pca3,object_behavior,헤어밴드,파지 실패,3,8,8,1.1412101688059253
+Test,ae3,object_only,헤어밴드,파지 실패,4,8,8,1.3420627461683838
+Test,ae3,object_behavior,헤어밴드,파지 실패,4,8,8,0.8157762115752082
