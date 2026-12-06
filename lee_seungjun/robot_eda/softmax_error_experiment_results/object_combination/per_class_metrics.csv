@@ -1,0 +1,1183 @@
+﻿model,class_name,precision,recall,f1,support,split,seed
+softmax_frozen,가디건(겨울용),0.0,0.0,0.0,38,Validation check,42
+softmax_frozen,가디건(하계용),0.0,0.0,0.0,34,Validation check,42
+softmax_frozen,간식(캔),0.0,0.0,0.0,18,Validation check,42
+softmax_frozen,감시카메라,0.0,0.0,0.0,28,Validation check,42
+softmax_frozen,강아지공룡알장난감,0.0,0.0,0.0,48,Validation check,42
+softmax_frozen,건전지,0.0,0.0,0.0,25,Validation check,42
+softmax_frozen,건티슈,0.0,0.0,0.0,2,Validation check,42
+softmax_frozen,견과류,0.0,0.0,0.0,4,Validation check,42
+softmax_frozen,계란,0.029411764705882353,0.019230769230769232,0.023255813953488372,52,Validation check,42
+softmax_frozen,고구마말랭이,0.0,0.0,0.0,34,Validation check,42
+softmax_frozen,고무장갑,0.0,0.0,0.0,33,Validation check,42
+softmax_frozen,고양이간식,0.0,0.0,0.0,39,Validation check,42
+softmax_frozen,고추장,0.0,0.0,0.0,55,Validation check,42
+softmax_frozen,고춧가루,0.0,0.0,0.0,18,Validation check,42
+softmax_frozen,골프장갑,0.0,0.0,0.0,36,Validation check,42
+softmax_frozen,과자(봉지),0.03608247422680412,0.16279069767441862,0.05907172995780591,43,Validation check,42
+softmax_frozen,과자(상자),0.0,0.0,0.0,3,Validation check,42
+softmax_frozen,근력세라밴드,0.0,0.0,0.0,27,Validation check,42
+softmax_frozen,글루건,0.0,0.0,0.0,23,Validation check,42
+softmax_frozen,기저귀,0.0,0.0,0.0,24,Validation check,42
+softmax_frozen,김,0.0,0.0,0.0,49,Validation check,42
+softmax_frozen,김치,0.027777777777777776,0.027777777777777776,0.027777777777777776,36,Validation check,42
+softmax_frozen,누전차단기,0.0,0.0,0.0,17,Validation check,42
+softmax_frozen,눈꽃빗,0.0,0.0,0.0,38,Validation check,42
+softmax_frozen,다용도청소도구,0.0,0.0,0.0,23,Validation check,42
+softmax_frozen,다이어트보조제,0.0,0.0,0.0,5,Validation check,42
+softmax_frozen,닭가슴살,0.0,0.0,0.0,18,Validation check,42
+softmax_frozen,데스크탑스위치,0.0,0.0,0.0,27,Validation check,42
+softmax_frozen,데스크탑청소기,0.0,0.0,0.0,35,Validation check,42
+softmax_frozen,도서,0.0,0.0,0.0,22,Validation check,42
+softmax_frozen,도시락통,0.0,0.0,0.0,2,Validation check,42
+softmax_frozen,돗자리,0.0,0.0,0.0,27,Validation check,42
+softmax_frozen,뜨개실,0.0,0.0,0.0,0,Validation check,42
+softmax_frozen,라면,0.0,0.0,0.0,43,Validation check,42
+softmax_frozen,라벨프린터,0.0,0.0,0.0,25,Validation check,42
+softmax_frozen,라켓(탁구),0.0,0.0,0.0,5,Validation check,42
+softmax_frozen,레깅스스판바지,0.0,0.0,0.0,16,Validation check,42
+softmax_frozen,롤업암링,0.009287925696594427,0.08333333333333333,0.016713091922005572,36,Validation check,42
+softmax_frozen,마스크,0.0,0.0,0.0,23,Validation check,42
+softmax_frozen,마스크팩,0.0,0.0,0.0,39,Validation check,42
+softmax_frozen,마우스,0.0,0.0,0.0,25,Validation check,42
+softmax_frozen,만두피,0.0,0.0,0.0,41,Validation check,42
+softmax_frozen,망원경,0.0,0.0,0.0,22,Validation check,42
+softmax_frozen,머리띠,0.0,0.0,0.0,19,Validation check,42
+softmax_frozen,머스타드,0.09090909090909091,0.017241379310344827,0.028985507246376812,58,Validation check,42
+softmax_frozen,멀티구리스,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,모기향,0.0,0.0,0.0,15,Validation check,42
+softmax_frozen,모래삽,0.0,0.0,0.0,33,Validation check,42
+softmax_frozen,목욕타올,0.0,0.0,0.0,16,Validation check,42
+softmax_frozen,무릎보호대,0.045454545454545456,0.030303030303030304,0.03636363636363636,33,Validation check,42
+softmax_frozen,물티슈,0.0,0.0,0.0,45,Validation check,42
+softmax_frozen,미니상자,0.0,0.0,0.0,7,Validation check,42
+softmax_frozen,미니수첩,0.09243697478991597,0.3142857142857143,0.14285714285714285,35,Validation check,42
+softmax_frozen,바나나칩,0.0,0.0,0.0,18,Validation check,42
+softmax_frozen,바람막이,0.004273504273504274,0.02127659574468085,0.0071174377224199285,47,Validation check,42
+softmax_frozen,바퀴,0.009640102827763496,0.42857142857142855,0.018856065367693273,35,Validation check,42
+softmax_frozen,박스테이프커터기,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,반려견물통,0.0,0.0,0.0,10,Validation check,42
+softmax_frozen,반려동물껌,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,발레슈즈,0.0,0.0,0.0,4,Validation check,42
+softmax_frozen,발레타이즈,0.0,0.0,0.0,25,Validation check,42
+softmax_frozen,발팩,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,버스,0.0,0.0,0.0,2,Validation check,42
+softmax_frozen,벨트,0.0,0.0,0.0,28,Validation check,42
+softmax_frozen,변기클리너,0.0,0.0,0.0,40,Validation check,42
+softmax_frozen,보온병,0.018633540372670808,0.12244897959183673,0.03234501347708895,49,Validation check,42
+softmax_frozen,보조배터리,0.0,0.0,0.0,16,Validation check,42
+softmax_frozen,보풀제거기,0.0,0.0,0.0,21,Validation check,42
+softmax_frozen,볼파우치,0.0,0.0,0.0,2,Validation check,42
+softmax_frozen,부채,0.0,0.0,0.0,54,Validation check,42
+softmax_frozen,분유,0.0,0.0,0.0,28,Validation check,42
+softmax_frozen,불멍가루,0.0,0.0,0.0,29,Validation check,42
+softmax_frozen,블록,0.0,0.0,0.0,24,Validation check,42
+softmax_frozen,비누,0.0,0.0,0.0,21,Validation check,42
+softmax_frozen,비누대,0.0,0.0,0.0,14,Validation check,42
+softmax_frozen,비누홀더,0.3333333333333333,0.04,0.07142857142857142,25,Validation check,42
+softmax_frozen,빨대,0.0,0.0,0.0,0,Validation check,42
+softmax_frozen,사각큐브,0.0,0.0,0.0,39,Validation check,42
+softmax_frozen,사과,0.0,0.0,0.0,33,Validation check,42
+softmax_frozen,사료,0.030303030303030304,0.0425531914893617,0.035398230088495575,47,Validation check,42
+softmax_frozen,살충제,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,상처밴드,0.0,0.0,0.0,33,Validation check,42
+softmax_frozen,상하의세트(하계),0.0,0.0,0.0,20,Validation check,42
+softmax_frozen,색종이셋트,0.0,0.0,0.0,2,Validation check,42
+softmax_frozen,생리대,0.0,0.0,0.0,19,Validation check,42
+softmax_frozen,샤워기,0.0,0.0,0.0,48,Validation check,42
+softmax_frozen,샤워타올,0.0,0.0,0.0,23,Validation check,42
+softmax_frozen,샴푸리필,0.0,0.0,0.0,0,Validation check,42
+softmax_frozen,선스틱,0.0,0.0,0.0,31,Validation check,42
+softmax_frozen,세차용품(병)컴파운드,0.0,0.0,0.0,17,Validation check,42
+softmax_frozen,소고기,0.0,0.0,0.0,26,Validation check,42
+softmax_frozen,소시지,0.0,0.0,0.0,42,Validation check,42
+softmax_frozen,소형파우치,0.0,0.0,0.0,14,Validation check,42
+softmax_frozen,속바지,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,손목아대,0.0,0.0,0.0,13,Validation check,42
+softmax_frozen,손소독제,0.0,0.0,0.0,5,Validation check,42
+softmax_frozen,수모,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,수분크림,0.0,0.0,0.0,24,Validation check,42
+softmax_frozen,수세미,0.0,0.0,0.0,21,Validation check,42
+softmax_frozen,수영가방,0.0,0.0,0.0,12,Validation check,42
+softmax_frozen,수영복(래쉬가드),0.0,0.0,0.0,21,Validation check,42
+softmax_frozen,수평자,0.0,0.0,0.0,21,Validation check,42
+softmax_frozen,순간접착제,0.014084507042253521,0.13333333333333333,0.025477707006369428,30,Validation check,42
+softmax_frozen,쉐이크통,0.0,0.0,0.0,17,Validation check,42
+softmax_frozen,스마트밴드,0.0,0.0,0.0,42,Validation check,42
+softmax_frozen,스위치,0.0,0.0,0.0,26,Validation check,42
+softmax_frozen,스티커,0.0,0.0,0.0,23,Validation check,42
+softmax_frozen,스포츠마스크,0.0,0.0,0.0,34,Validation check,42
+softmax_frozen,스폰지도어가드,0.0,0.0,0.0,27,Validation check,42
+softmax_frozen,스프,0.0,0.0,0.0,38,Validation check,42
+softmax_frozen,습기제거제,0.05223880597014925,0.15217391304347827,0.07777777777777778,46,Validation check,42
+softmax_frozen,시계,0.0,0.0,0.0,15,Validation check,42
+softmax_frozen,시계수납함,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,썬크림,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,아동용청바지,0.0,0.0,0.0,18,Validation check,42
+softmax_frozen,아이크림,0.0,0.0,0.0,9,Validation check,42
+softmax_frozen,안경닦이,0.006060606060606061,0.020833333333333332,0.009389671361502348,48,Validation check,42
+softmax_frozen,안경케이스,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,안대,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,앞치마,0.0,0.0,0.0,37,Validation check,42
+softmax_frozen,양갱,0.0,0.0,0.0,35,Validation check,42
+softmax_frozen,양말,0.0,0.0,0.0,35,Validation check,42
+softmax_frozen,양면테이프,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,양치컵,0.0625,0.03125,0.041666666666666664,32,Validation check,42
+softmax_frozen,에코백,0.0,0.0,0.0,14,Validation check,42
+softmax_frozen,여행용티슈,0.058823529411764705,0.0196078431372549,0.029411764705882353,51,Validation check,42
+softmax_frozen,여행용파우치,0.0,0.0,0.0,36,Validation check,42
+softmax_frozen,연필,0.0,0.0,0.0,14,Validation check,42
+softmax_frozen,연필깎이,0.0,0.0,0.0,27,Validation check,42
+softmax_frozen,영양제,0.0,0.0,0.0,33,Validation check,42
+softmax_frozen,오렌지,0.0,0.0,0.0,38,Validation check,42
+softmax_frozen,온습도계,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,우비,0.0,0.0,0.0,47,Validation check,42
+softmax_frozen,위생모자,0.0,0.0,0.0,39,Validation check,42
+softmax_frozen,유리흡착기,0.0,0.0,0.0,25,Validation check,42
+softmax_frozen,유막제거제,0.0,0.0,0.0,47,Validation check,42
+softmax_frozen,유아용맨투맨,0.0,0.0,0.0,42,Validation check,42
+softmax_frozen,음반(CD),0.011160714285714286,0.19230769230769232,0.02109704641350211,26,Validation check,42
+softmax_frozen,의류압축팩,0.0,0.0,0.0,6,Validation check,42
+softmax_frozen,이발기,0.0,0.0,0.0,4,Validation check,42
+softmax_frozen,인주,0.0,0.0,0.0,26,Validation check,42
+softmax_frozen,인형,0.0,0.0,0.0,20,Validation check,42
+softmax_frozen,일회용숟가락,0.0,0.0,0.0,18,Validation check,42
+softmax_frozen,일회용젓가락,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,잉크토너,0.0,0.0,0.0,17,Validation check,42
+softmax_frozen,자른다시마,0.0,0.0,0.0,29,Validation check,42
+softmax_frozen,잡곡,0.0,0.0,0.0,22,Validation check,42
+softmax_frozen,장갑,0.0,0.0,0.0,41,Validation check,42
+softmax_frozen,전기면도기,0.0,0.0,0.0,3,Validation check,42
+softmax_frozen,접착제,0.0,0.0,0.0,32,Validation check,42
+softmax_frozen,정강이보호대,0.16666666666666666,0.034482758620689655,0.05714285714285714,29,Validation check,42
+softmax_frozen,정수기필터,0.0,0.0,0.0,40,Validation check,42
+softmax_frozen,정전기청소포,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,젤리,0.0,0.0,0.0,36,Validation check,42
+softmax_frozen,조끼,0.0,0.0,0.0,15,Validation check,42
+softmax_frozen,조리복세트,0.0,0.0,0.0,31,Validation check,42
+softmax_frozen,종이접시,0.0,0.0,0.0,28,Validation check,42
+softmax_frozen,줄자,0.0,0.0,0.0,22,Validation check,42
+softmax_frozen,즉석밥,0.0,0.0,0.0,28,Validation check,42
+softmax_frozen,지점토,0.0,0.0,0.0,24,Validation check,42
+softmax_frozen,청결티슈,0.0,0.0,0.0,39,Validation check,42
+softmax_frozen,청소타월,0.0,0.0,0.0,48,Validation check,42
+softmax_frozen,체어삭스,0.0,0.0,0.0,31,Validation check,42
+softmax_frozen,체온계,0.0,0.0,0.0,4,Validation check,42
+softmax_frozen,초콜릿,0.0,0.0,0.0,15,Validation check,42
+softmax_frozen,충전기,0.0,0.0,0.0,18,Validation check,42
+softmax_frozen,충전케이블,0.0,0.0,0.0,26,Validation check,42
+softmax_frozen,치실,0.0,0.0,0.0,0,Validation check,42
+softmax_frozen,침낭,0.0,0.0,0.0,30,Validation check,42
+softmax_frozen,칫솔걸이,0.0,0.0,0.0,11,Validation check,42
+softmax_frozen,컵라면,0.0,0.0,0.0,38,Validation check,42
+softmax_frozen,케이블,0.0,0.0,0.0,21,Validation check,42
+softmax_frozen,클렌징폼,0.0,0.0,0.0,16,Validation check,42
+softmax_frozen,탁상시계,0.0,0.0,0.0,35,Validation check,42
+softmax_frozen,테니스공,0.0,0.0,0.0,2,Validation check,42
+softmax_frozen,테이프디스펜서,0.0,0.0,0.0,31,Validation check,42
+softmax_frozen,트레이닝팬츠,0.0,0.0,0.0,27,Validation check,42
+softmax_frozen,티셔츠(하계),0.0,0.0,0.0,19,Validation check,42
+softmax_frozen,팔걸이패드,0.0,0.0,0.0,27,Validation check,42
+softmax_frozen,팩음료,0.0,0.0,0.0,41,Validation check,42
+softmax_frozen,포스트잇,0.0,0.0,0.0,21,Validation check,42
+softmax_frozen,포장봉투,0.00546448087431694,0.019230769230769232,0.00851063829787234,52,Validation check,42
+softmax_frozen,필통,0.0,0.0,0.0,22,Validation check,42
+softmax_frozen,하수구트랩,0.0,0.0,0.0,26,Validation check,42
+softmax_frozen,햄,0.0,0.0,0.0,15,Validation check,42
+softmax_frozen,햇빛가리개,0.0,0.0,0.0,13,Validation check,42
+softmax_frozen,허리보호대,0.0,0.0,0.0,28,Validation check,42
+softmax_frozen,헤어밴드,0.009345794392523364,0.023255813953488372,0.013333333333333334,43,Validation check,42
+softmax_frozen,헬스장갑,0.0,0.0,0.0,25,Validation check,42
+softmax_frozen,화장솜,0.03225806451612903,0.025,0.028169014084507043,40,Validation check,42
+softmax_frozen,화장실탈취제,0.0,0.0,0.0,24,Validation check,42
+softmax_frozen,화장품,0.0,0.0,0.0,8,Validation check,42
+softmax_frozen,휴대용수첩,0.0,0.0,0.0,1,Validation check,42
+softmax_frozen,휴대용에어펌프,0.008438818565400843,0.044444444444444446,0.014184397163120567,45,Validation check,42
+softmax_frozen,휴대폰거치대,0.0,0.0,0.0,25,Validation check,42
+softmax_frozen,휴지케이스,0.0,0.0,0.0,6,Validation check,42
+softmax_frozen,힙색,0.0,0.0,0.0,4,Validation check,42
+mlp_polynomial,가디건(겨울용),0.0,0.0,0.0,38,Validation check,42
+mlp_polynomial,가디건(하계용),0.0273972602739726,0.058823529411764705,0.037383177570093455,34,Validation check,42
+mlp_polynomial,간식(캔),0.0,0.0,0.0,18,Validation check,42
+mlp_polynomial,감시카메라,0.0,0.0,0.0,28,Validation check,42
+mlp_polynomial,강아지공룡알장난감,0.05555555555555555,0.020833333333333332,0.030303030303030304,48,Validation check,42
+mlp_polynomial,건전지,0.034482758620689655,0.04,0.037037037037037035,25,Validation check,42
+mlp_polynomial,건티슈,0.0,0.0,0.0,2,Validation check,42
+mlp_polynomial,견과류,0.0,0.0,0.0,4,Validation check,42
+mlp_polynomial,계란,0.01646090534979424,0.07692307692307693,0.02711864406779661,52,Validation check,42
+mlp_polynomial,고구마말랭이,0.0,0.0,0.0,34,Validation check,42
+mlp_polynomial,고무장갑,0.0,0.0,0.0,33,Validation check,42
+mlp_polynomial,고양이간식,0.0,0.0,0.0,39,Validation check,42
+mlp_polynomial,고추장,0.0136986301369863,0.01818181818181818,0.015625,55,Validation check,42
+mlp_polynomial,고춧가루,0.0,0.0,0.0,18,Validation check,42
+mlp_polynomial,골프장갑,0.0,0.0,0.0,36,Validation check,42
+mlp_polynomial,과자(봉지),0.022900763358778626,0.3488372093023256,0.04297994269340974,43,Validation check,42
+mlp_polynomial,과자(상자),0.0,0.0,0.0,3,Validation check,42
+mlp_polynomial,근력세라밴드,0.0,0.0,0.0,27,Validation check,42
+mlp_polynomial,글루건,0.0,0.0,0.0,23,Validation check,42
+mlp_polynomial,기저귀,0.0,0.0,0.0,24,Validation check,42
+mlp_polynomial,김,0.0,0.0,0.0,49,Validation check,42
+mlp_polynomial,김치,0.13793103448275862,0.2222222222222222,0.1702127659574468,36,Validation check,42
+mlp_polynomial,누전차단기,0.0,0.0,0.0,17,Validation check,42
+mlp_polynomial,눈꽃빗,0.048,0.15789473684210525,0.0736196319018405,38,Validation check,42
+mlp_polynomial,다용도청소도구,0.0,0.0,0.0,23,Validation check,42
+mlp_polynomial,다이어트보조제,0.0,0.0,0.0,5,Validation check,42
+mlp_polynomial,닭가슴살,0.0,0.0,0.0,18,Validation check,42
+mlp_polynomial,데스크탑스위치,0.0,0.0,0.0,27,Validation check,42
+mlp_polynomial,데스크탑청소기,0.0,0.0,0.0,35,Validation check,42
+mlp_polynomial,도서,0.0,0.0,0.0,22,Validation check,42
+mlp_polynomial,도시락통,0.0,0.0,0.0,2,Validation check,42
+mlp_polynomial,돗자리,0.0,0.0,0.0,27,Validation check,42
+mlp_polynomial,뜨개실,0.0,0.0,0.0,0,Validation check,42
+mlp_polynomial,라면,0.0,0.0,0.0,43,Validation check,42
+mlp_polynomial,라벨프린터,0.0,0.0,0.0,25,Validation check,42
+mlp_polynomial,라켓(탁구),0.0,0.0,0.0,5,Validation check,42
+mlp_polynomial,레깅스스판바지,0.0,0.0,0.0,16,Validation check,42
+mlp_polynomial,롤업암링,0.030303030303030304,0.027777777777777776,0.028985507246376812,36,Validation check,42
+mlp_polynomial,마스크,0.125,0.043478260869565216,0.06451612903225806,23,Validation check,42
+mlp_polynomial,마스크팩,0.06666666666666667,0.02564102564102564,0.037037037037037035,39,Validation check,42
+mlp_polynomial,마우스,0.0,0.0,0.0,25,Validation check,42
+mlp_polynomial,만두피,0.0,0.0,0.0,41,Validation check,42
+mlp_polynomial,망원경,0.0,0.0,0.0,22,Validation check,42
+mlp_polynomial,머리띠,0.0,0.0,0.0,19,Validation check,42
+mlp_polynomial,머스타드,0.031746031746031744,0.06896551724137931,0.043478260869565216,58,Validation check,42
+mlp_polynomial,멀티구리스,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,모기향,0.0,0.0,0.0,15,Validation check,42
+mlp_polynomial,모래삽,0.0,0.0,0.0,33,Validation check,42
+mlp_polynomial,목욕타올,0.0,0.0,0.0,16,Validation check,42
+mlp_polynomial,무릎보호대,0.14705882352941177,0.15151515151515152,0.14925373134328357,33,Validation check,42
+mlp_polynomial,물티슈,0.003703703703703704,0.022222222222222223,0.006349206349206349,45,Validation check,42
+mlp_polynomial,미니상자,0.0,0.0,0.0,7,Validation check,42
+mlp_polynomial,미니수첩,0.25,0.02857142857142857,0.05128205128205128,35,Validation check,42
+mlp_polynomial,바나나칩,0.0,0.0,0.0,18,Validation check,42
+mlp_polynomial,바람막이,0.05405405405405406,0.1276595744680851,0.0759493670886076,47,Validation check,42
+mlp_polynomial,바퀴,0.04,0.02857142857142857,0.03333333333333333,35,Validation check,42
+mlp_polynomial,박스테이프커터기,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,반려견물통,0.0,0.0,0.0,10,Validation check,42
+mlp_polynomial,반려동물껌,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,발레슈즈,0.0,0.0,0.0,4,Validation check,42
+mlp_polynomial,발레타이즈,0.0,0.0,0.0,25,Validation check,42
+mlp_polynomial,발팩,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,버스,0.0,0.0,0.0,2,Validation check,42
+mlp_polynomial,벨트,0.0,0.0,0.0,28,Validation check,42
+mlp_polynomial,변기클리너,0.0,0.0,0.0,40,Validation check,42
+mlp_polynomial,보온병,0.07317073170731707,0.061224489795918366,0.06666666666666667,49,Validation check,42
+mlp_polynomial,보조배터리,0.0,0.0,0.0,16,Validation check,42
+mlp_polynomial,보풀제거기,0.0,0.0,0.0,21,Validation check,42
+mlp_polynomial,볼파우치,0.0,0.0,0.0,2,Validation check,42
+mlp_polynomial,부채,0.0,0.0,0.0,54,Validation check,42
+mlp_polynomial,분유,0.0,0.0,0.0,28,Validation check,42
+mlp_polynomial,불멍가루,0.0,0.0,0.0,29,Validation check,42
+mlp_polynomial,블록,0.0,0.0,0.0,24,Validation check,42
+mlp_polynomial,비누,0.0,0.0,0.0,21,Validation check,42
+mlp_polynomial,비누대,0.0,0.0,0.0,14,Validation check,42
+mlp_polynomial,비누홀더,0.045454545454545456,0.04,0.0425531914893617,25,Validation check,42
+mlp_polynomial,빨대,0.0,0.0,0.0,0,Validation check,42
+mlp_polynomial,사각큐브,0.0,0.0,0.0,39,Validation check,42
+mlp_polynomial,사과,0.0,0.0,0.0,33,Validation check,42
+mlp_polynomial,사료,0.0,0.0,0.0,47,Validation check,42
+mlp_polynomial,살충제,0.25,0.03333333333333333,0.058823529411764705,30,Validation check,42
+mlp_polynomial,상처밴드,0.0,0.0,0.0,33,Validation check,42
+mlp_polynomial,상하의세트(하계),0.0,0.0,0.0,20,Validation check,42
+mlp_polynomial,색종이셋트,0.0,0.0,0.0,2,Validation check,42
+mlp_polynomial,생리대,0.0,0.0,0.0,19,Validation check,42
+mlp_polynomial,샤워기,0.0410958904109589,0.0625,0.049586776859504134,48,Validation check,42
+mlp_polynomial,샤워타올,0.0,0.0,0.0,23,Validation check,42
+mlp_polynomial,샴푸리필,0.0,0.0,0.0,0,Validation check,42
+mlp_polynomial,선스틱,0.0,0.0,0.0,31,Validation check,42
+mlp_polynomial,세차용품(병)컴파운드,0.0,0.0,0.0,17,Validation check,42
+mlp_polynomial,소고기,0.0,0.0,0.0,26,Validation check,42
+mlp_polynomial,소시지,0.0,0.0,0.0,42,Validation check,42
+mlp_polynomial,소형파우치,0.0,0.0,0.0,14,Validation check,42
+mlp_polynomial,속바지,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,손목아대,0.0,0.0,0.0,13,Validation check,42
+mlp_polynomial,손소독제,0.0,0.0,0.0,5,Validation check,42
+mlp_polynomial,수모,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,수분크림,0.0,0.0,0.0,24,Validation check,42
+mlp_polynomial,수세미,0.0,0.0,0.0,21,Validation check,42
+mlp_polynomial,수영가방,0.2,0.08333333333333333,0.11764705882352941,12,Validation check,42
+mlp_polynomial,수영복(래쉬가드),0.0,0.0,0.0,21,Validation check,42
+mlp_polynomial,수평자,0.0,0.0,0.0,21,Validation check,42
+mlp_polynomial,순간접착제,0.013888888888888888,0.06666666666666667,0.022988505747126436,30,Validation check,42
+mlp_polynomial,쉐이크통,0.0,0.0,0.0,17,Validation check,42
+mlp_polynomial,스마트밴드,0.056910569105691054,0.16666666666666666,0.08484848484848485,42,Validation check,42
+mlp_polynomial,스위치,0.0,0.0,0.0,26,Validation check,42
+mlp_polynomial,스티커,0.0,0.0,0.0,23,Validation check,42
+mlp_polynomial,스포츠마스크,0.0,0.0,0.0,34,Validation check,42
+mlp_polynomial,스폰지도어가드,0.2,0.037037037037037035,0.0625,27,Validation check,42
+mlp_polynomial,스프,0.01288659793814433,0.13157894736842105,0.023474178403755867,38,Validation check,42
+mlp_polynomial,습기제거제,0.02586206896551724,0.06521739130434782,0.037037037037037035,46,Validation check,42
+mlp_polynomial,시계,0.0,0.0,0.0,15,Validation check,42
+mlp_polynomial,시계수납함,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,썬크림,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,아동용청바지,0.0,0.0,0.0,18,Validation check,42
+mlp_polynomial,아이크림,0.0,0.0,0.0,9,Validation check,42
+mlp_polynomial,안경닦이,0.05982905982905983,0.14583333333333334,0.08484848484848485,48,Validation check,42
+mlp_polynomial,안경케이스,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,안대,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,앞치마,0.0,0.0,0.0,37,Validation check,42
+mlp_polynomial,양갱,0.014925373134328358,0.02857142857142857,0.0196078431372549,35,Validation check,42
+mlp_polynomial,양말,0.0,0.0,0.0,35,Validation check,42
+mlp_polynomial,양면테이프,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,양치컵,0.0,0.0,0.0,32,Validation check,42
+mlp_polynomial,에코백,0.0,0.0,0.0,14,Validation check,42
+mlp_polynomial,여행용티슈,0.0,0.0,0.0,51,Validation check,42
+mlp_polynomial,여행용파우치,0.04,0.027777777777777776,0.03278688524590164,36,Validation check,42
+mlp_polynomial,연필,0.0,0.0,0.0,14,Validation check,42
+mlp_polynomial,연필깎이,0.0,0.0,0.0,27,Validation check,42
+mlp_polynomial,영양제,0.0,0.0,0.0,33,Validation check,42
+mlp_polynomial,오렌지,0.0,0.0,0.0,38,Validation check,42
+mlp_polynomial,온습도계,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,우비,0.044444444444444446,0.0425531914893617,0.043478260869565216,47,Validation check,42
+mlp_polynomial,위생모자,0.13333333333333333,0.05128205128205128,0.07407407407407407,39,Validation check,42
+mlp_polynomial,유리흡착기,0.05,0.04,0.044444444444444446,25,Validation check,42
+mlp_polynomial,유막제거제,0.0392156862745098,0.0425531914893617,0.04081632653061224,47,Validation check,42
+mlp_polynomial,유아용맨투맨,0.038461538461538464,0.023809523809523808,0.029411764705882353,42,Validation check,42
+mlp_polynomial,음반(CD),0.010752688172043012,0.038461538461538464,0.01680672268907563,26,Validation check,42
+mlp_polynomial,의류압축팩,0.0,0.0,0.0,6,Validation check,42
+mlp_polynomial,이발기,0.0,0.0,0.0,4,Validation check,42
+mlp_polynomial,인주,0.022598870056497175,0.15384615384615385,0.03940886699507389,26,Validation check,42
+mlp_polynomial,인형,0.0,0.0,0.0,20,Validation check,42
+mlp_polynomial,일회용숟가락,0.0,0.0,0.0,18,Validation check,42
+mlp_polynomial,일회용젓가락,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,잉크토너,0.0,0.0,0.0,17,Validation check,42
+mlp_polynomial,자른다시마,0.0,0.0,0.0,29,Validation check,42
+mlp_polynomial,잡곡,0.3333333333333333,0.09090909090909091,0.14285714285714285,22,Validation check,42
+mlp_polynomial,장갑,0.0,0.0,0.0,41,Validation check,42
+mlp_polynomial,전기면도기,0.0,0.0,0.0,3,Validation check,42
+mlp_polynomial,접착제,0.015384615384615385,0.03125,0.020618556701030927,32,Validation check,42
+mlp_polynomial,정강이보호대,0.21428571428571427,0.10344827586206896,0.13953488372093023,29,Validation check,42
+mlp_polynomial,정수기필터,0.0,0.0,0.0,40,Validation check,42
+mlp_polynomial,정전기청소포,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,젤리,0.05,0.027777777777777776,0.03571428571428571,36,Validation check,42
+mlp_polynomial,조끼,0.0,0.0,0.0,15,Validation check,42
+mlp_polynomial,조리복세트,0.038461538461538464,0.03225806451612903,0.03508771929824561,31,Validation check,42
+mlp_polynomial,종이접시,0.0,0.0,0.0,28,Validation check,42
+mlp_polynomial,줄자,0.0,0.0,0.0,22,Validation check,42
+mlp_polynomial,즉석밥,0.0,0.0,0.0,28,Validation check,42
+mlp_polynomial,지점토,0.0,0.0,0.0,24,Validation check,42
+mlp_polynomial,청결티슈,0.0,0.0,0.0,39,Validation check,42
+mlp_polynomial,청소타월,0.0,0.0,0.0,48,Validation check,42
+mlp_polynomial,체어삭스,0.0,0.0,0.0,31,Validation check,42
+mlp_polynomial,체온계,0.0,0.0,0.0,4,Validation check,42
+mlp_polynomial,초콜릿,0.0,0.0,0.0,15,Validation check,42
+mlp_polynomial,충전기,0.0,0.0,0.0,18,Validation check,42
+mlp_polynomial,충전케이블,0.1111111111111111,0.038461538461538464,0.05714285714285714,26,Validation check,42
+mlp_polynomial,치실,0.0,0.0,0.0,0,Validation check,42
+mlp_polynomial,침낭,0.0,0.0,0.0,30,Validation check,42
+mlp_polynomial,칫솔걸이,0.0,0.0,0.0,11,Validation check,42
+mlp_polynomial,컵라면,0.022222222222222223,0.02631578947368421,0.024096385542168676,38,Validation check,42
+mlp_polynomial,케이블,0.0,0.0,0.0,21,Validation check,42
+mlp_polynomial,클렌징폼,0.0,0.0,0.0,16,Validation check,42
+mlp_polynomial,탁상시계,0.0,0.0,0.0,35,Validation check,42
+mlp_polynomial,테니스공,0.0,0.0,0.0,2,Validation check,42
+mlp_polynomial,테이프디스펜서,0.0,0.0,0.0,31,Validation check,42
+mlp_polynomial,트레이닝팬츠,0.25,0.1111111111111111,0.15384615384615385,27,Validation check,42
+mlp_polynomial,티셔츠(하계),0.0,0.0,0.0,19,Validation check,42
+mlp_polynomial,팔걸이패드,0.0,0.0,0.0,27,Validation check,42
+mlp_polynomial,팩음료,0.0,0.0,0.0,41,Validation check,42
+mlp_polynomial,포스트잇,0.0,0.0,0.0,21,Validation check,42
+mlp_polynomial,포장봉투,0.04285714285714286,0.11538461538461539,0.0625,52,Validation check,42
+mlp_polynomial,필통,0.0,0.0,0.0,22,Validation check,42
+mlp_polynomial,하수구트랩,0.0,0.0,0.0,26,Validation check,42
+mlp_polynomial,햄,0.0,0.0,0.0,15,Validation check,42
+mlp_polynomial,햇빛가리개,0.0,0.0,0.0,13,Validation check,42
+mlp_polynomial,허리보호대,0.0,0.0,0.0,28,Validation check,42
+mlp_polynomial,헤어밴드,0.01652892561983471,0.046511627906976744,0.024390243902439025,43,Validation check,42
+mlp_polynomial,헬스장갑,0.0,0.0,0.0,25,Validation check,42
+mlp_polynomial,화장솜,0.0,0.0,0.0,40,Validation check,42
+mlp_polynomial,화장실탈취제,0.058823529411764705,0.041666666666666664,0.04878048780487805,24,Validation check,42
+mlp_polynomial,화장품,0.0,0.0,0.0,8,Validation check,42
+mlp_polynomial,휴대용수첩,0.0,0.0,0.0,1,Validation check,42
+mlp_polynomial,휴대용에어펌프,0.03233256351039261,0.3111111111111111,0.058577405857740586,45,Validation check,42
+mlp_polynomial,휴대폰거치대,0.011904761904761904,0.08,0.02072538860103627,25,Validation check,42
+mlp_polynomial,휴지케이스,0.0,0.0,0.0,6,Validation check,42
+mlp_polynomial,힙색,0.0,0.0,0.0,4,Validation check,42
+mlp_polynomial,가디건(겨울용),0.0,0.0,0.0,38,Validation check,43
+mlp_polynomial,가디건(하계용),0.031007751937984496,0.11764705882352941,0.049079754601226995,34,Validation check,43
+mlp_polynomial,간식(캔),0.0,0.0,0.0,18,Validation check,43
+mlp_polynomial,감시카메라,0.0,0.0,0.0,28,Validation check,43
+mlp_polynomial,강아지공룡알장난감,0.06569343065693431,0.1875,0.0972972972972973,48,Validation check,43
+mlp_polynomial,건전지,0.06666666666666667,0.08,0.07272727272727272,25,Validation check,43
+mlp_polynomial,건티슈,0.0,0.0,0.0,2,Validation check,43
+mlp_polynomial,견과류,0.0,0.0,0.0,4,Validation check,43
+mlp_polynomial,계란,0.06666666666666667,0.038461538461538464,0.04878048780487805,52,Validation check,43
+mlp_polynomial,고구마말랭이,0.0,0.0,0.0,34,Validation check,43
+mlp_polynomial,고무장갑,0.0,0.0,0.0,33,Validation check,43
+mlp_polynomial,고양이간식,0.0,0.0,0.0,39,Validation check,43
+mlp_polynomial,고추장,0.02666666666666667,0.03636363636363636,0.03076923076923077,55,Validation check,43
+mlp_polynomial,고춧가루,0.0,0.0,0.0,18,Validation check,43
+mlp_polynomial,골프장갑,0.0,0.0,0.0,36,Validation check,43
+mlp_polynomial,과자(봉지),0.0,0.0,0.0,43,Validation check,43
+mlp_polynomial,과자(상자),0.0,0.0,0.0,3,Validation check,43
+mlp_polynomial,근력세라밴드,0.0,0.0,0.0,27,Validation check,43
+mlp_polynomial,글루건,0.0625,0.043478260869565216,0.05128205128205128,23,Validation check,43
+mlp_polynomial,기저귀,0.0,0.0,0.0,24,Validation check,43
+mlp_polynomial,김,0.1875,0.061224489795918366,0.09230769230769231,49,Validation check,43
+mlp_polynomial,김치,0.11764705882352941,0.2222222222222222,0.15384615384615385,36,Validation check,43
+mlp_polynomial,누전차단기,0.0,0.0,0.0,17,Validation check,43
+mlp_polynomial,눈꽃빗,0.024390243902439025,0.05263157894736842,0.03333333333333333,38,Validation check,43
+mlp_polynomial,다용도청소도구,0.02857142857142857,0.043478260869565216,0.034482758620689655,23,Validation check,43
+mlp_polynomial,다이어트보조제,0.0,0.0,0.0,5,Validation check,43
+mlp_polynomial,닭가슴살,0.0,0.0,0.0,18,Validation check,43
+mlp_polynomial,데스크탑스위치,0.0,0.0,0.0,27,Validation check,43
+mlp_polynomial,데스크탑청소기,0.0,0.0,0.0,35,Validation check,43
+mlp_polynomial,도서,0.0,0.0,0.0,22,Validation check,43
+mlp_polynomial,도시락통,0.0,0.0,0.0,2,Validation check,43
+mlp_polynomial,돗자리,0.0,0.0,0.0,27,Validation check,43
+mlp_polynomial,뜨개실,0.0,0.0,0.0,0,Validation check,43
+mlp_polynomial,라면,0.0,0.0,0.0,43,Validation check,43
+mlp_polynomial,라벨프린터,0.03225806451612903,0.04,0.03571428571428571,25,Validation check,43
+mlp_polynomial,라켓(탁구),0.0,0.0,0.0,5,Validation check,43
+mlp_polynomial,레깅스스판바지,0.0,0.0,0.0,16,Validation check,43
+mlp_polynomial,롤업암링,0.0,0.0,0.0,36,Validation check,43
+mlp_polynomial,마스크,0.0,0.0,0.0,23,Validation check,43
+mlp_polynomial,마스크팩,0.07692307692307693,0.02564102564102564,0.038461538461538464,39,Validation check,43
+mlp_polynomial,마우스,0.0,0.0,0.0,25,Validation check,43
+mlp_polynomial,만두피,0.0,0.0,0.0,41,Validation check,43
+mlp_polynomial,망원경,0.014598540145985401,0.09090909090909091,0.025157232704402517,22,Validation check,43
+mlp_polynomial,머리띠,0.0,0.0,0.0,19,Validation check,43
+mlp_polynomial,머스타드,0.09302325581395349,0.06896551724137931,0.07920792079207921,58,Validation check,43
+mlp_polynomial,멀티구리스,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,모기향,0.0,0.0,0.0,15,Validation check,43
+mlp_polynomial,모래삽,0.2222222222222222,0.06060606060606061,0.09523809523809523,33,Validation check,43
+mlp_polynomial,목욕타올,0.0,0.0,0.0,16,Validation check,43
+mlp_polynomial,무릎보호대,0.023255813953488372,0.030303030303030304,0.02631578947368421,33,Validation check,43
+mlp_polynomial,물티슈,0.01818181818181818,0.044444444444444446,0.025806451612903226,45,Validation check,43
+mlp_polynomial,미니상자,0.0,0.0,0.0,7,Validation check,43
+mlp_polynomial,미니수첩,0.0,0.0,0.0,35,Validation check,43
+mlp_polynomial,바나나칩,0.0,0.0,0.0,18,Validation check,43
+mlp_polynomial,바람막이,0.06557377049180328,0.1702127659574468,0.09467455621301775,47,Validation check,43
+mlp_polynomial,바퀴,0.017278617710583154,0.22857142857142856,0.0321285140562249,35,Validation check,43
+mlp_polynomial,박스테이프커터기,0.0,0.0,0.0,30,Validation check,43
+mlp_polynomial,반려견물통,0.0,0.0,0.0,10,Validation check,43
+mlp_polynomial,반려동물껌,0.25,0.03333333333333333,0.058823529411764705,30,Validation check,43
+mlp_polynomial,발레슈즈,0.0,0.0,0.0,4,Validation check,43
+mlp_polynomial,발레타이즈,0.0,0.0,0.0,25,Validation check,43
+mlp_polynomial,발팩,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,버스,0.0,0.0,0.0,2,Validation check,43
+mlp_polynomial,벨트,0.0,0.0,0.0,28,Validation check,43
+mlp_polynomial,변기클리너,0.0,0.0,0.0,40,Validation check,43
+mlp_polynomial,보온병,0.08333333333333333,0.061224489795918366,0.07058823529411765,49,Validation check,43
+mlp_polynomial,보조배터리,0.0,0.0,0.0,16,Validation check,43
+mlp_polynomial,보풀제거기,0.0,0.0,0.0,21,Validation check,43
+mlp_polynomial,볼파우치,0.0,0.0,0.0,2,Validation check,43
+mlp_polynomial,부채,0.0,0.0,0.0,54,Validation check,43
+mlp_polynomial,분유,0.0,0.0,0.0,28,Validation check,43
+mlp_polynomial,불멍가루,0.0,0.0,0.0,29,Validation check,43
+mlp_polynomial,블록,0.0,0.0,0.0,24,Validation check,43
+mlp_polynomial,비누,0.08,0.09523809523809523,0.08695652173913043,21,Validation check,43
+mlp_polynomial,비누대,0.0,0.0,0.0,14,Validation check,43
+mlp_polynomial,비누홀더,0.0,0.0,0.0,25,Validation check,43
+mlp_polynomial,빨대,0.0,0.0,0.0,0,Validation check,43
+mlp_polynomial,사각큐브,0.0,0.0,0.0,39,Validation check,43
+mlp_polynomial,사과,0.0,0.0,0.0,33,Validation check,43
+mlp_polynomial,사료,0.0,0.0,0.0,47,Validation check,43
+mlp_polynomial,살충제,0.07692307692307693,0.03333333333333333,0.046511627906976744,30,Validation check,43
+mlp_polynomial,상처밴드,0.0,0.0,0.0,33,Validation check,43
+mlp_polynomial,상하의세트(하계),0.0,0.0,0.0,20,Validation check,43
+mlp_polynomial,색종이셋트,0.0,0.0,0.0,2,Validation check,43
+mlp_polynomial,생리대,0.0,0.0,0.0,19,Validation check,43
+mlp_polynomial,샤워기,0.0,0.0,0.0,48,Validation check,43
+mlp_polynomial,샤워타올,0.0,0.0,0.0,23,Validation check,43
+mlp_polynomial,샴푸리필,0.0,0.0,0.0,0,Validation check,43
+mlp_polynomial,선스틱,0.0,0.0,0.0,31,Validation check,43
+mlp_polynomial,세차용품(병)컴파운드,0.0,0.0,0.0,17,Validation check,43
+mlp_polynomial,소고기,0.0,0.0,0.0,26,Validation check,43
+mlp_polynomial,소시지,0.0,0.0,0.0,42,Validation check,43
+mlp_polynomial,소형파우치,0.0,0.0,0.0,14,Validation check,43
+mlp_polynomial,속바지,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,손목아대,0.0,0.0,0.0,13,Validation check,43
+mlp_polynomial,손소독제,0.0,0.0,0.0,5,Validation check,43
+mlp_polynomial,수모,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,수분크림,0.0,0.0,0.0,24,Validation check,43
+mlp_polynomial,수세미,0.0,0.0,0.0,21,Validation check,43
+mlp_polynomial,수영가방,0.0,0.0,0.0,12,Validation check,43
+mlp_polynomial,수영복(래쉬가드),0.0,0.0,0.0,21,Validation check,43
+mlp_polynomial,수평자,0.0,0.0,0.0,21,Validation check,43
+mlp_polynomial,순간접착제,0.007042253521126761,0.1,0.013157894736842105,30,Validation check,43
+mlp_polynomial,쉐이크통,0.0,0.0,0.0,17,Validation check,43
+mlp_polynomial,스마트밴드,0.0,0.0,0.0,42,Validation check,43
+mlp_polynomial,스위치,0.0,0.0,0.0,26,Validation check,43
+mlp_polynomial,스티커,0.0,0.0,0.0,23,Validation check,43
+mlp_polynomial,스포츠마스크,0.0,0.0,0.0,34,Validation check,43
+mlp_polynomial,스폰지도어가드,0.14285714285714285,0.037037037037037035,0.058823529411764705,27,Validation check,43
+mlp_polynomial,스프,0.14285714285714285,0.13157894736842105,0.136986301369863,38,Validation check,43
+mlp_polynomial,습기제거제,0.022263450834879406,0.2608695652173913,0.041025641025641026,46,Validation check,43
+mlp_polynomial,시계,0.0,0.0,0.0,15,Validation check,43
+mlp_polynomial,시계수납함,0.08333333333333333,0.03333333333333333,0.047619047619047616,30,Validation check,43
+mlp_polynomial,썬크림,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,아동용청바지,0.0,0.0,0.0,18,Validation check,43
+mlp_polynomial,아이크림,0.0,0.0,0.0,9,Validation check,43
+mlp_polynomial,안경닦이,0.031496062992125984,0.08333333333333333,0.045714285714285714,48,Validation check,43
+mlp_polynomial,안경케이스,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,안대,0.0,0.0,0.0,30,Validation check,43
+mlp_polynomial,앞치마,0.0,0.0,0.0,37,Validation check,43
+mlp_polynomial,양갱,0.0,0.0,0.0,35,Validation check,43
+mlp_polynomial,양말,0.0,0.0,0.0,35,Validation check,43
+mlp_polynomial,양면테이프,0.0,0.0,0.0,30,Validation check,43
+mlp_polynomial,양치컵,0.0,0.0,0.0,32,Validation check,43
+mlp_polynomial,에코백,0.0,0.0,0.0,14,Validation check,43
+mlp_polynomial,여행용티슈,0.05063291139240506,0.0784313725490196,0.06153846153846154,51,Validation check,43
+mlp_polynomial,여행용파우치,0.1111111111111111,0.027777777777777776,0.044444444444444446,36,Validation check,43
+mlp_polynomial,연필,0.0,0.0,0.0,14,Validation check,43
+mlp_polynomial,연필깎이,0.0,0.0,0.0,27,Validation check,43
+mlp_polynomial,영양제,0.0,0.0,0.0,33,Validation check,43
+mlp_polynomial,오렌지,0.0,0.0,0.0,38,Validation check,43
+mlp_polynomial,온습도계,0.16666666666666666,0.06666666666666667,0.09523809523809523,30,Validation check,43
+mlp_polynomial,우비,0.008771929824561403,0.02127659574468085,0.012422360248447204,47,Validation check,43
+mlp_polynomial,위생모자,0.0,0.0,0.0,39,Validation check,43
+mlp_polynomial,유리흡착기,0.0,0.0,0.0,25,Validation check,43
+mlp_polynomial,유막제거제,0.03225806451612903,0.02127659574468085,0.02564102564102564,47,Validation check,43
+mlp_polynomial,유아용맨투맨,0.125,0.047619047619047616,0.06896551724137931,42,Validation check,43
+mlp_polynomial,음반(CD),0.01875,0.11538461538461539,0.03225806451612903,26,Validation check,43
+mlp_polynomial,의류압축팩,0.0,0.0,0.0,6,Validation check,43
+mlp_polynomial,이발기,0.0,0.0,0.0,4,Validation check,43
+mlp_polynomial,인주,0.02877697841726619,0.15384615384615385,0.048484848484848485,26,Validation check,43
+mlp_polynomial,인형,0.0,0.0,0.0,20,Validation check,43
+mlp_polynomial,일회용숟가락,0.0,0.0,0.0,18,Validation check,43
+mlp_polynomial,일회용젓가락,0.0,0.0,0.0,30,Validation check,43
+mlp_polynomial,잉크토너,0.0,0.0,0.0,17,Validation check,43
+mlp_polynomial,자른다시마,0.0,0.0,0.0,29,Validation check,43
+mlp_polynomial,잡곡,0.07692307692307693,0.045454545454545456,0.05714285714285714,22,Validation check,43
+mlp_polynomial,장갑,0.0,0.0,0.0,41,Validation check,43
+mlp_polynomial,전기면도기,0.0,0.0,0.0,3,Validation check,43
+mlp_polynomial,접착제,0.034482758620689655,0.0625,0.044444444444444446,32,Validation check,43
+mlp_polynomial,정강이보호대,0.045454545454545456,0.034482758620689655,0.0392156862745098,29,Validation check,43
+mlp_polynomial,정수기필터,0.0,0.0,0.0,40,Validation check,43
+mlp_polynomial,정전기청소포,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,젤리,0.0,0.0,0.0,36,Validation check,43
+mlp_polynomial,조끼,0.0,0.0,0.0,15,Validation check,43
+mlp_polynomial,조리복세트,0.02857142857142857,0.03225806451612903,0.030303030303030304,31,Validation check,43
+mlp_polynomial,종이접시,0.0,0.0,0.0,28,Validation check,43
+mlp_polynomial,줄자,0.0,0.0,0.0,22,Validation check,43
+mlp_polynomial,즉석밥,0.0,0.0,0.0,28,Validation check,43
+mlp_polynomial,지점토,0.0,0.0,0.0,24,Validation check,43
+mlp_polynomial,청결티슈,0.0,0.0,0.0,39,Validation check,43
+mlp_polynomial,청소타월,0.0,0.0,0.0,48,Validation check,43
+mlp_polynomial,체어삭스,0.0,0.0,0.0,31,Validation check,43
+mlp_polynomial,체온계,0.0,0.0,0.0,4,Validation check,43
+mlp_polynomial,초콜릿,0.0,0.0,0.0,15,Validation check,43
+mlp_polynomial,충전기,0.0,0.0,0.0,18,Validation check,43
+mlp_polynomial,충전케이블,0.0,0.0,0.0,26,Validation check,43
+mlp_polynomial,치실,0.0,0.0,0.0,0,Validation check,43
+mlp_polynomial,침낭,0.03125,0.03333333333333333,0.03225806451612903,30,Validation check,43
+mlp_polynomial,칫솔걸이,0.0,0.0,0.0,11,Validation check,43
+mlp_polynomial,컵라면,0.04081632653061224,0.05263157894736842,0.04597701149425287,38,Validation check,43
+mlp_polynomial,케이블,0.0,0.0,0.0,21,Validation check,43
+mlp_polynomial,클렌징폼,0.0,0.0,0.0,16,Validation check,43
+mlp_polynomial,탁상시계,0.0,0.0,0.0,35,Validation check,43
+mlp_polynomial,테니스공,0.0,0.0,0.0,2,Validation check,43
+mlp_polynomial,테이프디스펜서,0.058823529411764705,0.0967741935483871,0.07317073170731707,31,Validation check,43
+mlp_polynomial,트레이닝팬츠,0.1,0.037037037037037035,0.05405405405405406,27,Validation check,43
+mlp_polynomial,티셔츠(하계),0.0,0.0,0.0,19,Validation check,43
+mlp_polynomial,팔걸이패드,0.037037037037037035,0.037037037037037035,0.037037037037037035,27,Validation check,43
+mlp_polynomial,팩음료,0.01694915254237288,0.0975609756097561,0.02888086642599278,41,Validation check,43
+mlp_polynomial,포스트잇,0.0,0.0,0.0,21,Validation check,43
+mlp_polynomial,포장봉투,0.014705882352941176,0.019230769230769232,0.016666666666666666,52,Validation check,43
+mlp_polynomial,필통,0.0,0.0,0.0,22,Validation check,43
+mlp_polynomial,하수구트랩,0.0,0.0,0.0,26,Validation check,43
+mlp_polynomial,햄,0.0,0.0,0.0,15,Validation check,43
+mlp_polynomial,햇빛가리개,0.0,0.0,0.0,13,Validation check,43
+mlp_polynomial,허리보호대,0.0,0.0,0.0,28,Validation check,43
+mlp_polynomial,헤어밴드,0.022222222222222223,0.11627906976744186,0.03731343283582089,43,Validation check,43
+mlp_polynomial,헬스장갑,0.0,0.0,0.0,25,Validation check,43
+mlp_polynomial,화장솜,0.0,0.0,0.0,40,Validation check,43
+mlp_polynomial,화장실탈취제,0.0,0.0,0.0,24,Validation check,43
+mlp_polynomial,화장품,0.0,0.0,0.0,8,Validation check,43
+mlp_polynomial,휴대용수첩,0.0,0.0,0.0,1,Validation check,43
+mlp_polynomial,휴대용에어펌프,0.0,0.0,0.0,45,Validation check,43
+mlp_polynomial,휴대폰거치대,0.02702702702702703,0.04,0.03225806451612903,25,Validation check,43
+mlp_polynomial,휴지케이스,0.0,0.0,0.0,6,Validation check,43
+mlp_polynomial,힙색,0.0,0.0,0.0,4,Validation check,43
+softmax_frozen,가디건(겨울용),0.0,0.0,0.0,83,Test,42
+softmax_frozen,가디건(하계용),0.0,0.0,0.0,66,Test,42
+softmax_frozen,간식(캔),0.0,0.0,0.0,52,Test,42
+softmax_frozen,감시카메라,0.0,0.0,0.0,56,Test,42
+softmax_frozen,강아지공룡알장난감,0.06521739130434782,0.04054054054054054,0.05,74,Test,42
+softmax_frozen,건전지,0.0,0.0,0.0,65,Test,42
+softmax_frozen,건티슈,0.0,0.0,0.0,1,Test,42
+softmax_frozen,견과류,0.0,0.0,0.0,8,Test,42
+softmax_frozen,계란,0.013888888888888888,0.008620689655172414,0.010638297872340425,116,Test,42
+softmax_frozen,고구마말랭이,0.0,0.0,0.0,89,Test,42
+softmax_frozen,고무장갑,0.0,0.0,0.0,52,Test,42
+softmax_frozen,고양이간식,0.0,0.0,0.0,88,Test,42
+softmax_frozen,고추장,0.0,0.0,0.0,85,Test,42
+softmax_frozen,고춧가루,0.0,0.0,0.0,44,Test,42
+softmax_frozen,골프장갑,0.0,0.0,0.0,82,Test,42
+softmax_frozen,과자(봉지),0.01707317073170732,0.08641975308641975,0.028513238289205704,81,Test,42
+softmax_frozen,과자(상자),0.0,0.0,0.0,2,Test,42
+softmax_frozen,근력세라밴드,0.0,0.0,0.0,50,Test,42
+softmax_frozen,글루건,0.0,0.0,0.0,47,Test,42
+softmax_frozen,기저귀,0.0,0.0,0.0,49,Test,42
+softmax_frozen,김,0.0,0.0,0.0,75,Test,42
+softmax_frozen,김치,0.01639344262295082,0.01694915254237288,0.016666666666666666,59,Test,42
+softmax_frozen,누전차단기,0.0,0.0,0.0,34,Test,42
+softmax_frozen,눈꽃빗,0.009433962264150943,0.014925373134328358,0.011560693641618497,67,Test,42
+softmax_frozen,다용도청소도구,0.0,0.0,0.0,44,Test,42
+softmax_frozen,다이어트보조제,0.0,0.0,0.0,14,Test,42
+softmax_frozen,닭가슴살,0.0,0.0,0.0,43,Test,42
+softmax_frozen,데스크탑스위치,0.0,0.0,0.0,48,Test,42
+softmax_frozen,데스크탑청소기,0.0,0.0,0.0,54,Test,42
+softmax_frozen,도서,0.0,0.0,0.0,44,Test,42
+softmax_frozen,도시락통,0.0,0.0,0.0,1,Test,42
+softmax_frozen,돗자리,0.0,0.0,0.0,46,Test,42
+softmax_frozen,뜨개실,0.0,0.0,0.0,0,Test,42
+softmax_frozen,라면,0.0,0.0,0.0,80,Test,42
+softmax_frozen,라벨프린터,0.0,0.0,0.0,61,Test,42
+softmax_frozen,라켓(탁구),0.0,0.0,0.0,20,Test,42
+softmax_frozen,레깅스스판바지,0.0,0.0,0.0,24,Test,42
+softmax_frozen,롤업암링,0.008849557522123894,0.09523809523809523,0.016194331983805668,63,Test,42
+softmax_frozen,마스크,0.0,0.0,0.0,42,Test,42
+softmax_frozen,마스크팩,0.0,0.0,0.0,71,Test,42
+softmax_frozen,마우스,0.0,0.0,0.0,51,Test,42
+softmax_frozen,만두피,0.0,0.0,0.0,45,Test,42
+softmax_frozen,망원경,0.0,0.0,0.0,74,Test,42
+softmax_frozen,머리띠,0.0,0.0,0.0,37,Test,42
+softmax_frozen,머스타드,0.07692307692307693,0.011235955056179775,0.0196078431372549,89,Test,42
+softmax_frozen,멀티구리스,0.0,0.0,0.0,17,Test,42
+softmax_frozen,모기향,0.0,0.0,0.0,41,Test,42
+softmax_frozen,모래삽,0.0,0.0,0.0,73,Test,42
+softmax_frozen,목욕타올,0.0,0.0,0.0,50,Test,42
+softmax_frozen,무릎보호대,0.0,0.0,0.0,44,Test,42
+softmax_frozen,물티슈,0.0,0.0,0.0,101,Test,42
+softmax_frozen,미니상자,0.0,0.0,0.0,17,Test,42
+softmax_frozen,미니수첩,0.14166666666666666,0.4533333333333333,0.21587301587301588,75,Test,42
+softmax_frozen,바나나칩,0.0,0.0,0.0,28,Test,42
+softmax_frozen,바람막이,0.006802721088435374,0.03571428571428571,0.011428571428571429,84,Test,42
+softmax_frozen,바퀴,0.012736773350751143,0.43820224719101125,0.024754046334496984,89,Test,42
+softmax_frozen,박스테이프커터기,0.0,0.0,0.0,51,Test,42
+softmax_frozen,반려견물통,0.0,0.0,0.0,22,Test,42
+softmax_frozen,반려동물껌,0.0,0.0,0.0,51,Test,42
+softmax_frozen,발레슈즈,0.0,0.0,0.0,4,Test,42
+softmax_frozen,발레타이즈,0.0,0.0,0.0,43,Test,42
+softmax_frozen,발팩,0.0,0.0,0.0,16,Test,42
+softmax_frozen,버스,0.0,0.0,0.0,2,Test,42
+softmax_frozen,벨트,0.0,0.0,0.0,68,Test,42
+softmax_frozen,변기클리너,0.0,0.0,0.0,70,Test,42
+softmax_frozen,보온병,0.009174311926605505,0.07058823529411765,0.016238159675236806,85,Test,42
+softmax_frozen,보조배터리,0.0,0.0,0.0,30,Test,42
+softmax_frozen,보풀제거기,0.0,0.0,0.0,47,Test,42
+softmax_frozen,볼파우치,0.0,0.0,0.0,6,Test,42
+softmax_frozen,부채,0.0,0.0,0.0,98,Test,42
+softmax_frozen,분유,0.0,0.0,0.0,42,Test,42
+softmax_frozen,불멍가루,0.0,0.0,0.0,63,Test,42
+softmax_frozen,블록,0.0,0.0,0.0,60,Test,42
+softmax_frozen,비누,0.0,0.0,0.0,54,Test,42
+softmax_frozen,비누대,0.0,0.0,0.0,21,Test,42
+softmax_frozen,비누홀더,0.16666666666666666,0.0196078431372549,0.03508771929824561,51,Test,42
+softmax_frozen,빨대,0.0,0.0,0.0,0,Test,42
+softmax_frozen,사각큐브,0.0,0.0,0.0,79,Test,42
+softmax_frozen,사과,0.0,0.0,0.0,54,Test,42
+softmax_frozen,사료,0.0,0.0,0.0,87,Test,42
+softmax_frozen,살충제,0.0,0.0,0.0,56,Test,42
+softmax_frozen,상처밴드,0.0,0.0,0.0,65,Test,42
+softmax_frozen,상하의세트(하계),0.0,0.0,0.0,58,Test,42
+softmax_frozen,색종이셋트,0.0,0.0,0.0,1,Test,42
+softmax_frozen,생리대,0.0,0.0,0.0,49,Test,42
+softmax_frozen,샤워기,0.0,0.0,0.0,85,Test,42
+softmax_frozen,샤워타올,0.0,0.0,0.0,44,Test,42
+softmax_frozen,샴푸리필,0.0,0.0,0.0,0,Test,42
+softmax_frozen,선스틱,0.0,0.0,0.0,53,Test,42
+softmax_frozen,세차용품(병)컴파운드,0.0,0.0,0.0,31,Test,42
+softmax_frozen,소고기,0.0,0.0,0.0,75,Test,42
+softmax_frozen,소시지,0.0,0.0,0.0,89,Test,42
+softmax_frozen,소형파우치,0.0,0.0,0.0,42,Test,42
+softmax_frozen,속바지,0.0,0.0,0.0,47,Test,42
+softmax_frozen,손목아대,0.0,0.0,0.0,39,Test,42
+softmax_frozen,손소독제,0.0,0.0,0.0,3,Test,42
+softmax_frozen,수모,0.0,0.0,0.0,28,Test,42
+softmax_frozen,수분크림,0.0,0.0,0.0,46,Test,42
+softmax_frozen,수세미,0.0,0.0,0.0,32,Test,42
+softmax_frozen,수영가방,0.0,0.0,0.0,32,Test,42
+softmax_frozen,수영복(래쉬가드),0.0,0.0,0.0,30,Test,42
+softmax_frozen,수평자,0.0,0.0,0.0,49,Test,42
+softmax_frozen,순간접착제,0.020637898686679174,0.12359550561797752,0.03536977491961415,89,Test,42
+softmax_frozen,쉐이크통,0.0,0.0,0.0,40,Test,42
+softmax_frozen,스마트밴드,0.0,0.0,0.0,79,Test,42
+softmax_frozen,스위치,0.0,0.0,0.0,32,Test,42
+softmax_frozen,스티커,0.0,0.0,0.0,37,Test,42
+softmax_frozen,스포츠마스크,0.011940298507462687,0.03225806451612903,0.017429193899782137,124,Test,42
+softmax_frozen,스폰지도어가드,0.0,0.0,0.0,46,Test,42
+softmax_frozen,스프,0.0,0.0,0.0,82,Test,42
+softmax_frozen,습기제거제,0.011320754716981131,0.033707865168539325,0.01694915254237288,89,Test,42
+softmax_frozen,시계,0.0,0.0,0.0,25,Test,42
+softmax_frozen,시계수납함,0.0,0.0,0.0,57,Test,42
+softmax_frozen,썬크림,0.0,0.0,0.0,36,Test,42
+softmax_frozen,아동용청바지,0.0,0.0,0.0,44,Test,42
+softmax_frozen,아이크림,0.0,0.0,0.0,10,Test,42
+softmax_frozen,안경닦이,0.023255813953488372,0.0989010989010989,0.03765690376569038,91,Test,42
+softmax_frozen,안경케이스,0.0,0.0,0.0,26,Test,42
+softmax_frozen,안대,0.0,0.0,0.0,51,Test,42
+softmax_frozen,앞치마,0.0,0.0,0.0,82,Test,42
+softmax_frozen,양갱,0.0,0.0,0.0,90,Test,42
+softmax_frozen,양말,0.0,0.0,0.0,65,Test,42
+softmax_frozen,양면테이프,0.0,0.0,0.0,64,Test,42
+softmax_frozen,양치컵,0.037037037037037035,0.01282051282051282,0.01904761904761905,78,Test,42
+softmax_frozen,에코백,0.0,0.0,0.0,56,Test,42
+softmax_frozen,여행용티슈,0.0,0.0,0.0,94,Test,42
+softmax_frozen,여행용파우치,0.0,0.0,0.0,54,Test,42
+softmax_frozen,연필,0.0,0.0,0.0,35,Test,42
+softmax_frozen,연필깎이,0.0,0.0,0.0,51,Test,42
+softmax_frozen,영양제,0.0,0.0,0.0,74,Test,42
+softmax_frozen,오렌지,0.0,0.0,0.0,57,Test,42
+softmax_frozen,온습도계,0.0,0.0,0.0,59,Test,42
+softmax_frozen,우비,0.0,0.0,0.0,89,Test,42
+softmax_frozen,위생모자,0.0,0.0,0.0,55,Test,42
+softmax_frozen,유리흡착기,0.0,0.0,0.0,63,Test,42
+softmax_frozen,유막제거제,0.0,0.0,0.0,82,Test,42
+softmax_frozen,유아용맨투맨,0.0,0.0,0.0,64,Test,42
+softmax_frozen,음반(CD),0.0064516129032258064,0.13333333333333333,0.012307692307692308,45,Test,42
+softmax_frozen,의류압축팩,0.0,0.0,0.0,14,Test,42
+softmax_frozen,이발기,0.0,0.0,0.0,10,Test,42
+softmax_frozen,인주,0.0,0.0,0.0,71,Test,42
+softmax_frozen,인형,0.0,0.0,0.0,31,Test,42
+softmax_frozen,일회용숟가락,0.0,0.0,0.0,38,Test,42
+softmax_frozen,일회용젓가락,0.0,0.0,0.0,64,Test,42
+softmax_frozen,잉크토너,0.0,0.0,0.0,45,Test,42
+softmax_frozen,자른다시마,0.0,0.0,0.0,41,Test,42
+softmax_frozen,잡곡,0.0,0.0,0.0,63,Test,42
+softmax_frozen,장갑,0.0,0.0,0.0,91,Test,42
+softmax_frozen,전기면도기,0.0,0.0,0.0,5,Test,42
+softmax_frozen,접착제,0.0,0.0,0.0,62,Test,42
+softmax_frozen,정강이보호대,0.07692307692307693,0.017543859649122806,0.02857142857142857,57,Test,42
+softmax_frozen,정수기필터,0.0,0.0,0.0,63,Test,42
+softmax_frozen,정전기청소포,0.0,0.0,0.0,29,Test,42
+softmax_frozen,젤리,0.0,0.0,0.0,68,Test,42
+softmax_frozen,조끼,0.0,0.0,0.0,31,Test,42
+softmax_frozen,조리복세트,0.0,0.0,0.0,83,Test,42
+softmax_frozen,종이접시,0.0,0.0,0.0,59,Test,42
+softmax_frozen,줄자,0.0,0.0,0.0,40,Test,42
+softmax_frozen,즉석밥,0.0,0.0,0.0,55,Test,42
+softmax_frozen,지점토,0.0,0.0,0.0,56,Test,42
+softmax_frozen,청결티슈,0.0,0.0,0.0,68,Test,42
+softmax_frozen,청소타월,0.0,0.0,0.0,78,Test,42
+softmax_frozen,체어삭스,0.0,0.0,0.0,44,Test,42
+softmax_frozen,체온계,0.0,0.0,0.0,8,Test,42
+softmax_frozen,초콜릿,0.0,0.0,0.0,30,Test,42
+softmax_frozen,충전기,0.0,0.0,0.0,23,Test,42
+softmax_frozen,충전케이블,0.0,0.0,0.0,66,Test,42
+softmax_frozen,치실,0.0,0.0,0.0,0,Test,42
+softmax_frozen,침낭,0.0,0.0,0.0,24,Test,42
+softmax_frozen,칫솔걸이,0.0,0.0,0.0,21,Test,42
+softmax_frozen,컵라면,0.017241379310344827,0.012048192771084338,0.014184397163120567,83,Test,42
+softmax_frozen,케이블,0.0,0.0,0.0,44,Test,42
+softmax_frozen,클렌징폼,0.0,0.0,0.0,40,Test,42
+softmax_frozen,탁상시계,0.0,0.0,0.0,80,Test,42
+softmax_frozen,테니스공,0.0,0.0,0.0,6,Test,42
+softmax_frozen,테이프디스펜서,0.01904761904761905,0.025974025974025976,0.02197802197802198,77,Test,42
+softmax_frozen,트레이닝팬츠,0.0,0.0,0.0,44,Test,42
+softmax_frozen,티셔츠(하계),0.0,0.0,0.0,36,Test,42
+softmax_frozen,팔걸이패드,0.16666666666666666,0.015625,0.02857142857142857,64,Test,42
+softmax_frozen,팩음료,0.0,0.0,0.0,75,Test,42
+softmax_frozen,포스트잇,0.0,0.0,0.0,53,Test,42
+softmax_frozen,포장봉투,0.011235955056179775,0.05128205128205128,0.018433179723502304,78,Test,42
+softmax_frozen,필통,0.0,0.0,0.0,48,Test,42
+softmax_frozen,하수구트랩,0.0,0.0,0.0,54,Test,42
+softmax_frozen,햄,0.0,0.0,0.0,38,Test,42
+softmax_frozen,햇빛가리개,0.0,0.0,0.0,29,Test,42
+softmax_frozen,허리보호대,0.0,0.0,0.0,64,Test,42
+softmax_frozen,헤어밴드,0.023809523809523808,0.05747126436781609,0.03367003367003367,87,Test,42
+softmax_frozen,헬스장갑,0.0,0.0,0.0,52,Test,42
+softmax_frozen,화장솜,0.018518518518518517,0.012987012987012988,0.015267175572519083,77,Test,42
+softmax_frozen,화장실탈취제,0.0,0.0,0.0,44,Test,42
+softmax_frozen,화장품,0.0,0.0,0.0,5,Test,42
+softmax_frozen,휴대용수첩,0.0,0.0,0.0,4,Test,42
+softmax_frozen,휴대용에어펌프,0.007075471698113208,0.027522935779816515,0.01125703564727955,109,Test,42
+softmax_frozen,휴대폰거치대,0.0,0.0,0.0,62,Test,42
+softmax_frozen,휴지케이스,0.0,0.0,0.0,6,Test,42
+softmax_frozen,힙색,0.0,0.0,0.0,10,Test,42
+mlp_polynomial,가디건(겨울용),0.0,0.0,0.0,83,Test,42
+mlp_polynomial,가디건(하계용),0.0,0.0,0.0,66,Test,42
+mlp_polynomial,간식(캔),0.0,0.0,0.0,52,Test,42
+mlp_polynomial,감시카메라,0.0,0.0,0.0,56,Test,42
+mlp_polynomial,강아지공룡알장난감,0.09375,0.04054054054054054,0.05660377358490566,74,Test,42
+mlp_polynomial,건전지,0.0,0.0,0.0,65,Test,42
+mlp_polynomial,건티슈,0.0,0.0,0.0,1,Test,42
+mlp_polynomial,견과류,0.0,0.0,0.0,8,Test,42
+mlp_polynomial,계란,0.029723991507430998,0.1206896551724138,0.04770017035775128,116,Test,42
+mlp_polynomial,고구마말랭이,0.0,0.0,0.0,89,Test,42
+mlp_polynomial,고무장갑,0.08,0.038461538461538464,0.05194805194805195,52,Test,42
+mlp_polynomial,고양이간식,0.0,0.0,0.0,88,Test,42
+mlp_polynomial,고추장,0.027777777777777776,0.047058823529411764,0.034934497816593885,85,Test,42
+mlp_polynomial,고춧가루,0.0,0.0,0.0,44,Test,42
+mlp_polynomial,골프장갑,0.0,0.0,0.0,82,Test,42
+mlp_polynomial,과자(봉지),0.020202020202020204,0.345679012345679,0.038173142467621,81,Test,42
+mlp_polynomial,과자(상자),0.0,0.0,0.0,2,Test,42
+mlp_polynomial,근력세라밴드,0.0,0.0,0.0,50,Test,42
+mlp_polynomial,글루건,0.0,0.0,0.0,47,Test,42
+mlp_polynomial,기저귀,0.0,0.0,0.0,49,Test,42
+mlp_polynomial,김,0.0,0.0,0.0,75,Test,42
+mlp_polynomial,김치,0.08391608391608392,0.2033898305084746,0.1188118811881188,59,Test,42
+mlp_polynomial,누전차단기,0.0,0.0,0.0,34,Test,42
+mlp_polynomial,눈꽃빗,0.016736401673640166,0.05970149253731343,0.026143790849673203,67,Test,42
+mlp_polynomial,다용도청소도구,0.07692307692307693,0.045454545454545456,0.05714285714285714,44,Test,42
+mlp_polynomial,다이어트보조제,0.0,0.0,0.0,14,Test,42
+mlp_polynomial,닭가슴살,0.0,0.0,0.0,43,Test,42
+mlp_polynomial,데스크탑스위치,0.0,0.0,0.0,48,Test,42
+mlp_polynomial,데스크탑청소기,0.0,0.0,0.0,54,Test,42
+mlp_polynomial,도서,0.07692307692307693,0.06818181818181818,0.07228915662650602,44,Test,42
+mlp_polynomial,도시락통,0.0,0.0,0.0,1,Test,42
+mlp_polynomial,돗자리,0.0,0.0,0.0,46,Test,42
+mlp_polynomial,뜨개실,0.0,0.0,0.0,0,Test,42
+mlp_polynomial,라면,0.0,0.0,0.0,80,Test,42
+mlp_polynomial,라벨프린터,0.0,0.0,0.0,61,Test,42
+mlp_polynomial,라켓(탁구),0.0,0.0,0.0,20,Test,42
+mlp_polynomial,레깅스스판바지,0.0,0.0,0.0,24,Test,42
+mlp_polynomial,롤업암링,0.03571428571428571,0.047619047619047616,0.04081632653061224,63,Test,42
+mlp_polynomial,마스크,0.11764705882352941,0.047619047619047616,0.06779661016949153,42,Test,42
+mlp_polynomial,마스크팩,0.0,0.0,0.0,71,Test,42
+mlp_polynomial,마우스,0.0,0.0,0.0,51,Test,42
+mlp_polynomial,만두피,0.0,0.0,0.0,45,Test,42
+mlp_polynomial,망원경,0.0,0.0,0.0,74,Test,42
+mlp_polynomial,머리띠,0.0,0.0,0.0,37,Test,42
+mlp_polynomial,머스타드,0.00392156862745098,0.011235955056179775,0.005813953488372093,89,Test,42
+mlp_polynomial,멀티구리스,0.0,0.0,0.0,17,Test,42
+mlp_polynomial,모기향,0.0,0.0,0.0,41,Test,42
+mlp_polynomial,모래삽,0.0,0.0,0.0,73,Test,42
+mlp_polynomial,목욕타올,0.058823529411764705,0.02,0.029850746268656716,50,Test,42
+mlp_polynomial,무릎보호대,0.0,0.0,0.0,44,Test,42
+mlp_polynomial,물티슈,0.017543859649122806,0.09900990099009901,0.029806259314456036,101,Test,42
+mlp_polynomial,미니상자,0.0,0.0,0.0,17,Test,42
+mlp_polynomial,미니수첩,0.2,0.02666666666666667,0.047058823529411764,75,Test,42
+mlp_polynomial,바나나칩,0.0,0.0,0.0,28,Test,42
+mlp_polynomial,바람막이,0.053763440860215055,0.11904761904761904,0.07407407407407407,84,Test,42
+mlp_polynomial,바퀴,0.07142857142857142,0.02247191011235955,0.03418803418803419,89,Test,42
+mlp_polynomial,박스테이프커터기,0.06060606060606061,0.0392156862745098,0.047619047619047616,51,Test,42
+mlp_polynomial,반려견물통,0.0,0.0,0.0,22,Test,42
+mlp_polynomial,반려동물껌,0.0,0.0,0.0,51,Test,42
+mlp_polynomial,발레슈즈,0.0,0.0,0.0,4,Test,42
+mlp_polynomial,발레타이즈,0.0,0.0,0.0,43,Test,42
+mlp_polynomial,발팩,0.0,0.0,0.0,16,Test,42
+mlp_polynomial,버스,0.0,0.0,0.0,2,Test,42
+mlp_polynomial,벨트,0.0,0.0,0.0,68,Test,42
+mlp_polynomial,변기클리너,0.0,0.0,0.0,70,Test,42
+mlp_polynomial,보온병,0.020833333333333332,0.023529411764705882,0.022099447513812154,85,Test,42
+mlp_polynomial,보조배터리,0.0,0.0,0.0,30,Test,42
+mlp_polynomial,보풀제거기,0.0,0.0,0.0,47,Test,42
+mlp_polynomial,볼파우치,0.0,0.0,0.0,6,Test,42
+mlp_polynomial,부채,0.0,0.0,0.0,98,Test,42
+mlp_polynomial,분유,0.0,0.0,0.0,42,Test,42
+mlp_polynomial,불멍가루,0.3333333333333333,0.015873015873015872,0.030303030303030304,63,Test,42
+mlp_polynomial,블록,0.0,0.0,0.0,60,Test,42
+mlp_polynomial,비누,0.0,0.0,0.0,54,Test,42
+mlp_polynomial,비누대,0.0,0.0,0.0,21,Test,42
+mlp_polynomial,비누홀더,0.15625,0.09803921568627451,0.12048192771084337,51,Test,42
+mlp_polynomial,빨대,0.0,0.0,0.0,0,Test,42
+mlp_polynomial,사각큐브,0.0,0.0,0.0,79,Test,42
+mlp_polynomial,사과,0.0,0.0,0.0,54,Test,42
+mlp_polynomial,사료,0.0,0.0,0.0,87,Test,42
+mlp_polynomial,살충제,0.25,0.017857142857142856,0.03333333333333333,56,Test,42
+mlp_polynomial,상처밴드,0.16666666666666666,0.015384615384615385,0.028169014084507043,65,Test,42
+mlp_polynomial,상하의세트(하계),0.13793103448275862,0.06896551724137931,0.09195402298850575,58,Test,42
+mlp_polynomial,색종이셋트,0.0,0.0,0.0,1,Test,42
+mlp_polynomial,생리대,0.0,0.0,0.0,49,Test,42
+mlp_polynomial,샤워기,0.04929577464788732,0.08235294117647059,0.06167400881057269,85,Test,42
+mlp_polynomial,샤워타올,0.0,0.0,0.0,44,Test,42
+mlp_polynomial,샴푸리필,0.0,0.0,0.0,0,Test,42
+mlp_polynomial,선스틱,0.0,0.0,0.0,53,Test,42
+mlp_polynomial,세차용품(병)컴파운드,0.0,0.0,0.0,31,Test,42
+mlp_polynomial,소고기,0.0,0.0,0.0,75,Test,42
+mlp_polynomial,소시지,0.0,0.0,0.0,89,Test,42
+mlp_polynomial,소형파우치,0.0,0.0,0.0,42,Test,42
+mlp_polynomial,속바지,0.0,0.0,0.0,47,Test,42
+mlp_polynomial,손목아대,0.0,0.0,0.0,39,Test,42
+mlp_polynomial,손소독제,0.0,0.0,0.0,3,Test,42
+mlp_polynomial,수모,0.0,0.0,0.0,28,Test,42
+mlp_polynomial,수분크림,0.0,0.0,0.0,46,Test,42
+mlp_polynomial,수세미,0.0,0.0,0.0,32,Test,42
+mlp_polynomial,수영가방,0.2727272727272727,0.09375,0.13953488372093023,32,Test,42
+mlp_polynomial,수영복(래쉬가드),0.0,0.0,0.0,30,Test,42
+mlp_polynomial,수평자,0.0,0.0,0.0,49,Test,42
+mlp_polynomial,순간접착제,0.035483870967741936,0.12359550561797752,0.05513784461152882,89,Test,42
+mlp_polynomial,쉐이크통,0.0,0.0,0.0,40,Test,42
+mlp_polynomial,스마트밴드,0.075,0.26582278481012656,0.116991643454039,79,Test,42
+mlp_polynomial,스위치,0.0,0.0,0.0,32,Test,42
+mlp_polynomial,스티커,0.0,0.0,0.0,37,Test,42
+mlp_polynomial,스포츠마스크,0.0,0.0,0.0,124,Test,42
+mlp_polynomial,스폰지도어가드,0.0,0.0,0.0,46,Test,42
+mlp_polynomial,스프,0.015625,0.14634146341463414,0.02823529411764706,82,Test,42
+mlp_polynomial,습기제거제,0.02074688796680498,0.056179775280898875,0.030303030303030304,89,Test,42
+mlp_polynomial,시계,0.5,0.04,0.07407407407407407,25,Test,42
+mlp_polynomial,시계수납함,0.043478260869565216,0.03508771929824561,0.038834951456310676,57,Test,42
+mlp_polynomial,썬크림,0.0,0.0,0.0,36,Test,42
+mlp_polynomial,아동용청바지,0.0,0.0,0.0,44,Test,42
+mlp_polynomial,아이크림,0.0,0.0,0.0,10,Test,42
+mlp_polynomial,안경닦이,0.05363984674329502,0.15384615384615385,0.07954545454545454,91,Test,42
+mlp_polynomial,안경케이스,0.0,0.0,0.0,26,Test,42
+mlp_polynomial,안대,0.0,0.0,0.0,51,Test,42
+mlp_polynomial,앞치마,0.0,0.0,0.0,82,Test,42
+mlp_polynomial,양갱,0.01680672268907563,0.022222222222222223,0.019138755980861243,90,Test,42
+mlp_polynomial,양말,0.0,0.0,0.0,65,Test,42
+mlp_polynomial,양면테이프,0.0,0.0,0.0,64,Test,42
+mlp_polynomial,양치컵,0.1111111111111111,0.02564102564102564,0.041666666666666664,78,Test,42
+mlp_polynomial,에코백,0.0,0.0,0.0,56,Test,42
+mlp_polynomial,여행용티슈,0.014084507042253521,0.010638297872340425,0.012121212121212121,94,Test,42
+mlp_polynomial,여행용파우치,0.0196078431372549,0.018518518518518517,0.01904761904761905,54,Test,42
+mlp_polynomial,연필,0.0,0.0,0.0,35,Test,42
+mlp_polynomial,연필깎이,0.0,0.0,0.0,51,Test,42
+mlp_polynomial,영양제,0.0,0.0,0.0,74,Test,42
+mlp_polynomial,오렌지,0.03508771929824561,0.03508771929824561,0.03508771929824561,57,Test,42
+mlp_polynomial,온습도계,0.0,0.0,0.0,59,Test,42
+mlp_polynomial,우비,0.014814814814814815,0.02247191011235955,0.017857142857142856,89,Test,42
+mlp_polynomial,위생모자,0.05,0.01818181818181818,0.02666666666666667,55,Test,42
+mlp_polynomial,유리흡착기,0.0,0.0,0.0,63,Test,42
+mlp_polynomial,유막제거제,0.014084507042253521,0.012195121951219513,0.013071895424836602,82,Test,42
+mlp_polynomial,유아용맨투맨,0.02040816326530612,0.015625,0.017699115044247787,64,Test,42
+mlp_polynomial,음반(CD),0.024242424242424242,0.08888888888888889,0.0380952380952381,45,Test,42
+mlp_polynomial,의류압축팩,0.0,0.0,0.0,14,Test,42
+mlp_polynomial,이발기,0.0,0.0,0.0,10,Test,42
+mlp_polynomial,인주,0.051075268817204304,0.2676056338028169,0.08577878103837472,71,Test,42
+mlp_polynomial,인형,0.14285714285714285,0.06451612903225806,0.08888888888888889,31,Test,42
+mlp_polynomial,일회용숟가락,0.0,0.0,0.0,38,Test,42
+mlp_polynomial,일회용젓가락,0.0,0.0,0.0,64,Test,42
+mlp_polynomial,잉크토너,0.0,0.0,0.0,45,Test,42
+mlp_polynomial,자른다시마,0.0,0.0,0.0,41,Test,42
+mlp_polynomial,잡곡,0.0,0.0,0.0,63,Test,42
+mlp_polynomial,장갑,0.05357142857142857,0.03296703296703297,0.04081632653061224,91,Test,42
+mlp_polynomial,전기면도기,0.0,0.0,0.0,5,Test,42
+mlp_polynomial,접착제,0.00909090909090909,0.016129032258064516,0.011627906976744186,62,Test,42
+mlp_polynomial,정강이보호대,0.1111111111111111,0.07017543859649122,0.08602150537634409,57,Test,42
+mlp_polynomial,정수기필터,0.0,0.0,0.0,63,Test,42
+mlp_polynomial,정전기청소포,0.0,0.0,0.0,29,Test,42
+mlp_polynomial,젤리,0.06382978723404255,0.04411764705882353,0.05217391304347826,68,Test,42
+mlp_polynomial,조끼,0.0,0.0,0.0,31,Test,42
+mlp_polynomial,조리복세트,0.07317073170731707,0.03614457831325301,0.04838709677419355,83,Test,42
+mlp_polynomial,종이접시,0.0,0.0,0.0,59,Test,42
+mlp_polynomial,줄자,0.0,0.0,0.0,40,Test,42
+mlp_polynomial,즉석밥,0.0,0.0,0.0,55,Test,42
+mlp_polynomial,지점토,0.0,0.0,0.0,56,Test,42
+mlp_polynomial,청결티슈,0.0,0.0,0.0,68,Test,42
+mlp_polynomial,청소타월,0.0,0.0,0.0,78,Test,42
+mlp_polynomial,체어삭스,0.0,0.0,0.0,44,Test,42
+mlp_polynomial,체온계,0.0,0.0,0.0,8,Test,42
+mlp_polynomial,초콜릿,0.0,0.0,0.0,30,Test,42
+mlp_polynomial,충전기,0.0,0.0,0.0,23,Test,42
+mlp_polynomial,충전케이블,0.0,0.0,0.0,66,Test,42
+mlp_polynomial,치실,0.0,0.0,0.0,0,Test,42
+mlp_polynomial,침낭,0.0,0.0,0.0,24,Test,42
+mlp_polynomial,칫솔걸이,0.0,0.0,0.0,21,Test,42
+mlp_polynomial,컵라면,0.010526315789473684,0.012048192771084338,0.011235955056179775,83,Test,42
+mlp_polynomial,케이블,0.0,0.0,0.0,44,Test,42
+mlp_polynomial,클렌징폼,0.0,0.0,0.0,40,Test,42
+mlp_polynomial,탁상시계,0.0,0.0,0.0,80,Test,42
+mlp_polynomial,테니스공,0.0,0.0,0.0,6,Test,42
+mlp_polynomial,테이프디스펜서,0.07692307692307693,0.012987012987012988,0.022222222222222223,77,Test,42
+mlp_polynomial,트레이닝팬츠,0.125,0.06818181818181818,0.08823529411764706,44,Test,42
+mlp_polynomial,티셔츠(하계),0.0,0.0,0.0,36,Test,42
+mlp_polynomial,팔걸이패드,0.0,0.0,0.0,64,Test,42
+mlp_polynomial,팩음료,0.0,0.0,0.0,75,Test,42
+mlp_polynomial,포스트잇,0.0,0.0,0.0,53,Test,42
+mlp_polynomial,포장봉투,0.03773584905660377,0.1282051282051282,0.05830903790087463,78,Test,42
+mlp_polynomial,필통,0.0,0.0,0.0,48,Test,42
+mlp_polynomial,하수구트랩,0.0,0.0,0.0,54,Test,42
+mlp_polynomial,햄,0.0,0.0,0.0,38,Test,42
+mlp_polynomial,햇빛가리개,0.0,0.0,0.0,29,Test,42
+mlp_polynomial,허리보호대,0.0,0.0,0.0,64,Test,42
+mlp_polynomial,헤어밴드,0.036290322580645164,0.10344827586206896,0.05373134328358209,87,Test,42
+mlp_polynomial,헬스장갑,0.0,0.0,0.0,52,Test,42
+mlp_polynomial,화장솜,0.029411764705882353,0.012987012987012988,0.018018018018018018,77,Test,42
+mlp_polynomial,화장실탈취제,0.07692307692307693,0.022727272727272728,0.03508771929824561,44,Test,42
+mlp_polynomial,화장품,0.0,0.0,0.0,5,Test,42
+mlp_polynomial,휴대용수첩,0.0,0.0,0.0,4,Test,42
+mlp_polynomial,휴대용에어펌프,0.02822085889570552,0.21100917431192662,0.049783549783549784,109,Test,42
+mlp_polynomial,휴대폰거치대,0.01694915254237288,0.0967741935483871,0.028846153846153848,62,Test,42
+mlp_polynomial,휴지케이스,0.0,0.0,0.0,6,Test,42
+mlp_polynomial,힙색,0.0,0.0,0.0,10,Test,42
+mlp_polynomial,가디건(겨울용),0.0,0.0,0.0,83,Test,43
+mlp_polynomial,가디건(하계용),0.02403846153846154,0.07575757575757576,0.0364963503649635,66,Test,43
+mlp_polynomial,간식(캔),0.0,0.0,0.0,52,Test,43
+mlp_polynomial,감시카메라,0.0,0.0,0.0,56,Test,43
+mlp_polynomial,강아지공룡알장난감,0.0763888888888889,0.2972972972972973,0.12154696132596685,74,Test,43
+mlp_polynomial,건전지,0.016666666666666666,0.015384615384615385,0.016,65,Test,43
+mlp_polynomial,건티슈,0.0,0.0,0.0,1,Test,43
+mlp_polynomial,견과류,0.0,0.0,0.0,8,Test,43
+mlp_polynomial,계란,0.0,0.0,0.0,116,Test,43
+mlp_polynomial,고구마말랭이,0.0,0.0,0.0,89,Test,43
+mlp_polynomial,고무장갑,0.08333333333333333,0.019230769230769232,0.03125,52,Test,43
+mlp_polynomial,고양이간식,0.0,0.0,0.0,88,Test,43
+mlp_polynomial,고추장,0.03125,0.047058823529411764,0.03755868544600939,85,Test,43
+mlp_polynomial,고춧가루,0.0,0.0,0.0,44,Test,43
+mlp_polynomial,골프장갑,0.0,0.0,0.0,82,Test,43
+mlp_polynomial,과자(봉지),0.0,0.0,0.0,81,Test,43
+mlp_polynomial,과자(상자),0.0,0.0,0.0,2,Test,43
+mlp_polynomial,근력세라밴드,0.0,0.0,0.0,50,Test,43
+mlp_polynomial,글루건,0.03225806451612903,0.02127659574468085,0.02564102564102564,47,Test,43
+mlp_polynomial,기저귀,0.0,0.0,0.0,49,Test,43
+mlp_polynomial,김,0.0196078431372549,0.013333333333333334,0.015873015873015872,75,Test,43
+mlp_polynomial,김치,0.09836065573770492,0.2033898305084746,0.13259668508287292,59,Test,43
+mlp_polynomial,누전차단기,0.0,0.0,0.0,34,Test,43
+mlp_polynomial,눈꽃빗,0.00641025641025641,0.014925373134328358,0.008968609865470852,67,Test,43
+mlp_polynomial,다용도청소도구,0.03260869565217391,0.06818181818181818,0.04411764705882353,44,Test,43
+mlp_polynomial,다이어트보조제,0.0,0.0,0.0,14,Test,43
+mlp_polynomial,닭가슴살,0.0,0.0,0.0,43,Test,43
+mlp_polynomial,데스크탑스위치,0.0,0.0,0.0,48,Test,43
+mlp_polynomial,데스크탑청소기,0.0,0.0,0.0,54,Test,43
+mlp_polynomial,도서,0.0,0.0,0.0,44,Test,43
+mlp_polynomial,도시락통,0.0,0.0,0.0,1,Test,43
+mlp_polynomial,돗자리,0.0,0.0,0.0,46,Test,43
+mlp_polynomial,뜨개실,0.0,0.0,0.0,0,Test,43
+mlp_polynomial,라면,0.03225806451612903,0.0125,0.018018018018018018,80,Test,43
+mlp_polynomial,라벨프린터,0.05333333333333334,0.06557377049180328,0.058823529411764705,61,Test,43
+mlp_polynomial,라켓(탁구),0.0,0.0,0.0,20,Test,43
+mlp_polynomial,레깅스스판바지,0.0,0.0,0.0,24,Test,43
+mlp_polynomial,롤업암링,0.08823529411764706,0.047619047619047616,0.061855670103092786,63,Test,43
+mlp_polynomial,마스크,0.0,0.0,0.0,42,Test,43
+mlp_polynomial,마스크팩,0.0,0.0,0.0,71,Test,43
+mlp_polynomial,마우스,0.0,0.0,0.0,51,Test,43
+mlp_polynomial,만두피,0.0,0.0,0.0,45,Test,43
+mlp_polynomial,망원경,0.0125,0.05405405405405406,0.02030456852791878,74,Test,43
+mlp_polynomial,머리띠,0.0,0.0,0.0,37,Test,43
+mlp_polynomial,머스타드,0.0,0.0,0.0,89,Test,43
+mlp_polynomial,멀티구리스,0.0,0.0,0.0,17,Test,43
+mlp_polynomial,모기향,0.0,0.0,0.0,41,Test,43
+mlp_polynomial,모래삽,0.0,0.0,0.0,73,Test,43
+mlp_polynomial,목욕타올,0.0,0.0,0.0,50,Test,43
+mlp_polynomial,무릎보호대,0.010752688172043012,0.022727272727272728,0.014598540145985401,44,Test,43
+mlp_polynomial,물티슈,0.038910505836575876,0.09900990099009901,0.055865921787709494,101,Test,43
+mlp_polynomial,미니상자,0.0,0.0,0.0,17,Test,43
+mlp_polynomial,미니수첩,0.0,0.0,0.0,75,Test,43
+mlp_polynomial,바나나칩,0.0,0.0,0.0,28,Test,43
+mlp_polynomial,바람막이,0.050980392156862744,0.15476190476190477,0.07669616519174041,84,Test,43
+mlp_polynomial,바퀴,0.01812004530011325,0.1797752808988764,0.03292181069958848,89,Test,43
+mlp_polynomial,박스테이프커터기,0.0,0.0,0.0,51,Test,43
+mlp_polynomial,반려견물통,0.0,0.0,0.0,22,Test,43
+mlp_polynomial,반려동물껌,0.0,0.0,0.0,51,Test,43
+mlp_polynomial,발레슈즈,0.0,0.0,0.0,4,Test,43
+mlp_polynomial,발레타이즈,0.04,0.046511627906976744,0.043010752688172046,43,Test,43
+mlp_polynomial,발팩,0.0,0.0,0.0,16,Test,43
+mlp_polynomial,버스,0.0,0.0,0.0,2,Test,43
+mlp_polynomial,벨트,0.0,0.0,0.0,68,Test,43
+mlp_polynomial,변기클리너,0.0,0.0,0.0,70,Test,43
+mlp_polynomial,보온병,0.04225352112676056,0.03529411764705882,0.038461538461538464,85,Test,43
+mlp_polynomial,보조배터리,0.0,0.0,0.0,30,Test,43
+mlp_polynomial,보풀제거기,0.0,0.0,0.0,47,Test,43
+mlp_polynomial,볼파우치,0.0,0.0,0.0,6,Test,43
+mlp_polynomial,부채,0.029850746268656716,0.02040816326530612,0.024242424242424242,98,Test,43
+mlp_polynomial,분유,0.0,0.0,0.0,42,Test,43
+mlp_polynomial,불멍가루,0.0,0.0,0.0,63,Test,43
+mlp_polynomial,블록,0.0,0.0,0.0,60,Test,43
+mlp_polynomial,비누,0.017857142857142856,0.018518518518518517,0.01818181818181818,54,Test,43
+mlp_polynomial,비누대,0.0,0.0,0.0,21,Test,43
+mlp_polynomial,비누홀더,0.047619047619047616,0.0196078431372549,0.027777777777777776,51,Test,43
+mlp_polynomial,빨대,0.0,0.0,0.0,0,Test,43
+mlp_polynomial,사각큐브,0.0,0.0,0.0,79,Test,43
+mlp_polynomial,사과,0.0,0.0,0.0,54,Test,43
+mlp_polynomial,사료,0.043478260869565216,0.022988505747126436,0.03007518796992481,87,Test,43
+mlp_polynomial,살충제,0.05,0.017857142857142856,0.02631578947368421,56,Test,43
+mlp_polynomial,상처밴드,0.0,0.0,0.0,65,Test,43
+mlp_polynomial,상하의세트(하계),0.02857142857142857,0.017241379310344827,0.021505376344086023,58,Test,43
+mlp_polynomial,색종이셋트,0.0,0.0,0.0,1,Test,43
+mlp_polynomial,생리대,0.0,0.0,0.0,49,Test,43
+mlp_polynomial,샤워기,0.034482758620689655,0.011764705882352941,0.017543859649122806,85,Test,43
+mlp_polynomial,샤워타올,0.0,0.0,0.0,44,Test,43
+mlp_polynomial,샴푸리필,0.0,0.0,0.0,0,Test,43
+mlp_polynomial,선스틱,0.0,0.0,0.0,53,Test,43
+mlp_polynomial,세차용품(병)컴파운드,0.0,0.0,0.0,31,Test,43
+mlp_polynomial,소고기,0.0,0.0,0.0,75,Test,43
+mlp_polynomial,소시지,0.0,0.0,0.0,89,Test,43
+mlp_polynomial,소형파우치,0.0,0.0,0.0,42,Test,43
+mlp_polynomial,속바지,0.0,0.0,0.0,47,Test,43
+mlp_polynomial,손목아대,0.0,0.0,0.0,39,Test,43
+mlp_polynomial,손소독제,0.0,0.0,0.0,3,Test,43
+mlp_polynomial,수모,0.0,0.0,0.0,28,Test,43
+mlp_polynomial,수분크림,0.0,0.0,0.0,46,Test,43
+mlp_polynomial,수세미,0.0,0.0,0.0,32,Test,43
+mlp_polynomial,수영가방,0.0,0.0,0.0,32,Test,43
+mlp_polynomial,수영복(래쉬가드),0.0,0.0,0.0,30,Test,43
+mlp_polynomial,수평자,0.0,0.0,0.0,49,Test,43
+mlp_polynomial,순간접착제,0.012276785714285714,0.12359550561797752,0.02233502538071066,89,Test,43
+mlp_polynomial,쉐이크통,0.0,0.0,0.0,40,Test,43
+mlp_polynomial,스마트밴드,0.0,0.0,0.0,79,Test,43
+mlp_polynomial,스위치,0.0,0.0,0.0,32,Test,43
+mlp_polynomial,스티커,0.0,0.0,0.0,37,Test,43
+mlp_polynomial,스포츠마스크,0.017543859649122806,0.016129032258064516,0.01680672268907563,124,Test,43
+mlp_polynomial,스폰지도어가드,0.0,0.0,0.0,46,Test,43
+mlp_polynomial,스프,0.013888888888888888,0.012195121951219513,0.012987012987012988,82,Test,43
+mlp_polynomial,습기제거제,0.019867549668874173,0.23595505617977527,0.03664921465968586,89,Test,43
+mlp_polynomial,시계,0.16666666666666666,0.04,0.06451612903225806,25,Test,43
+mlp_polynomial,시계수납함,0.0,0.0,0.0,57,Test,43
+mlp_polynomial,썬크림,0.0,0.0,0.0,36,Test,43
+mlp_polynomial,아동용청바지,0.0,0.0,0.0,44,Test,43
+mlp_polynomial,아이크림,0.0,0.0,0.0,10,Test,43
+mlp_polynomial,안경닦이,0.049429657794676805,0.14285714285714285,0.07344632768361582,91,Test,43
+mlp_polynomial,안경케이스,0.0,0.0,0.0,26,Test,43
+mlp_polynomial,안대,0.009876543209876543,0.0784313725490196,0.017543859649122806,51,Test,43
+mlp_polynomial,앞치마,0.0,0.0,0.0,82,Test,43
+mlp_polynomial,양갱,0.02127659574468085,0.022222222222222223,0.021739130434782608,90,Test,43
+mlp_polynomial,양말,0.0,0.0,0.0,65,Test,43
+mlp_polynomial,양면테이프,0.0,0.0,0.0,64,Test,43
+mlp_polynomial,양치컵,0.0,0.0,0.0,78,Test,43
+mlp_polynomial,에코백,0.0,0.0,0.0,56,Test,43
+mlp_polynomial,여행용티슈,0.03048780487804878,0.05319148936170213,0.03875968992248062,94,Test,43
+mlp_polynomial,여행용파우치,0.0,0.0,0.0,54,Test,43
+mlp_polynomial,연필,0.0,0.0,0.0,35,Test,43
+mlp_polynomial,연필깎이,0.0,0.0,0.0,51,Test,43
+mlp_polynomial,영양제,0.0,0.0,0.0,74,Test,43
+mlp_polynomial,오렌지,0.022727272727272728,0.017543859649122806,0.019801980198019802,57,Test,43
+mlp_polynomial,온습도계,0.041666666666666664,0.01694915254237288,0.024096385542168676,59,Test,43
+mlp_polynomial,우비,0.013392857142857142,0.033707865168539325,0.019169329073482427,89,Test,43
+mlp_polynomial,위생모자,0.0967741935483871,0.05454545454545454,0.06976744186046512,55,Test,43
+mlp_polynomial,유리흡착기,0.0,0.0,0.0,63,Test,43
+mlp_polynomial,유막제거제,0.013333333333333334,0.012195121951219513,0.012738853503184714,82,Test,43
+mlp_polynomial,유아용맨투맨,0.03333333333333333,0.015625,0.02127659574468085,64,Test,43
+mlp_polynomial,음반(CD),0.037800687285223365,0.24444444444444444,0.06547619047619048,45,Test,43
+mlp_polynomial,의류압축팩,0.0,0.0,0.0,14,Test,43
+mlp_polynomial,이발기,0.0,0.0,0.0,10,Test,43
+mlp_polynomial,인주,0.06666666666666667,0.23943661971830985,0.10429447852760736,71,Test,43
+mlp_polynomial,인형,0.0,0.0,0.0,31,Test,43
+mlp_polynomial,일회용숟가락,0.0,0.0,0.0,38,Test,43
+mlp_polynomial,일회용젓가락,0.0,0.0,0.0,64,Test,43
+mlp_polynomial,잉크토너,0.0,0.0,0.0,45,Test,43
+mlp_polynomial,자른다시마,0.0,0.0,0.0,41,Test,43
+mlp_polynomial,잡곡,0.0,0.0,0.0,63,Test,43
+mlp_polynomial,장갑,0.07407407407407407,0.02197802197802198,0.03389830508474576,91,Test,43
+mlp_polynomial,전기면도기,0.0,0.0,0.0,5,Test,43
+mlp_polynomial,접착제,0.0,0.0,0.0,62,Test,43
+mlp_polynomial,정강이보호대,0.10204081632653061,0.08771929824561403,0.09433962264150944,57,Test,43
+mlp_polynomial,정수기필터,0.0,0.0,0.0,63,Test,43
+mlp_polynomial,정전기청소포,0.0,0.0,0.0,29,Test,43
+mlp_polynomial,젤리,0.0,0.0,0.0,68,Test,43
+mlp_polynomial,조끼,0.0,0.0,0.0,31,Test,43
+mlp_polynomial,조리복세트,0.041666666666666664,0.03614457831325301,0.03870967741935484,83,Test,43
+mlp_polynomial,종이접시,0.0,0.0,0.0,59,Test,43
+mlp_polynomial,줄자,0.0,0.0,0.0,40,Test,43
+mlp_polynomial,즉석밥,0.041666666666666664,0.01818181818181818,0.02531645569620253,55,Test,43
+mlp_polynomial,지점토,0.0,0.0,0.0,56,Test,43
+mlp_polynomial,청결티슈,0.0,0.0,0.0,68,Test,43
+mlp_polynomial,청소타월,0.0,0.0,0.0,78,Test,43
+mlp_polynomial,체어삭스,0.0,0.0,0.0,44,Test,43
+mlp_polynomial,체온계,0.0,0.0,0.0,8,Test,43
+mlp_polynomial,초콜릿,0.0,0.0,0.0,30,Test,43
+mlp_polynomial,충전기,0.0,0.0,0.0,23,Test,43
+mlp_polynomial,충전케이블,0.09090909090909091,0.045454545454545456,0.06060606060606061,66,Test,43
+mlp_polynomial,치실,0.0,0.0,0.0,0,Test,43
+mlp_polynomial,침낭,0.0392156862745098,0.08333333333333333,0.05333333333333334,24,Test,43
+mlp_polynomial,칫솔걸이,0.0,0.0,0.0,21,Test,43
+mlp_polynomial,컵라면,0.039603960396039604,0.04819277108433735,0.043478260869565216,83,Test,43
+mlp_polynomial,케이블,0.0,0.0,0.0,44,Test,43
+mlp_polynomial,클렌징폼,0.0,0.0,0.0,40,Test,43
+mlp_polynomial,탁상시계,0.0,0.0,0.0,80,Test,43
+mlp_polynomial,테니스공,0.0,0.0,0.0,6,Test,43
+mlp_polynomial,테이프디스펜서,0.010869565217391304,0.012987012987012988,0.011834319526627219,77,Test,43
+mlp_polynomial,트레이닝팬츠,0.1,0.045454545454545456,0.0625,44,Test,43
+mlp_polynomial,티셔츠(하계),0.0,0.0,0.0,36,Test,43
+mlp_polynomial,팔걸이패드,0.08333333333333333,0.046875,0.06,64,Test,43
+mlp_polynomial,팩음료,0.015521064301552107,0.09333333333333334,0.026615969581749048,75,Test,43
+mlp_polynomial,포스트잇,0.0,0.0,0.0,53,Test,43
+mlp_polynomial,포장봉투,0.036585365853658534,0.07692307692307693,0.049586776859504134,78,Test,43
+mlp_polynomial,필통,0.0,0.0,0.0,48,Test,43
+mlp_polynomial,하수구트랩,0.0,0.0,0.0,54,Test,43
+mlp_polynomial,햄,0.0,0.0,0.0,38,Test,43
+mlp_polynomial,햇빛가리개,0.0,0.0,0.0,29,Test,43
+mlp_polynomial,허리보호대,0.0,0.0,0.0,64,Test,43
+mlp_polynomial,헤어밴드,0.0400890868596882,0.20689655172413793,0.06716417910447761,87,Test,43
+mlp_polynomial,헬스장갑,0.0,0.0,0.0,52,Test,43
+mlp_polynomial,화장솜,0.07692307692307693,0.012987012987012988,0.022222222222222223,77,Test,43
+mlp_polynomial,화장실탈취제,0.058823529411764705,0.022727272727272728,0.03278688524590164,44,Test,43
+mlp_polynomial,화장품,0.0,0.0,0.0,5,Test,43
+mlp_polynomial,휴대용수첩,0.0,0.0,0.0,4,Test,43
+mlp_polynomial,휴대용에어펌프,0.0,0.0,0.0,109,Test,43
+mlp_polynomial,휴대폰거치대,0.023255813953488372,0.03225806451612903,0.02702702702702703,62,Test,43
+mlp_polynomial,휴지케이스,0.0,0.0,0.0,6,Test,43
+mlp_polynomial,힙색,0.0,0.0,0.0,10,Test,43

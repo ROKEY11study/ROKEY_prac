@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    42,
+    43
+  ],
+  "epochs": 30,
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "nvidia_smi": "NVIDIA GeForce GTX 1660 SUPER, 620.73.04, 6144 MiB, 477 MiB",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "seconds": 151.24283109099997,
+  "test": "exploratory reuse; no selection",
+  "validation_check": "reused from earlier experiments",
+  "joint_unit": "unverified; no angular conversion",
+  "paired_labels": [
+    [
+      "상품 파지",
+      "파지 실패"
+    ],
+    [
+      "상품 이송",
+      "상품 이송 실패"
+    ]
+  ]
+}

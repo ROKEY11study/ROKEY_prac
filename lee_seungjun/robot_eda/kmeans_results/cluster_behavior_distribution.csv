@@ -1,0 +1,205 @@
+﻿features,split,cluster,behavior,frames,within_cluster_share
+standardized_6d,Training fit,0,상품 이송,2655,0.6524944703858442
+standardized_6d,Training fit,0,상품 이송 실패,20,0.004915212582944212
+standardized_6d,Training fit,0,상품 파지,1,0.0002457606291472106
+standardized_6d,Training fit,0,상품 하역,1391,0.34185303514376997
+standardized_6d,Training fit,0,이송 위치로 이동,1,0.0002457606291472106
+standardized_6d,Training fit,0,파지 실패,1,0.0002457606291472106
+standardized_6d,Training fit,1,상품 이송,504,0.03700440528634361
+standardized_6d,Training fit,1,상품 이송 실패,27,0.001982378854625551
+standardized_6d,Training fit,1,상품 파지,10149,0.7451541850220265
+standardized_6d,Training fit,1,상품 하역,2,0.00014684287812041116
+standardized_6d,Training fit,1,이송 위치로 이동,562,0.041262848751835536
+standardized_6d,Training fit,1,파지 실패,2376,0.17444933920704847
+standardized_6d,Training fit,2,상품 이송,1859,0.2141705069124424
+standardized_6d,Training fit,2,상품 이송 실패,111,0.012788018433179723
+standardized_6d,Training fit,2,상품 파지,5098,0.5873271889400922
+standardized_6d,Training fit,2,상품 하역,9,0.0010368663594470047
+standardized_6d,Training fit,2,이송 위치로 이동,377,0.0434331797235023
+standardized_6d,Training fit,2,파지 실패,1226,0.1412442396313364
+standardized_6d,Training fit,3,상품 이송,78,0.004498529326950804
+standardized_6d,Training fit,3,상품 이송 실패,1,5.76734529096257e-05
+standardized_6d,Training fit,3,상품 파지,23,0.001326489416921391
+standardized_6d,Training fit,3,상품 하역,0,0.0
+standardized_6d,Training fit,3,이송 위치로 이동,17236,0.9940596343503085
+standardized_6d,Training fit,3,파지 실패,1,5.76734529096257e-05
+standardized_6d,Training fit,4,상품 이송,0,0.0
+standardized_6d,Training fit,4,상품 이송 실패,0,0.0
+standardized_6d,Training fit,4,상품 파지,2534,0.7086129753914989
+standardized_6d,Training fit,4,상품 하역,0,0.0
+standardized_6d,Training fit,4,이송 위치로 이동,91,0.025447427293064876
+standardized_6d,Training fit,4,파지 실패,951,0.26593959731543626
+standardized_6d,Training fit,5,상품 이송,40,0.009852216748768473
+standardized_6d,Training fit,5,상품 이송 실패,2,0.0004926108374384236
+standardized_6d,Training fit,5,상품 파지,2898,0.7137931034482758
+standardized_6d,Training fit,5,상품 하역,0,0.0
+standardized_6d,Training fit,5,이송 위치로 이동,89,0.021921182266009854
+standardized_6d,Training fit,5,파지 실패,1031,0.2539408866995074
+standardized_6d,Training fit,6,상품 이송,17169,0.6018508781154696
+standardized_6d,Training fit,6,상품 이송 실패,130,0.004557086269148526
+standardized_6d,Training fit,6,상품 파지,1,3.505450976268097e-05
+standardized_6d,Training fit,6,상품 하역,11227,0.39355698110561926
+standardized_6d,Training fit,6,이송 위치로 이동,0,0.0
+standardized_6d,Training fit,6,파지 실패,0,0.0
+standardized_6d,Training fit,7,상품 이송,11183,0.2041363951662955
+standardized_6d,Training fit,7,상품 이송 실패,180,0.0032857507940564417
+standardized_6d,Training fit,7,상품 파지,13886,0.2534774195903764
+standardized_6d,Training fit,7,상품 하역,12,0.00021905005293709612
+standardized_6d,Training fit,7,이송 위치로 이동,19157,0.3496951553429959
+standardized_6d,Training fit,7,파지 실패,10364,0.18918622905333868
+standardized_6d,Training fit,8,상품 이송,111,0.02003971836071493
+standardized_6d,Training fit,8,상품 이송 실패,0,0.0
+standardized_6d,Training fit,8,상품 파지,3839,0.6930853944755371
+standardized_6d,Training fit,8,상품 하역,3,0.0005416140097490522
+standardized_6d,Training fit,8,이송 위치로 이동,66,0.011915508214479148
+standardized_6d,Training fit,8,파지 실패,1520,0.27441776493951975
+standardized_6d,Training fit,9,상품 이송,784,0.10760362338731815
+standardized_6d,Training fit,9,상품 이송 실패,36,0.004940982706560527
+standardized_6d,Training fit,9,상품 파지,4858,0.6667581663464178
+standardized_6d,Training fit,9,상품 하역,8,0.0010979961570134504
+standardized_6d,Training fit,9,이송 위치로 이동,257,0.03527312654405709
+standardized_6d,Training fit,9,파지 실패,1343,0.184326104858633
+standardized_6d,Validation,0,상품 이송,374,0.6596119929453262
+standardized_6d,Validation,0,상품 이송 실패,4,0.007054673721340388
+standardized_6d,Validation,0,상품 파지,0,0.0
+standardized_6d,Validation,0,상품 하역,189,0.3333333333333333
+standardized_6d,Validation,0,이송 위치로 이동,0,0.0
+standardized_6d,Validation,0,파지 실패,0,0.0
+standardized_6d,Validation,1,상품 이송,76,0.04
+standardized_6d,Validation,1,상품 이송 실패,2,0.0010526315789473684
+standardized_6d,Validation,1,상품 파지,1419,0.7468421052631579
+standardized_6d,Validation,1,상품 하역,0,0.0
+standardized_6d,Validation,1,이송 위치로 이동,81,0.04263157894736842
+standardized_6d,Validation,1,파지 실패,322,0.1694736842105263
+standardized_6d,Validation,2,상품 이송,249,0.21048182586644126
+standardized_6d,Validation,2,상품 이송 실패,17,0.014370245139475908
+standardized_6d,Validation,2,상품 파지,691,0.5841081994928149
+standardized_6d,Validation,2,상품 하역,1,0.0008453085376162299
+standardized_6d,Validation,2,이송 위치로 이동,44,0.037193575655114115
+standardized_6d,Validation,2,파지 실패,181,0.1530008453085376
+standardized_6d,Validation,3,상품 이송,11,0.004700854700854701
+standardized_6d,Validation,3,상품 이송 실패,0,0.0
+standardized_6d,Validation,3,상품 파지,3,0.001282051282051282
+standardized_6d,Validation,3,상품 하역,0,0.0
+standardized_6d,Validation,3,이송 위치로 이동,2325,0.9935897435897436
+standardized_6d,Validation,3,파지 실패,1,0.00042735042735042735
+standardized_6d,Validation,4,상품 이송,0,0.0
+standardized_6d,Validation,4,상품 이송 실패,0,0.0
+standardized_6d,Validation,4,상품 파지,368,0.7215686274509804
+standardized_6d,Validation,4,상품 하역,0,0.0
+standardized_6d,Validation,4,이송 위치로 이동,10,0.0196078431372549
+standardized_6d,Validation,4,파지 실패,132,0.25882352941176473
+standardized_6d,Validation,5,상품 이송,6,0.01054481546572935
+standardized_6d,Validation,5,상품 이송 실패,1,0.0017574692442882249
+standardized_6d,Validation,5,상품 파지,418,0.7346221441124781
+standardized_6d,Validation,5,상품 하역,0,0.0
+standardized_6d,Validation,5,이송 위치로 이동,14,0.02460456942003515
+standardized_6d,Validation,5,파지 실패,130,0.22847100175746923
+standardized_6d,Validation,6,상품 이송,2326,0.6029030585795749
+standardized_6d,Validation,6,상품 이송 실패,18,0.004665629860031105
+standardized_6d,Validation,6,상품 파지,0,0.0
+standardized_6d,Validation,6,상품 하역,1514,0.392431311560394
+standardized_6d,Validation,6,이송 위치로 이동,0,0.0
+standardized_6d,Validation,6,파지 실패,0,0.0
+standardized_6d,Validation,7,상품 이송,1542,0.2055725903212905
+standardized_6d,Validation,7,상품 이송 실패,26,0.0034662045060658577
+standardized_6d,Validation,7,상품 파지,1938,0.258365551259832
+standardized_6d,Validation,7,상품 하역,1,0.0001333155579256099
+standardized_6d,Validation,7,이송 위치로 이동,2658,0.35435275296627117
+standardized_6d,Validation,7,파지 실패,1336,0.17810958538861485
+standardized_6d,Validation,8,상품 이송,17,0.022339027595269383
+standardized_6d,Validation,8,상품 이송 실패,0,0.0
+standardized_6d,Validation,8,상품 파지,520,0.683311432325887
+standardized_6d,Validation,8,상품 하역,0,0.0
+standardized_6d,Validation,8,이송 위치로 이동,5,0.006570302233902759
+standardized_6d,Validation,8,파지 실패,219,0.28777923784494086
+standardized_6d,Validation,9,상품 이송,113,0.11746361746361747
+standardized_6d,Validation,9,상품 이송 실패,6,0.006237006237006237
+standardized_6d,Validation,9,상품 파지,657,0.682952182952183
+standardized_6d,Validation,9,상품 하역,1,0.0010395010395010396
+standardized_6d,Validation,9,이송 위치로 이동,37,0.038461538461538464
+standardized_6d,Validation,9,파지 실패,148,0.15384615384615385
+pca_4d,Training fit,0,상품 이송,2662,0.6529310767721364
+pca_4d,Training fit,0,상품 이송 실패,21,0.0051508462104488595
+pca_4d,Training fit,0,상품 파지,1,0.0002452783909737552
+pca_4d,Training fit,0,상품 하역,1391,0.34118224184449353
+pca_4d,Training fit,0,이송 위치로 이동,1,0.0002452783909737552
+pca_4d,Training fit,0,파지 실패,1,0.0002452783909737552
+pca_4d,Training fit,1,상품 이송,112,0.006409155937052932
+pca_4d,Training fit,1,상품 이송 실패,3,0.00017167381974248928
+pca_4d,Training fit,1,상품 파지,58,0.003319027181688126
+pca_4d,Training fit,1,상품 하역,0,0.0
+pca_4d,Training fit,1,이송 위치로 이동,17291,0.9894706723891273
+pca_4d,Training fit,1,파지 실패,11,0.0006294706723891274
+pca_4d,Training fit,2,상품 이송,533,0.038232551466896206
+pca_4d,Training fit,2,상품 이송 실패,16,0.0011476938526648016
+pca_4d,Training fit,2,상품 파지,10019,0.7186715443655405
+pca_4d,Training fit,2,상품 하역,8,0.0005738469263324008
+pca_4d,Training fit,2,이송 위치로 이동,309,0.022164837529588984
+pca_4d,Training fit,2,파지 실패,3056,0.21920952585897713
+pca_4d,Training fit,3,상품 이송,12085,0.18306168201648085
+pca_4d,Training fit,3,상품 이송 실패,229,0.0034688560349006303
+pca_4d,Training fit,3,상품 파지,21804,0.3302835676199709
+pca_4d,Training fit,3,상품 하역,14,0.00021206980126030055
+pca_4d,Training fit,3,이송 위치로 이동,19539,0.29597370334464373
+pca_4d,Training fit,3,파지 실패,12345,0.1870001211827436
+pca_4d,Training fit,4,상품 이송,34,0.007807118254879449
+pca_4d,Training fit,4,상품 이송 실패,4,0.0009184845005740528
+pca_4d,Training fit,4,상품 파지,3088,0.7090700344431687
+pca_4d,Training fit,4,상품 하역,1,0.0002296211251435132
+pca_4d,Training fit,4,이송 위치로 이동,138,0.03168771526980482
+pca_4d,Training fit,4,파지 실패,1090,0.2502870264064294
+pca_4d,Training fit,5,상품 이송,17496,0.6062790214152055
+pca_4d,Training fit,5,상품 이송 실패,132,0.00457412156074572
+pca_4d,Training fit,5,상품 파지,1,3.465243606625546e-05
+pca_4d,Training fit,5,상품 하역,11229,0.3891122045879825
+pca_4d,Training fit,5,이송 위치로 이동,0,0.0
+pca_4d,Training fit,5,파지 실패,0,0.0
+pca_4d,Training fit,6,상품 이송,1461,0.1145343367826905
+pca_4d,Training fit,6,상품 이송 실패,102,0.00799623706491063
+pca_4d,Training fit,6,상품 파지,8316,0.651928504233302
+pca_4d,Training fit,6,상품 하역,9,0.0007055503292568204
+pca_4d,Training fit,6,이송 위치로 이동,558,0.04374412041392286
+pca_4d,Training fit,6,파지 실패,2310,0.1810912511759172
+pca_4d,Validation,0,상품 이송,378,0.6608391608391608
+pca_4d,Validation,0,상품 이송 실패,4,0.006993006993006993
+pca_4d,Validation,0,상품 파지,1,0.0017482517482517483
+pca_4d,Validation,0,상품 하역,189,0.3304195804195804
+pca_4d,Validation,0,이송 위치로 이동,0,0.0
+pca_4d,Validation,0,파지 실패,0,0.0
+pca_4d,Validation,1,상품 이송,17,0.007200338839474798
+pca_4d,Validation,1,상품 이송 실패,0,0.0
+pca_4d,Validation,1,상품 파지,6,0.0025412960609911056
+pca_4d,Validation,1,상품 하역,0,0.0
+pca_4d,Validation,1,이송 위치로 이동,2335,0.9889877170690385
+pca_4d,Validation,1,파지 실패,3,0.0012706480304955528
+pca_4d,Validation,2,상품 이송,75,0.0392875851231011
+pca_4d,Validation,2,상품 이송 실패,1,0.0005238344683080147
+pca_4d,Validation,2,상품 파지,1379,0.7223677317967522
+pca_4d,Validation,2,상품 하역,0,0.0
+pca_4d,Validation,2,이송 위치로 이동,43,0.022524882137244632
+pca_4d,Validation,2,파지 실패,411,0.21529596647459404
+pca_4d,Validation,3,상품 이송,1654,0.18237953467857537
+pca_4d,Validation,3,상품 이송 실패,37,0.00407983239607454
+pca_4d,Validation,3,상품 파지,3058,0.33719263424853896
+pca_4d,Validation,3,상품 하역,2,0.00022053148086889404
+pca_4d,Validation,3,이송 위치로 이동,2704,0.29815856213474473
+pca_4d,Validation,3,파지 실패,1614,0.17796890506119747
+pca_4d,Validation,4,상품 이송,4,0.006420545746388443
+pca_4d,Validation,4,상품 이송 실패,0,0.0
+pca_4d,Validation,4,상품 파지,459,0.7367576243980738
+pca_4d,Validation,4,상품 하역,0,0.0
+pca_4d,Validation,4,이송 위치로 이동,14,0.02247191011235955
+pca_4d,Validation,4,파지 실패,146,0.23434991974317818
+pca_4d,Validation,5,상품 이송,2375,0.6078832864090095
+pca_4d,Validation,5,상품 이송 실패,18,0.004607115433836704
+pca_4d,Validation,5,상품 파지,0,0.0
+pca_4d,Validation,5,상품 하역,1514,0.3875095981571538
+pca_4d,Validation,5,이송 위치로 이동,0,0.0
+pca_4d,Validation,5,파지 실패,0,0.0
+pca_4d,Validation,6,상품 이송,211,0.12339181286549708
+pca_4d,Validation,6,상품 이송 실패,14,0.008187134502923977
+pca_4d,Validation,6,상품 파지,1111,0.6497076023391812
+pca_4d,Validation,6,상품 하역,1,0.0005847953216374269
+pca_4d,Validation,6,이송 위치로 이동,78,0.0456140350877193
+pca_4d,Validation,6,파지 실패,295,0.17251461988304093

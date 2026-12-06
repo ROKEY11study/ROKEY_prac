@@ -1,0 +1,7 @@
+﻿split,target,distinct_postures,conflicting_postures,rows_in_conflicts
+Training,behavior,143973,1,2
+Training,product,143972,173,3674
+Validation tune,behavior,4944,0,0
+Validation tune,product,4944,17,109
+Validation check,behavior,4950,0,0
+Validation check,product,4950,15,103

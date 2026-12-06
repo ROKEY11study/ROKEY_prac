@@ -1,0 +1,541 @@
+﻿product,role,joint_a,joint_b,pearson
+감시카메라,Training,j1,j1,1.0
+감시카메라,Training,j1,j2,0.45453970163162666
+감시카메라,Training,j1,j3,-0.2944396727268709
+감시카메라,Training,j1,j4,-0.16859338752278266
+감시카메라,Training,j1,j5,0.3544463204473397
+감시카메라,Training,j1,j6,0.08150822086916656
+감시카메라,Training,j2,j1,0.45453970163162666
+감시카메라,Training,j2,j2,1.0
+감시카메라,Training,j2,j3,-0.7493880375979967
+감시카메라,Training,j2,j4,-0.42749408777341547
+감시카메라,Training,j2,j5,0.5312633234705891
+감시카메라,Training,j2,j6,0.3346966416642815
+감시카메라,Training,j3,j1,-0.2944396727268709
+감시카메라,Training,j3,j2,-0.7493880375979967
+감시카메라,Training,j3,j3,1.0
+감시카메라,Training,j3,j4,0.5295316063252586
+감시카메라,Training,j3,j5,-0.07670176454809358
+감시카메라,Training,j3,j6,-0.4918411739886873
+감시카메라,Training,j4,j1,-0.16859338752278266
+감시카메라,Training,j4,j2,-0.42749408777341547
+감시카메라,Training,j4,j3,0.5295316063252586
+감시카메라,Training,j4,j4,1.0
+감시카메라,Training,j4,j5,-0.20777529519018795
+감시카메라,Training,j4,j6,-0.8280164323970732
+감시카메라,Training,j5,j1,0.3544463204473397
+감시카메라,Training,j5,j2,0.5312633234705891
+감시카메라,Training,j5,j3,-0.07670176454809358
+감시카메라,Training,j5,j4,-0.20777529519018795
+감시카메라,Training,j5,j5,1.0
+감시카메라,Training,j5,j6,0.29381940667797235
+감시카메라,Training,j6,j1,0.08150822086916656
+감시카메라,Training,j6,j2,0.3346966416642815
+감시카메라,Training,j6,j3,-0.4918411739886873
+감시카메라,Training,j6,j4,-0.8280164323970732
+감시카메라,Training,j6,j5,0.29381940667797235
+감시카메라,Training,j6,j6,1.0
+마우스,Training,j1,j1,1.0
+마우스,Training,j1,j2,0.40110058618774025
+마우스,Training,j1,j3,-0.26470621039820313
+마우스,Training,j1,j4,-0.19129787142313018
+마우스,Training,j1,j5,0.33245130086733804
+마우스,Training,j1,j6,0.07993514745271336
+마우스,Training,j2,j1,0.40110058618774025
+마우스,Training,j2,j2,1.0
+마우스,Training,j2,j3,-0.5803759114754473
+마우스,Training,j2,j4,-0.3286152044295605
+마우스,Training,j2,j5,0.5435792044881452
+마우스,Training,j2,j6,0.09702791782348635
+마우스,Training,j3,j1,-0.26470621039820313
+마우스,Training,j3,j2,-0.5803759114754473
+마우스,Training,j3,j3,1.0
+마우스,Training,j3,j4,0.43520122400544453
+마우스,Training,j3,j5,0.05059962761546562
+마우스,Training,j3,j6,-0.41121131986409976
+마우스,Training,j4,j1,-0.19129787142313018
+마우스,Training,j4,j2,-0.3286152044295605
+마우스,Training,j4,j3,0.43520122400544453
+마우스,Training,j4,j4,1.0
+마우스,Training,j4,j5,-0.14877737135189784
+마우스,Training,j4,j6,-0.6489259859685804
+마우스,Training,j5,j1,0.33245130086733804
+마우스,Training,j5,j2,0.5435792044881452
+마우스,Training,j5,j3,0.05059962761546562
+마우스,Training,j5,j4,-0.14877737135189784
+마우스,Training,j5,j5,1.0
+마우스,Training,j5,j6,0.2606182108241124
+마우스,Training,j6,j1,0.07993514745271336
+마우스,Training,j6,j2,0.09702791782348635
+마우스,Training,j6,j3,-0.41121131986409976
+마우스,Training,j6,j4,-0.6489259859685804
+마우스,Training,j6,j5,0.2606182108241124
+마우스,Training,j6,j6,1.0
+휴대용에어펌프,Training,j1,j1,1.0
+휴대용에어펌프,Training,j1,j2,0.328077131422254
+휴대용에어펌프,Training,j1,j3,0.003102662714538616
+휴대용에어펌프,Training,j1,j4,0.08755367321443658
+휴대용에어펌프,Training,j1,j5,0.42318528054626536
+휴대용에어펌프,Training,j1,j6,-0.11694859110747187
+휴대용에어펌프,Training,j2,j1,0.328077131422254
+휴대용에어펌프,Training,j2,j2,1.0
+휴대용에어펌프,Training,j2,j3,-0.7188577845795011
+휴대용에어펌프,Training,j2,j4,-0.3762998649981974
+휴대용에어펌프,Training,j2,j5,0.3260794918264642
+휴대용에어펌프,Training,j2,j6,0.3182967737400924
+휴대용에어펌프,Training,j3,j1,0.003102662714538616
+휴대용에어펌프,Training,j3,j2,-0.7188577845795011
+휴대용에어펌프,Training,j3,j3,1.0
+휴대용에어펌프,Training,j3,j4,0.49078917841960695
+휴대용에어펌프,Training,j3,j5,0.11160794431149432
+휴대용에어펌프,Training,j3,j6,-0.5710458824922129
+휴대용에어펌프,Training,j4,j1,0.08755367321443658
+휴대용에어펌프,Training,j4,j2,-0.3762998649981974
+휴대용에어펌프,Training,j4,j3,0.49078917841960695
+휴대용에어펌프,Training,j4,j4,1.0
+휴대용에어펌프,Training,j4,j5,-0.03111684205452344
+휴대용에어펌프,Training,j4,j6,-0.7051191579878817
+휴대용에어펌프,Training,j5,j1,0.42318528054626536
+휴대용에어펌프,Training,j5,j2,0.3260794918264642
+휴대용에어펌프,Training,j5,j3,0.11160794431149432
+휴대용에어펌프,Training,j5,j4,-0.03111684205452344
+휴대용에어펌프,Training,j5,j5,1.0
+휴대용에어펌프,Training,j5,j6,0.13117685156417144
+휴대용에어펌프,Training,j6,j1,-0.11694859110747187
+휴대용에어펌프,Training,j6,j2,0.3182967737400924
+휴대용에어펌프,Training,j6,j3,-0.5710458824922129
+휴대용에어펌프,Training,j6,j4,-0.7051191579878817
+휴대용에어펌프,Training,j6,j5,0.13117685156417144
+휴대용에어펌프,Training,j6,j6,1.0
+헤어밴드,Training,j1,j1,1.0
+헤어밴드,Training,j1,j2,0.31019430946191284
+헤어밴드,Training,j1,j3,-0.14923170569313102
+헤어밴드,Training,j1,j4,0.015631831622681027
+헤어밴드,Training,j1,j5,0.27346931654932827
+헤어밴드,Training,j1,j6,-0.030349263206126756
+헤어밴드,Training,j2,j1,0.31019430946191284
+헤어밴드,Training,j2,j2,1.0
+헤어밴드,Training,j2,j3,-0.6010177248902838
+헤어밴드,Training,j2,j4,-0.28465342588329257
+헤어밴드,Training,j2,j5,0.35340408434164156
+헤어밴드,Training,j2,j6,0.13808522476425328
+헤어밴드,Training,j3,j1,-0.14923170569313102
+헤어밴드,Training,j3,j2,-0.6010177248902838
+헤어밴드,Training,j3,j3,1.0
+헤어밴드,Training,j3,j4,0.42076272259931785
+헤어밴드,Training,j3,j5,0.19077462217869912
+헤어밴드,Training,j3,j6,-0.4345019500567562
+헤어밴드,Training,j4,j1,0.015631831622681027
+헤어밴드,Training,j4,j2,-0.28465342588329257
+헤어밴드,Training,j4,j3,0.42076272259931785
+헤어밴드,Training,j4,j4,1.0
+헤어밴드,Training,j4,j5,-0.10009574248914928
+헤어밴드,Training,j4,j6,-0.751776373694784
+헤어밴드,Training,j5,j1,0.27346931654932827
+헤어밴드,Training,j5,j2,0.35340408434164156
+헤어밴드,Training,j5,j3,0.19077462217869912
+헤어밴드,Training,j5,j4,-0.10009574248914928
+헤어밴드,Training,j5,j5,1.0
+헤어밴드,Training,j5,j6,0.23457272826003192
+헤어밴드,Training,j6,j1,-0.030349263206126756
+헤어밴드,Training,j6,j2,0.13808522476425328
+헤어밴드,Training,j6,j3,-0.4345019500567562
+헤어밴드,Training,j6,j4,-0.751776373694784
+헤어밴드,Training,j6,j5,0.23457272826003192
+헤어밴드,Training,j6,j6,1.0
+계란,Training,j1,j1,1.0
+계란,Training,j1,j2,0.28724107528590276
+계란,Training,j1,j3,-0.10010107915385881
+계란,Training,j1,j4,0.008537506768227333
+계란,Training,j1,j5,0.31646724941518983
+계란,Training,j1,j6,-0.0496140883219797
+계란,Training,j2,j1,0.28724107528590276
+계란,Training,j2,j2,1.0
+계란,Training,j2,j3,-0.6067290427677593
+계란,Training,j2,j4,-0.3282033207765953
+계란,Training,j2,j5,0.42824317793475986
+계란,Training,j2,j6,0.20124836639166577
+계란,Training,j3,j1,-0.10010107915385881
+계란,Training,j3,j2,-0.6067290427677593
+계란,Training,j3,j3,1.0
+계란,Training,j3,j4,0.44295461229267247
+계란,Training,j3,j5,0.10372493223136169
+계란,Training,j3,j6,-0.4653224969892603
+계란,Training,j4,j1,0.008537506768227333
+계란,Training,j4,j2,-0.3282033207765953
+계란,Training,j4,j3,0.44295461229267247
+계란,Training,j4,j4,1.0
+계란,Training,j4,j5,-0.17547604054278718
+계란,Training,j4,j6,-0.7666175810341196
+계란,Training,j5,j1,0.31646724941518983
+계란,Training,j5,j2,0.42824317793475986
+계란,Training,j5,j3,0.10372493223136169
+계란,Training,j5,j4,-0.17547604054278718
+계란,Training,j5,j5,1.0
+계란,Training,j5,j6,0.26170530907643397
+계란,Training,j6,j1,-0.0496140883219797
+계란,Training,j6,j2,0.20124836639166577
+계란,Training,j6,j3,-0.4653224969892603
+계란,Training,j6,j4,-0.7666175810341196
+계란,Training,j6,j5,0.26170530907643397
+계란,Training,j6,j6,1.0
+감시카메라,Validation tune,j1,j1,1.0
+감시카메라,Validation tune,j1,j2,0.3689595007889741
+감시카메라,Validation tune,j1,j3,-0.2729254779787975
+감시카메라,Validation tune,j1,j4,-0.17759431628360547
+감시카메라,Validation tune,j1,j5,0.46787429350413623
+감시카메라,Validation tune,j1,j6,0.03175779927550952
+감시카메라,Validation tune,j2,j1,0.3689595007889741
+감시카메라,Validation tune,j2,j2,1.0
+감시카메라,Validation tune,j2,j3,-0.8597173973853525
+감시카메라,Validation tune,j2,j4,-0.6208287532542092
+감시카메라,Validation tune,j2,j5,0.6435524128007701
+감시카메라,Validation tune,j2,j6,0.4480001486410814
+감시카메라,Validation tune,j3,j1,-0.2729254779787975
+감시카메라,Validation tune,j3,j2,-0.8597173973853525
+감시카메라,Validation tune,j3,j3,1.0
+감시카메라,Validation tune,j3,j4,0.5945082696444735
+감시카메라,Validation tune,j3,j5,-0.43316420338530853
+감시카메라,Validation tune,j3,j6,-0.597444405842764
+감시카메라,Validation tune,j4,j1,-0.17759431628360547
+감시카메라,Validation tune,j4,j2,-0.6208287532542092
+감시카메라,Validation tune,j4,j3,0.5945082696444735
+감시카메라,Validation tune,j4,j4,1.0
+감시카메라,Validation tune,j4,j5,-0.4856223585750178
+감시카메라,Validation tune,j4,j6,-0.8669862693185167
+감시카메라,Validation tune,j5,j1,0.46787429350413623
+감시카메라,Validation tune,j5,j2,0.6435524128007701
+감시카메라,Validation tune,j5,j3,-0.43316420338530853
+감시카메라,Validation tune,j5,j4,-0.4856223585750178
+감시카메라,Validation tune,j5,j5,1.0
+감시카메라,Validation tune,j5,j6,0.3331371815183049
+감시카메라,Validation tune,j6,j1,0.03175779927550952
+감시카메라,Validation tune,j6,j2,0.4480001486410814
+감시카메라,Validation tune,j6,j3,-0.597444405842764
+감시카메라,Validation tune,j6,j4,-0.8669862693185167
+감시카메라,Validation tune,j6,j5,0.3331371815183049
+감시카메라,Validation tune,j6,j6,1.0
+감시카메라,Validation check,j1,j1,1.0
+감시카메라,Validation check,j1,j2,0.33824000161070883
+감시카메라,Validation check,j1,j3,-0.2412617269983493
+감시카메라,Validation check,j1,j4,-0.2126938062817841
+감시카메라,Validation check,j1,j5,0.21557155164239797
+감시카메라,Validation check,j1,j6,0.275311059815595
+감시카메라,Validation check,j2,j1,0.33824000161070883
+감시카메라,Validation check,j2,j2,1.0
+감시카메라,Validation check,j2,j3,-0.6797099324149982
+감시카메라,Validation check,j2,j4,-0.4113821403884904
+감시카메라,Validation check,j2,j5,0.012234472818253732
+감시카메라,Validation check,j2,j6,0.0585465039405206
+감시카메라,Validation check,j3,j1,-0.2412617269983493
+감시카메라,Validation check,j3,j2,-0.6797099324149982
+감시카메라,Validation check,j3,j3,1.0
+감시카메라,Validation check,j3,j4,0.8181516679381989
+감시카메라,Validation check,j3,j5,0.3933158360362552
+감시카메라,Validation check,j3,j6,-0.6237373252724666
+감시카메라,Validation check,j4,j1,-0.2126938062817841
+감시카메라,Validation check,j4,j2,-0.4113821403884904
+감시카메라,Validation check,j4,j3,0.8181516679381989
+감시카메라,Validation check,j4,j4,1.0
+감시카메라,Validation check,j4,j5,0.6273170282817223
+감시카메라,Validation check,j4,j6,-0.622242602482966
+감시카메라,Validation check,j5,j1,0.21557155164239797
+감시카메라,Validation check,j5,j2,0.012234472818253732
+감시카메라,Validation check,j5,j3,0.3933158360362552
+감시카메라,Validation check,j5,j4,0.6273170282817223
+감시카메라,Validation check,j5,j5,1.0
+감시카메라,Validation check,j5,j6,-0.05932227552891691
+감시카메라,Validation check,j6,j1,0.275311059815595
+감시카메라,Validation check,j6,j2,0.0585465039405206
+감시카메라,Validation check,j6,j3,-0.6237373252724666
+감시카메라,Validation check,j6,j4,-0.622242602482966
+감시카메라,Validation check,j6,j5,-0.05932227552891691
+감시카메라,Validation check,j6,j6,1.0
+마우스,Validation tune,j1,j1,1.0
+마우스,Validation tune,j1,j2,0.29034877118685104
+마우스,Validation tune,j1,j3,-0.06971505787513213
+마우스,Validation tune,j1,j4,-0.1249498100804842
+마우스,Validation tune,j1,j5,0.6115057390565948
+마우스,Validation tune,j1,j6,0.04550102033660639
+마우스,Validation tune,j2,j1,0.29034877118685104
+마우스,Validation tune,j2,j2,1.0
+마우스,Validation tune,j2,j3,-0.7090951648976903
+마우스,Validation tune,j2,j4,-0.5454926171010334
+마우스,Validation tune,j2,j5,0.7033743010349125
+마우스,Validation tune,j2,j6,0.10857912795035768
+마우스,Validation tune,j3,j1,-0.06971505787513213
+마우스,Validation tune,j3,j2,-0.7090951648976903
+마우스,Validation tune,j3,j3,1.0
+마우스,Validation tune,j3,j4,0.5881661600864742
+마우스,Validation tune,j3,j5,-0.45145593649621574
+마우스,Validation tune,j3,j6,-0.631623975261361
+마우스,Validation tune,j4,j1,-0.1249498100804842
+마우스,Validation tune,j4,j2,-0.5454926171010334
+마우스,Validation tune,j4,j3,0.5881661600864742
+마우스,Validation tune,j4,j4,1.0
+마우스,Validation tune,j4,j5,-0.5681769356131491
+마우스,Validation tune,j4,j6,-0.5606252003296646
+마우스,Validation tune,j5,j1,0.6115057390565948
+마우스,Validation tune,j5,j2,0.7033743010349125
+마우스,Validation tune,j5,j3,-0.45145593649621574
+마우스,Validation tune,j5,j4,-0.5681769356131491
+마우스,Validation tune,j5,j5,1.0
+마우스,Validation tune,j5,j6,0.33389784798619243
+마우스,Validation tune,j6,j1,0.04550102033660639
+마우스,Validation tune,j6,j2,0.10857912795035768
+마우스,Validation tune,j6,j3,-0.631623975261361
+마우스,Validation tune,j6,j4,-0.5606252003296646
+마우스,Validation tune,j6,j5,0.33389784798619243
+마우스,Validation tune,j6,j6,1.0
+마우스,Validation check,j1,j1,1.0
+마우스,Validation check,j1,j2,0.5802074508719774
+마우스,Validation check,j1,j3,-0.5325352989556895
+마우스,Validation check,j1,j4,-0.1992191494990401
+마우스,Validation check,j1,j5,0.3117734318262187
+마우스,Validation check,j1,j6,0.17818254680421552
+마우스,Validation check,j2,j1,0.5802074508719774
+마우스,Validation check,j2,j2,1.0
+마우스,Validation check,j2,j3,-0.6549457438369709
+마우스,Validation check,j2,j4,-0.5027797770701952
+마우스,Validation check,j2,j5,0.6036576229821207
+마우스,Validation check,j2,j6,0.1739842025669508
+마우스,Validation check,j3,j1,-0.5325352989556895
+마우스,Validation check,j3,j2,-0.6549457438369709
+마우스,Validation check,j3,j3,1.0
+마우스,Validation check,j3,j4,0.44726803153466244
+마우스,Validation check,j3,j5,-0.03842426449445085
+마우스,Validation check,j3,j6,-0.533349974093732
+마우스,Validation check,j4,j1,-0.1992191494990401
+마우스,Validation check,j4,j2,-0.5027797770701952
+마우스,Validation check,j4,j3,0.44726803153466244
+마우스,Validation check,j4,j4,1.0
+마우스,Validation check,j4,j5,-0.2246590841651378
+마우스,Validation check,j4,j6,-0.7389149586347905
+마우스,Validation check,j5,j1,0.3117734318262187
+마우스,Validation check,j5,j2,0.6036576229821207
+마우스,Validation check,j5,j3,-0.03842426449445085
+마우스,Validation check,j5,j4,-0.2246590841651378
+마우스,Validation check,j5,j5,1.0
+마우스,Validation check,j5,j6,0.07431753511928253
+마우스,Validation check,j6,j1,0.17818254680421552
+마우스,Validation check,j6,j2,0.1739842025669508
+마우스,Validation check,j6,j3,-0.533349974093732
+마우스,Validation check,j6,j4,-0.7389149586347905
+마우스,Validation check,j6,j5,0.07431753511928253
+마우스,Validation check,j6,j6,1.0
+휴대용에어펌프,Validation tune,j1,j1,1.0
+휴대용에어펌프,Validation tune,j1,j2,0.208779412289747
+휴대용에어펌프,Validation tune,j1,j3,-0.0043967543093763085
+휴대용에어펌프,Validation tune,j1,j4,-0.07967281787685103
+휴대용에어펌프,Validation tune,j1,j5,0.3952213325729485
+휴대용에어펌프,Validation tune,j1,j6,-0.01573610521302036
+휴대용에어펌프,Validation tune,j2,j1,0.208779412289747
+휴대용에어펌프,Validation tune,j2,j2,1.0
+휴대용에어펌프,Validation tune,j2,j3,-0.7900827225345866
+휴대용에어펌프,Validation tune,j2,j4,-0.3516593596116267
+휴대용에어펌프,Validation tune,j2,j5,0.2832621269694176
+휴대용에어펌프,Validation tune,j2,j6,0.22788351658378558
+휴대용에어펌프,Validation tune,j3,j1,-0.0043967543093763085
+휴대용에어펌프,Validation tune,j3,j2,-0.7900827225345866
+휴대용에어펌프,Validation tune,j3,j3,1.0
+휴대용에어펌프,Validation tune,j3,j4,0.35691072452163547
+휴대용에어펌프,Validation tune,j3,j5,0.05870833984594613
+휴대용에어펌프,Validation tune,j3,j6,-0.33102729769389044
+휴대용에어펌프,Validation tune,j4,j1,-0.07967281787685103
+휴대용에어펌프,Validation tune,j4,j2,-0.3516593596116267
+휴대용에어펌프,Validation tune,j4,j3,0.35691072452163547
+휴대용에어펌프,Validation tune,j4,j4,1.0
+휴대용에어펌프,Validation tune,j4,j5,-0.2613344814108343
+휴대용에어펌프,Validation tune,j4,j6,-0.844604827126534
+휴대용에어펌프,Validation tune,j5,j1,0.3952213325729485
+휴대용에어펌프,Validation tune,j5,j2,0.2832621269694176
+휴대용에어펌프,Validation tune,j5,j3,0.05870833984594613
+휴대용에어펌프,Validation tune,j5,j4,-0.2613344814108343
+휴대용에어펌프,Validation tune,j5,j5,1.0
+휴대용에어펌프,Validation tune,j5,j6,0.37238002723043495
+휴대용에어펌프,Validation tune,j6,j1,-0.01573610521302036
+휴대용에어펌프,Validation tune,j6,j2,0.22788351658378558
+휴대용에어펌프,Validation tune,j6,j3,-0.33102729769389044
+휴대용에어펌프,Validation tune,j6,j4,-0.844604827126534
+휴대용에어펌프,Validation tune,j6,j5,0.37238002723043495
+휴대용에어펌프,Validation tune,j6,j6,1.0
+휴대용에어펌프,Validation check,j1,j1,1.0
+휴대용에어펌프,Validation check,j1,j2,0.38667589316431944
+휴대용에어펌프,Validation check,j1,j3,-0.02614944326528409
+휴대용에어펌프,Validation check,j1,j4,-0.04674168647455198
+휴대용에어펌프,Validation check,j1,j5,0.47600241247393205
+휴대용에어펌프,Validation check,j1,j6,-0.06378429095228236
+휴대용에어펌프,Validation check,j2,j1,0.38667589316431944
+휴대용에어펌프,Validation check,j2,j2,1.0
+휴대용에어펌프,Validation check,j2,j3,-0.5887556967534695
+휴대용에어펌프,Validation check,j2,j4,-0.21985203956371696
+휴대용에어펌프,Validation check,j2,j5,0.2808981442406292
+휴대용에어펌프,Validation check,j2,j6,0.11697101784828315
+휴대용에어펌프,Validation check,j3,j1,-0.02614944326528409
+휴대용에어펌프,Validation check,j3,j2,-0.5887556967534695
+휴대용에어펌프,Validation check,j3,j3,1.0
+휴대용에어펌프,Validation check,j3,j4,0.6040431226640697
+휴대용에어펌프,Validation check,j3,j5,0.23655527205736107
+휴대용에어펌프,Validation check,j3,j6,-0.7739723142877709
+휴대용에어펌프,Validation check,j4,j1,-0.04674168647455198
+휴대용에어펌프,Validation check,j4,j2,-0.21985203956371696
+휴대용에어펌프,Validation check,j4,j3,0.6040431226640697
+휴대용에어펌프,Validation check,j4,j4,1.0
+휴대용에어펌프,Validation check,j4,j5,0.07013751235221512
+휴대용에어펌프,Validation check,j4,j6,-0.6671826292913745
+휴대용에어펌프,Validation check,j5,j1,0.47600241247393205
+휴대용에어펌프,Validation check,j5,j2,0.2808981442406292
+휴대용에어펌프,Validation check,j5,j3,0.23655527205736107
+휴대용에어펌프,Validation check,j5,j4,0.07013751235221512
+휴대용에어펌프,Validation check,j5,j5,1.0
+휴대용에어펌프,Validation check,j5,j6,-0.2158818232410334
+휴대용에어펌프,Validation check,j6,j1,-0.06378429095228236
+휴대용에어펌프,Validation check,j6,j2,0.11697101784828315
+휴대용에어펌프,Validation check,j6,j3,-0.7739723142877709
+휴대용에어펌프,Validation check,j6,j4,-0.6671826292913745
+휴대용에어펌프,Validation check,j6,j5,-0.2158818232410334
+휴대용에어펌프,Validation check,j6,j6,1.0
+헤어밴드,Validation check,j1,j1,1.0
+헤어밴드,Validation check,j1,j2,0.3240353235665497
+헤어밴드,Validation check,j1,j3,-0.1282763382080092
+헤어밴드,Validation check,j1,j4,0.0927494364684405
+헤어밴드,Validation check,j1,j5,0.3365131225475254
+헤어밴드,Validation check,j1,j6,-0.12852472837116757
+헤어밴드,Validation check,j2,j1,0.3240353235665497
+헤어밴드,Validation check,j2,j2,1.0
+헤어밴드,Validation check,j2,j3,-0.7443320454091598
+헤어밴드,Validation check,j2,j4,-0.4124703626220244
+헤어밴드,Validation check,j2,j5,0.5728681768954018
+헤어밴드,Validation check,j2,j6,0.38010167257099237
+헤어밴드,Validation check,j3,j1,-0.1282763382080092
+헤어밴드,Validation check,j3,j2,-0.7443320454091598
+헤어밴드,Validation check,j3,j3,1.0
+헤어밴드,Validation check,j3,j4,0.4651942961471867
+헤어밴드,Validation check,j3,j5,-0.09419547637461456
+헤어밴드,Validation check,j3,j6,-0.5329048061233962
+헤어밴드,Validation check,j4,j1,0.0927494364684405
+헤어밴드,Validation check,j4,j2,-0.4124703626220244
+헤어밴드,Validation check,j4,j3,0.4651942961471867
+헤어밴드,Validation check,j4,j4,1.0
+헤어밴드,Validation check,j4,j5,-0.37772727120487753
+헤어밴드,Validation check,j4,j6,-0.9469130674615365
+헤어밴드,Validation check,j5,j1,0.3365131225475254
+헤어밴드,Validation check,j5,j2,0.5728681768954018
+헤어밴드,Validation check,j5,j3,-0.09419547637461456
+헤어밴드,Validation check,j5,j4,-0.37772727120487753
+헤어밴드,Validation check,j5,j5,1.0
+헤어밴드,Validation check,j5,j6,0.32850096943031015
+헤어밴드,Validation check,j6,j1,-0.12852472837116757
+헤어밴드,Validation check,j6,j2,0.38010167257099237
+헤어밴드,Validation check,j6,j3,-0.5329048061233962
+헤어밴드,Validation check,j6,j4,-0.9469130674615365
+헤어밴드,Validation check,j6,j5,0.32850096943031015
+헤어밴드,Validation check,j6,j6,1.0
+헤어밴드,Validation tune,j1,j1,1.0
+헤어밴드,Validation tune,j1,j2,0.3880533595256953
+헤어밴드,Validation tune,j1,j3,-0.26862203299543114
+헤어밴드,Validation tune,j1,j4,-0.2120077707086771
+헤어밴드,Validation tune,j1,j5,0.3230774915099297
+헤어밴드,Validation tune,j1,j6,0.13589103442369055
+헤어밴드,Validation tune,j2,j1,0.3880533595256953
+헤어밴드,Validation tune,j2,j2,1.0
+헤어밴드,Validation tune,j2,j3,-0.6371425983269169
+헤어밴드,Validation tune,j2,j4,-0.36827091272442525
+헤어밴드,Validation tune,j2,j5,0.5237460179469385
+헤어밴드,Validation tune,j2,j6,0.23399665399211905
+헤어밴드,Validation tune,j3,j1,-0.26862203299543114
+헤어밴드,Validation tune,j3,j2,-0.6371425983269169
+헤어밴드,Validation tune,j3,j3,1.0
+헤어밴드,Validation tune,j3,j4,0.6757137191102307
+헤어밴드,Validation tune,j3,j5,0.04405973709041489
+헤어밴드,Validation tune,j3,j6,-0.7103670226352965
+헤어밴드,Validation tune,j4,j1,-0.2120077707086771
+헤어밴드,Validation tune,j4,j2,-0.36827091272442525
+헤어밴드,Validation tune,j4,j3,0.6757137191102307
+헤어밴드,Validation tune,j4,j4,1.0
+헤어밴드,Validation tune,j4,j5,0.21180917638452149
+헤어밴드,Validation tune,j4,j6,-0.5157529330647246
+헤어밴드,Validation tune,j5,j1,0.3230774915099297
+헤어밴드,Validation tune,j5,j2,0.5237460179469385
+헤어밴드,Validation tune,j5,j3,0.04405973709041489
+헤어밴드,Validation tune,j5,j4,0.21180917638452149
+헤어밴드,Validation tune,j5,j5,1.0
+헤어밴드,Validation tune,j5,j6,-0.0019114974648421848
+헤어밴드,Validation tune,j6,j1,0.13589103442369055
+헤어밴드,Validation tune,j6,j2,0.23399665399211905
+헤어밴드,Validation tune,j6,j3,-0.7103670226352965
+헤어밴드,Validation tune,j6,j4,-0.5157529330647246
+헤어밴드,Validation tune,j6,j5,-0.0019114974648421848
+헤어밴드,Validation tune,j6,j6,1.0
+계란,Validation check,j1,j1,1.0
+계란,Validation check,j1,j2,0.024405404879121476
+계란,Validation check,j1,j3,0.19423451016242202
+계란,Validation check,j1,j4,0.21454446704467223
+계란,Validation check,j1,j5,0.34332540694981384
+계란,Validation check,j1,j6,-0.18485994374754544
+계란,Validation check,j2,j1,0.024405404879121476
+계란,Validation check,j2,j2,1.0
+계란,Validation check,j2,j3,-0.8013304621275472
+계란,Validation check,j2,j4,-0.5374296781561972
+계란,Validation check,j2,j5,0.5192747656196128
+계란,Validation check,j2,j6,0.4505706050371445
+계란,Validation check,j3,j1,0.19423451016242202
+계란,Validation check,j3,j2,-0.8013304621275472
+계란,Validation check,j3,j3,1.0
+계란,Validation check,j3,j4,0.4995826391393798
+계란,Validation check,j3,j5,-0.2609058918782183
+계란,Validation check,j3,j6,-0.5097787579998692
+계란,Validation check,j4,j1,0.21454446704467223
+계란,Validation check,j4,j2,-0.5374296781561972
+계란,Validation check,j4,j3,0.4995826391393798
+계란,Validation check,j4,j4,1.0
+계란,Validation check,j4,j5,-0.2521801462036589
+계란,Validation check,j4,j6,-0.8649828065706253
+계란,Validation check,j5,j1,0.34332540694981384
+계란,Validation check,j5,j2,0.5192747656196128
+계란,Validation check,j5,j3,-0.2609058918782183
+계란,Validation check,j5,j4,-0.2521801462036589
+계란,Validation check,j5,j5,1.0
+계란,Validation check,j5,j6,0.4062035022614737
+계란,Validation check,j6,j1,-0.18485994374754544
+계란,Validation check,j6,j2,0.4505706050371445
+계란,Validation check,j6,j3,-0.5097787579998692
+계란,Validation check,j6,j4,-0.8649828065706253
+계란,Validation check,j6,j5,0.4062035022614737
+계란,Validation check,j6,j6,1.0
+계란,Validation tune,j1,j1,1.0
+계란,Validation tune,j1,j2,0.07556366748645811
+계란,Validation tune,j1,j3,-0.013761254613680102
+계란,Validation tune,j1,j4,-0.07058489732272956
+계란,Validation tune,j1,j5,0.22032843529047524
+계란,Validation tune,j1,j6,-0.018657486361500896
+계란,Validation tune,j2,j1,0.07556366748645811
+계란,Validation tune,j2,j2,1.0
+계란,Validation tune,j2,j3,-0.5961919858067403
+계란,Validation tune,j2,j4,-0.3876293398500974
+계란,Validation tune,j2,j5,-0.05143637870755498
+계란,Validation tune,j2,j6,0.20422749301963433
+계란,Validation tune,j3,j1,-0.013761254613680102
+계란,Validation tune,j3,j2,-0.5961919858067403
+계란,Validation tune,j3,j3,1.0
+계란,Validation tune,j3,j4,0.7139631770100584
+계란,Validation tune,j3,j5,0.48480799643290867
+계란,Validation tune,j3,j6,-0.6277613355032136
+계란,Validation tune,j4,j1,-0.07058489732272956
+계란,Validation tune,j4,j2,-0.3876293398500974
+계란,Validation tune,j4,j3,0.7139631770100584
+계란,Validation tune,j4,j4,1.0
+계란,Validation tune,j4,j5,0.2295165868855592
+계란,Validation tune,j4,j6,-0.9042550684731553
+계란,Validation tune,j5,j1,0.22032843529047524
+계란,Validation tune,j5,j2,-0.05143637870755498
+계란,Validation tune,j5,j3,0.48480799643290867
+계란,Validation tune,j5,j4,0.2295165868855592
+계란,Validation tune,j5,j5,1.0
+계란,Validation tune,j5,j6,-0.11467651632637126
+계란,Validation tune,j6,j1,-0.018657486361500896
+계란,Validation tune,j6,j2,0.20422749301963433
+계란,Validation tune,j6,j3,-0.6277613355032136
+계란,Validation tune,j6,j4,-0.9042550684731553
+계란,Validation tune,j6,j5,-0.11467651632637126
+계란,Validation tune,j6,j6,1.0

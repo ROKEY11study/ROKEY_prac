@@ -1,0 +1,2 @@
+﻿training_frames,validation_frames,n_components,covariance_type,random_state,converged,iterations,training_aic,training_bic
+147478,20151,7,full,42,True,120,-700138.7911650615,-699109.0419987877

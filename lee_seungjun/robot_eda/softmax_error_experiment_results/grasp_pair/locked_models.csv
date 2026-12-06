@@ -1,0 +1,5 @@
+﻿seconds,peak_cuda_mib,samples_per_epoch,optimizer_steps,model,feature,seed,nonlinear,balancing,learning_rate,batch_size,threshold,tune_macro_f1,minimum_validation_loss_epoch
+0.9115144420002252,22.04736328125,62100,930,logistic,raw,42,False,none,0.001,2048,0.4,0.6488291609353507,30
+0.8912227360006,22.04736328125,62100,930,logistic,raw,43,False,none,0.001,2048,0.4,0.6128955766708963,30
+1.3305500750002466,22.08837890625,62100,930,mlp_raw,raw,42,True,none,0.001,2048,0.4,0.7235687983825712,29
+1.3168830739996338,22.08837890625,62100,930,mlp_raw,raw,43,True,none,0.001,2048,0.4,0.7177591475288708,28

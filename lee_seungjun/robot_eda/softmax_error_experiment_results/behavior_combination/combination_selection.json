@@ -1,0 +1,7 @@
+{
+  "split": "Validation tune",
+  "baseline": 0.5005974815707492,
+  "mlp_raw": 0.5674217976424615,
+  "selected_feature": "gmm_probability",
+  "selected_feature_linear": 0.543963823299299
+}

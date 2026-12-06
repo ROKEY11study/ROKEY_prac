@@ -1,0 +1,3 @@
+﻿split,frames,videos,shared_video_frames,missing_video_id,missing_behavior,incomplete_joint_rows,missing_j1,missing_j2,missing_j3,missing_j4,missing_j5,missing_j6,fit_frames,fit_videos,projected_frames
+Training,161213,106049,13735,0,0,0,0,0,0,0,0,0,147478,92314,161213
+Validation,20151,19264,13735,0,0,0,0,0,0,0,0,0,0,0,20151

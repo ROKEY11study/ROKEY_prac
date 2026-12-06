@@ -1,0 +1,48 @@
+AI Hub 로봇 관절 PCA 실습
+
+1. 실행
+
+작업 폴더에서 실행한다. 두 명령의 출력 인자는 새 폴더를 지정한다.
+
+    .venv/bin/python robot_eda/analyze.py robot_train robot_eda/training_results_new --joints-only
+    .venv/bin/python robot_eda/pca_practice.py robot_eda/training_results_new/frames.csv robot_eda/results/frames.csv robot_eda/pca_results_new
+
+실제 실행은 같은 명령에서 training_results와 pca_results를 사용했다. Validation은 기존 results/frames.csv를 재사용했다. Training 전처리는 기존 analyze.py로 파일 하나씩 처리했다. IQR 검사는 표시용이며 관절값을 제거하지 않는다. --joints-only는 좌표 변환 필드(Robot TF, Chessboard TF)를 추출 및 분석에서 제외한다.
+
+2. 수식과 코드
+
+- 영상 ID 교집합 검사. Training과 Validation의 video_id 집합을 비교한다. 공통 ID에 속한 Training 프레임은 fit에서 제외해 Validation 프레임과 동일 영상이 fit에 들어가는 것을 막는다. 투영 CSV에는 공식 Training 프레임을 모두 남기고 used_for_fit 열로 구분한다.
+- 표준화 Z = (X − μ) / σ. X의 각 행은 프레임, 각 열은 j1~j6이다. moments(train_fit)에서 관절별 평균 μ와 분모 N 기준 표준편차 σ를 구한다. Training과 Validation에 같은 mean, scale을 사용한다.
+- 공분산 C = (Z − μz)ᵀ(Z − μz)/(N−1). z_fit에서 관절 열별 평균 μz를 한 번 더 빼고 centered_z.T @ centered_z로 편차 열 벡터끼리의 내적을 구한다. 여기서 N은 fit에 사용한 Training 프레임 수다.
+- 고유값과 고유벡터 C vᵢ = λᵢ vᵢ. np.linalg.eigh는 대칭 공분산 행렬의 고유쌍을 구한다. argsort로 큰 고유값 순으로 정렬해, 관절의 변동을 가장 많이 설명하는 축부터 PC1, PC2, …로 정한다.
+- 투영 T = (Z − μz)V. V의 열이 PCA 축이고, 좌표 행렬에 components를 곱하면 각 행이 어떤 위치에 있는지 PC 점수를 얻는다. Validation에서는 Training의 μ, σ, μz, V를 그대로 사용한다.
+- 설명 분산 비율 rᵢ = λᵢ / Σλ. ratio.cumsum()은 PC1부터 축을 순서대로 추가했을 때 Training 관절값의 변동을 얼마나 담는지 보여 준다. 이 값은 행동 분류 성능과 별개다.
+- scikit-learn 비교. 동일한 Training 행으로 StandardScaler와 PCA를 fit한 후 두 데이터셋을 transform했다. 고유벡터 v와 −v는 같은 축이므로, 점수 비교 전에 라이브러리 결과의 열 부호를 맞췄다.
+
+행동 라벨은 분포 집계와 산점도의 색 구분에 사용했다. 그래프는 가독성을 위해 각 패널에서 행동별 최대 1,200점을 표시했다. 전체 점수는 CSV에 있다. Training 그림은 fit에 사용한 행을, Validation 그림은 투영 가능한 전체 Validation 행을 대상으로 한다. 관절각의 단위와 주기성은 확인되지 않아 원본 수치를 그대로 사용했다. 각도 래핑이 있다면 선형 PCA에서도 관절값 사이 거리가 실제 각도 차이와 달라질 수 있다.
+
+3. 실행 결과
+
+공식 Training JSON 161,213개를 모두 CSV로 변환했다. Validation CSV는 기존 20,151행이다. 두 데이터 모두 j1~j6, 행동 라벨, 영상 ID의 결측은 0건이었다. 상품명은 각 데이터에서 1건씩 누락됐다.
+
+행동                         Training    Validation
+상품 파지                      47,227         6,014
+이송 위치로 이동               41,183         5,174
+상품 이송                      37,705         4,714
+파지 실패                      20,627         2,469
+상품 하역                      13,903         1,706
+상품 이송 실패                    568            74
+
+Training 영상 ID 106,049개와 Validation 영상 ID 19,264개 중 13,735개가 겹쳤다. 공통 영상에 속한 Training 13,735행을 제외하고, 나머지 147,478행(영상 ID 92,314개)으로 표준화 파라미터와 PCA 축을 계산했다. 공식 Training 161,213행과 Validation 20,151행 모두에 점수를 기록했다.
+
+주성분            설명 분산 비율        누적
+PC1                    42.18%        42.18%
+PC2                    22.86%        65.04%
+PC3                    15.92%        80.96%
+PC4                    12.08%        93.04%
+PC5                     5.53%        98.58%
+PC6                     1.42%       100.00%
+
+NumPy와 scikit-learn의 최대 절대 차이는 설명 분산 비율 1.67e-16, Training PC 점수 1.71e-13, Validation PC 점수 8.79e-14였다.
+
+주요 파일은 training_results/frames.csv, pca_results/shared_video_ids.csv, pca_results/{training,validation}_scores.csv와 pca_results/{explained_variance,pca_2d,pca_3d}.png다. pca_results에는 스케일러 값, 공분산, PCA 축, 설명 분산의 CSV도 있다.

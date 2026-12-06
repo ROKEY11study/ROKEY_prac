@@ -1,0 +1,5 @@
+﻿split,model,batch_size,median_ms,p95_ms,repeats,scope
+Validation check,softmax_default,1,0.043275999814795796,0.04883215003701479,40,CUDA resident linear+softmax; host sync included
+Validation check,softmax_default,1024,0.0476889999845298,0.04985385005511489,40,CUDA resident linear+softmax; host sync included
+Validation check,softmax_tuned,1,0.04284500005269365,0.04575244993247905,40,CUDA resident linear+softmax; host sync included
+Validation check,softmax_tuned,1024,0.04798650002157956,0.04942640000535903,40,CUDA resident linear+softmax; host sync included

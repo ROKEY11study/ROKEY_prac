@@ -1,0 +1,3 @@
+﻿seconds,peak_cuda_mib,samples_per_epoch,optimizer_steps,model,feature,seed,nonlinear,balancing,learning_rate,batch_size,threshold,tune_macro_f1,minimum_validation_loss_epoch
+3.001801539000553,34.15869140625,147478,2190,mlp_gmm_probability,gmm_probability,42,True,none,0.001,2048,0.5,0.6217736947559244,30
+2.81591460799973,34.15869140625,147478,2190,mlp_gmm_probability,gmm_probability,43,True,none,0.001,2048,0.5,0.6198841254635593,30

@@ -1,0 +1,93 @@
+관절값 6축 분류 오류 분석 및 개선 실험 보고서
+
+데이터 출처는 한국지능정보사회진흥원(NIA) 사업 결과물인 AI Hub 로봇 행동 데이터(소형객체 파지), 데이터셋 71713이다.
+
+1. 어디서 오류가 났는가
+
+기존 Softmax는 검증용 Validation 5,038행에서 실패 행동을 한 번도 예측하지 않았다. 파지 실패 633건 중 335건을 상품 파지, 295건을 이송 위치로 이동으로 분류했다. 상품 이송 실패 22건도 모두 다른 행동으로 분류했다. 객체 분류는 197개 클래스 중 55개만 한 번이라도 예측했고, 같은 분할의 정확도는 1.49%, Macro F1은 0.0042였다.
+
+원본 JSON 54건(행동 오분류 34건, 객체 오분류 20건)을 대조했다. 상품명·행동 라벨·영상 ID·관절 키·관절값이 기존 분석표와 모두 일치했다. 예를 들어 감시카메라 영상의 `가전디지털_CR02_감시카메라_00038_00_20230906_img_01.json`은 원본에서 파지 실패였으나 모델은 상품 파지로 분류했다. 이 점검으로 확인한 범위는 원본 기록과 입력의 일치 여부다. 영상 또는 센서 근거가 없으므로 행동 라벨의 실제 의미가 정확한지까지 독립 판정할 수 없다.
+
+근거 파일
+../softmax_error_diagnostics_results/behavior_class_audit.csv
+../softmax_error_diagnostics_results/behavior_error_pairs.csv
+../softmax_error_diagnostics_results/behavior_original_json_audit.csv
+../softmax_error_diagnostics_results/object_original_json_audit.csv
+
+2. 원인별 증거
+
+클래스 불균형이 상품 이송 실패에 영향을 줬다. Training에서 상품 이송은 34,383건이었고 상품 이송 실패는 507건이었다. 원래 표본 수로 최근접 이웃을 비교하면 검증용 상품 이송 실패의 95.5%가 비실패 이송에 더 가까웠다. 양쪽 Training 참조를 각 507건으로 맞추자 동일 비율이 두 시드에서 모두 27.3%로 내려갔다. 처음 수치에는 비실패 참조 집합의 큰 표본 수가 상당 부분 반영돼 있었다. 실패 검증 표본 자체가 22건이어서 한 건이 Recall을 약 4.55%p 바꾼다.
+
+파지 실패에는 불균형과 자세의 중첩이 함께 나타났다. Training에 파지 실패 18,813건이 있었고, 양쪽 참조 수를 각 18,813건으로 맞춘 뒤에도 검증용 파지 실패의 30.2%와 31.3%가 두 시드에서 각각 상품 파지 자세에 더 가까웠다. 이 비율은 표준화한 관절값에서 관찰한 중첩이며, 모델 오류율이나 달성 가능한 성능의 상한을 뜻하지 않는다.
+
+객체 식별에는 입력의 구분 능력이 제한적이었다. Training에서 관절값 6개가 정확히 같은데 객체 라벨이 다른 자세가 173개 있었고, 여기에 3,674행이 속했다. 행동 라벨도 서로 다른 영상의 목욕타올 `상품 파지`와 박스테이프커터기 `이송 위치로 이동`에서 같은 관절값 6개가 원본 JSON에 기록된 사례를 확인했다. 그리퍼·센서·연속 움직임 변수를 이번 입력 표에서 확보하지 못했으므로 해당 변수의 효과는 미실험이다.
+
+과적합만으로 낮은 객체 성능을 설명하기 어려웠다. 영상 그룹으로 Training을 10%, 25%, 50%, 75%, 100%씩 중첩 추출했으며 표준화는 각 부분집합으로 다시 적합했다. 모든 크기에서 같은 튜닝용 Validation을 사용했다.
+
+Training 비율             10%      25%      50%      75%     100%
+객체 Training 오류율     97.77    98.14    98.22    98.23    98.25 (%)
+객체 Validation 오류율   98.63    98.47    98.52    98.53    98.32 (%)
+행동 Training 오류율     51.25    34.84    33.61    30.29    30.73 (%)
+행동 Validation 오류율   50.51    34.55    33.30    30.14    30.42 (%)
+
+객체 분류는 양쪽 오류율이 높고 전체 데이터에서 격차가 약 0.07%p였다. 학습한 선형 모델과 현재 입력 아래에서는 High Bias에 가까운 양상이다. 행동 분류는 75%까지 개선된 뒤 크게 달라지지 않았다. 각 크기에 30 epoch를 적용했으므로, 데이터량과 함께 옵티마이저 갱신 횟수도 바뀌었다. 이 곡선만으로 데이터량의 인과 효과를 분리할 수는 없다.
+
+근거 파일
+../softmax_error_diagnostics_results/matched_reference_neighbors.csv
+../softmax_error_diagnostics_results/exact_posture_conflicts.csv
+../softmax_error_diagnostics_results/paired_behavior_pca.png
+object/training_size_curve.csv, object/training_size_curve.png
+behavior/training_size_curve.csv, behavior/training_size_curve.png
+
+3. 무엇을 어떻게 바꿨는가
+
+3.1 실패 라벨이 학습에서 묻히는지 확인하기 위해 같은 선형 모델과 6축 입력에서 Training의 손실 가중치 또는 샘플링만 바꿨다. 클래스 가중치는 w_c = N/(K × n_c)를 적용했다. 과대표집은 소수 클래스를 복제했고, 과소표집은 각 클래스를 최솟값까지 줄였다. 가중 무작위 샘플러는 매 epoch 원래 Training 행 수만큼 역빈도 확률로 복원추출했다. Validation과 Test는 원래 분포로 평가했다.
+
+다음 수치는 검증용 Validation의 시드 평균이다. 실패 검출 Recall은 두 실패 라벨을 하나로 묶어 계산했고, 이송 실패 Recall은 해당 라벨을 정확히 맞힌 비율이다. 오탐률의 분모는 비실패 행동 프레임이다.
+
+방법                       Macro F1   실패 Recall   실패 Precision   비실패 오탐률   이송 실패 Recall
+기존 Softmax                 0.4966         0.0%            0.0%            0.0%             0.0%
+가중 교차 엔트로피           0.4629        12.0%           10.8%           14.8%            36.4%
+무작위 과대표집              0.4572        13.8%           11.4%           16.1%            36.4%
+무작위 과소표집              0.1626        62.4%           16.0%           51.0%            45.5%
+가중 무작위 샘플러           0.4571        12.7%           10.6%           15.9%            36.4%
+
+실패 예측이 늘면서 오탐도 크게 증가했다. 가중·샘플링 방식은 모두 튜닝용 Macro F1이 기본 모델보다 낮았다. 특히 과소표집은 한 epoch당 3,042행으로 줄면서 전체 60회의 갱신만 수행했다. 기본 모델은 같은 30 epoch 동안 2,190회 갱신했다. 과소표집 결과에는 데이터 폐기와 최적화 예산 차이가 같이 반영된다.
+
+3.2 같은 6축에서 선형 모델과 비선형 모델을 비교해 입력 자체의 한계와 결정 경계의 한계를 점검했다. 관절 사이 제곱·곱을 추가한 Polynomial Softmax는 얕은 비선형 경계를 만든다. 관절 차이만 추가하는 방식은 원본 관절의 선형 조합이므로, 선형 모델의 표현력 자체를 늘리지 않는다. KNN은 Training의 국소 이웃으로 예측하고, MLP는 64·32 은닉층과 ReLU로 비선형 패턴을 학습한다. 그리퍼, 센서, 속도·가속도 없이도 시험할 수 있는 대조군이어서 먼저 선택했다.
+
+PCA 4성분, 6축과 K-means 중심 거리의 결합, 6축과 GMM 사후확률의 결합, 그리고 행동 분류 전용으로 실제 객체 라벨의 원핫 입력도 따로 시험했다. PCA·K-means·GMM은 기존 Training 적합 산출물을 재사용했다. GMM 사후확률은 기존에 저장된 튜닝용 Validation 100행에서 일치함을 확인했다. 객체 라벨을 쓰는 행동 모델의 검증은 정답 객체 ID를 입력한 조건이다. 실제로 사용하려면 YOLO 등에서 객체 ID를 얻어야 하며, 이번 실험은 인식 오류가 섞인 성능을 측정하지 않았다.
+
+행동 분류 방법              검증 Macro F1   실패 Recall   실패 Precision   비실패 오탐률
+기존 Softmax                        0.4966          0.0%            0.0%            0.0%
+Polynomial Softmax                  0.5255          3.9%           48.5%            0.6%
+6축 + GMM Softmax                   0.5491          0.9%           40.7%            0.4%
+6축 + 객체 라벨 Softmax             0.5298         17.3%           44.5%            3.2%
+6축 MLP                             0.5617          5.1%           37.2%            1.3%
+6축 + GMM MLP                       0.6181         26.4%           43.8%            5.1%
+6축 KNN (k=15)                      0.6676         44.0%           63.0%            3.9%
+
+GMM 특성과 MLP를 각각 적용했을 때 튜닝용 Validation Macro F1이 0.5006에서 0.5440과 0.5674로 올랐다. 두 변경을 결합할 근거가 있어 6축 + GMM MLP를 학습했다. 검증용 Macro F1 0.6181은 각각 단독으로 적용했을 때보다 높았다. KNN은 같은 검증에서 파지 실패 Recall 45.5%까지 개선했으나 상품 이송 실패는 0%였다. 행동 분류에서 비선형 경계 또는 이웃의 국소 패턴이 유용하다는 근거는 얻었다. 이송 실패 검출은 아직 해결되지 않았다.
+
+객체 분류에서는 Polynomial 특성과 MLP를 각각 적용했을 때 튜닝 점수가 올라 두 방법을 결합했다. 검증용 Macro F1은 기존 0.0042, 6축 MLP 0.0097, Polynomial MLP 0.0137, 6축 KNN(k=1) 0.0309였다. KNN이 가장 높았지만 정확도가 3.63%에 그쳤다. 관절값만으로 197개 객체를 식별하는 것은 이번 데이터와 모델 범위에서 한계가 컸다.
+
+3.3 이진 분류는 `상품 파지 vs 파지 실패`, `상품 이송 vs 상품 이송 실패` 두 과제로 따로 구성했다. 파지·이송이라는 행동군이 이미 주어진 상황에서 실패 경계만 비교하기 위해 이렇게 구분했다. Logistic Regression과 MLP 모두 튜닝용 Validation에서만 이진 임계값을 골랐다. 이 라벨은 관측 프레임의 행동을 나타낸다.
+
+검증용 이진 과제        모델        Macro F1   실패 Recall   실패 Precision   비실패 오탐률
+파지 vs 파지 실패       Logistic      0.6089         49.3%           43.6%           26.5%
+파지 vs 파지 실패       MLP           0.7048         57.4%           58.8%           16.7%
+이송 vs 이송 실패       Logistic      0.4952          0.0%            0.0%            0.08%
+이송 vs 이송 실패       MLP           0.5199         11.4%            4.2%            2.7%
+
+파지에서는 MLP가 더 많은 실패를 검출하면서 오탐도 줄였다. 이송에서는 MLP가 실패를 일부 잡았지만, 실패로 예측한 사례 가운데 약 4.2%만 실제로 이송 실패였고 검증 실패 표본이 22건이었다. 이송 실패에 대해 어떤 방법도 검출과 오탐을 모두 만족할 근거는 얻지 못했다.
+
+4. 결과의 적용 범위
+
+기존 영상 단위 분할을 재사용했다. 전처리 적합과 클래스 보정은 Training에서 했고, 설정·결합·KNN의 k·이진 임계값은 Validation tune에서만 결정했다. 신경망 실험은 GTX 1660 SUPER에서 PyTorch CUDA로 seed 42와 43을 사용했다. KNN은 전체 Training 참조 집합을 사용하는 고정 이웃 모델이라 난수 시드를 반복하지 않았다. Validation check도 이전 실습에서 사용됐고 Test는 과거 공식 Validation의 일부였으므로, Test 비교는 탐색적 결과다. Test에서 행동 KNN의 Macro F1은 0.6734, 6축 + GMM MLP는 0.6270, 기존 Softmax는 0.5048이었다. 관절각 단위는 미확인인 상태로 유지했다.
+
+산출물 안내
+behavior/, object/, grasp_pair/, transfer_pair/에는 기본 비교, behavior_combination/, object_combination/에는 독립 실험 후 결합 비교 결과가 있다. 각 폴더의 metrics_seed_mean.csv, metrics_by_seed.csv, per_class_metrics.csv, confusion_counts.csv에서 평가를 확인할 수 있다. locked_models.csv에는 실행 설정·시간·CUDA 피크 메모리가 있으며 .pt 파일과 transformers.joblib으로 모델과 전처리를 재사용할 수 있다. epoch_history.csv에는 epoch별 학습 및 검증 손실과 오류율이 있다.
+
+재현 명령 (프로젝트 루트에서 실행하며 출력 폴더 이름은 새 이름으로 지정)
+PYTHONPATH="$PWD/.venv/lib/python3.12/site-packages" /home/rokey/venvs/ai/bin/python3 robot_eda/softmax_error_diagnostics.py robot_eda/softmax_error_diagnostics_rerun
+PYTHONPATH="$PWD/.venv/lib/python3.12/site-packages" /home/rokey/venvs/ai/bin/python3 robot_eda/softmax_error_experiment.py robot_eda/softmax_error_experiment_rerun
