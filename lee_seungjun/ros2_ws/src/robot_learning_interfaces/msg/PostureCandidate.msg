@@ -1,0 +1,9 @@
+string behavior
+string source
+JointVector posture
+bool selected
+int32 kmeans_cluster
+int32 gmm_component
+bool has_cluster
+float64 log_density
+float64 score

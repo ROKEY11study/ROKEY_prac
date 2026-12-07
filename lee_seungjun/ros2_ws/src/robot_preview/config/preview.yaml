@@ -1,0 +1,27 @@
+/preview/posture_generator:
+  ros__parameters:
+    object_name: "계란"
+    behavior: ""
+    generation_mode: knn
+    random_seed: 42
+    candidate_count: 64
+/preview/trajectory_generator:
+  ros__parameters:
+    interpolation_method: quintic
+    stage_duration: 2.0
+    sample_period: 0.02
+/preview/trajectory_validator:
+  ros__parameters:
+    validation_enabled: true
+/preview/gazebo_replay:
+  ros__parameters:
+    object_name: "계란"
+    behavior: ""
+    generation_mode: knn
+    interpolation_method: quintic
+    random_seed: 42
+    candidate_count: 64
+    stage_duration: 2.0
+    sample_period: 0.02
+    playback_rate: 1.0
+    loop: false

@@ -1,0 +1,12 @@
+Selection selection
+JointVector[] waypoints
+# Use explicit knot times or a uniform stage duration. Zero uses a node default.
+float64[] knot_times_s
+float64 stage_duration
+float64 sample_period
+string model_version
+string[] skipped_behaviors
+---
+bool success
+string message
+RawTrajectory trajectory

@@ -1,0 +1,7 @@
+Selection selection
+float64 playback_rate
+uint8 repeat_policy
+---
+PlaybackReport report
+---
+PlaybackState status

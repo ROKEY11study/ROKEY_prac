@@ -1,0 +1,14 @@
+Selection selection
+# Empty uses a Training reference for ranking. Six values are raw coordinates.
+float64[] initial
+uint32 candidate_count
+---
+bool success
+string message
+PostureCandidate[] candidates
+JointVector[] selected
+JointVector reference
+string[] skipped_behaviors
+string model_version
+float64 model_load_ms
+float64 generation_ms

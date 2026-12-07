@@ -1,0 +1,10 @@
+Selection selection
+string[6] joint_names
+RawPoint[] points
+JointVector[] waypoints
+string model_version
+string[] skipped_behaviors
+float64 duration_s
+float64 start_error
+float64 goal_error
+float64 generation_ms

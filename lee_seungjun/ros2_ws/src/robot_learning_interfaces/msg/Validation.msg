@@ -1,0 +1,11 @@
+std_msgs/Header header
+string request_id
+bool valid
+bool geometry_checked
+string mapping_version
+uint32 sample_count
+uint32 limits
+uint32 overlap
+uint32 floor
+float64 validation_ms
+string message

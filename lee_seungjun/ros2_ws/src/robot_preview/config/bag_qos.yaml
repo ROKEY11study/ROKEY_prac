@@ -1,0 +1,20 @@
+/preview/joint_states:
+  reliability: best_effort
+  durability: volatile
+  history: keep_last
+  depth: 100
+/preview/tf_static:
+  reliability: reliable
+  durability: transient_local
+  history: keep_last
+  depth: 10
+/preview/robot_description:
+  reliability: reliable
+  durability: transient_local
+  history: keep_last
+  depth: 1
+/preview/markers:
+  reliability: reliable
+  durability: transient_local
+  history: keep_last
+  depth: 1

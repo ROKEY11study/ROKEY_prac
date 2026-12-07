@@ -1,0 +1,49 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Ground
+      Enabled: true
+      Cell Size: 0.25
+      Plane Cell Count: 16
+      Reference Frame: preview_world
+    - Class: rviz_default_plugins/RobotModel
+      Name: Assumed robot
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /preview/robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/TF
+      Name: Display frames
+      Enabled: true
+      Show Names: false
+      Show Axes: true
+      Marker Scale: 0.18
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Tool path and waypoints
+      Enabled: true
+      Topic:
+        Value: /preview/markers
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+  Enabled: true
+  Global Options:
+    Background Color: 44; 49; 60
+    Fixed Frame: preview_world
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.5
+      Focal Point: {X: 0.0, Y: 0.0, Z: 0.6}
+      Pitch: 0.5
+      Yaw: 0.8
