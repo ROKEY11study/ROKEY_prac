@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-07T15:35:28.361972+09:00",
+  "finished": "2026-12-07T15:35:47.337222+09:00",
+  "seconds": 18.975273416001073,
+  "phase": "grouped baseline score audit",
+  "budget_hours": 6,
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "driver": "NVIDIA GeForce GTX 1660 SUPER, 620.73.04, 6144 MiB, 759 MiB",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "classes": [
+    "상품 이송",
+    "상품 이송 실패",
+    "상품 파지",
+    "상품 하역",
+    "이송 위치로 이동",
+    "파지 실패"
+  ],
+  "hard_prediction_agreement": 1.0,
+  "exact_cross_label_postures": 1,
+  "exact_cross_label_rows": 2
+}

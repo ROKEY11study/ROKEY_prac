@@ -1,0 +1,23 @@
+{
+  "python": "3.12.3",
+  "python_executable": "/home/rokey/venvs/ai/bin/python3",
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "cuda_version": "12.6",
+  "git_base": "c98fab32941246eacf541925386715ff067e2ef8",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "torch": "2.14.1+cu126",
+    "xgboost-cpu": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "optuna": "5.1.0",
+    "imbalanced-learn": "0.14.2",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.8.0"
+  }
+}

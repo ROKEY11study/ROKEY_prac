@@ -1,0 +1,37 @@
+{
+  "start": "2026-12-07T15:17:35.372243+09:00",
+  "end": "2026-12-07T15:19:07.056925+09:00",
+  "elapsed_seconds": 91.68468788999962,
+  "rows": 147478,
+  "videos": 92314,
+  "folds": 5,
+  "split_seed": 42,
+  "model_seeds": [
+    42,
+    43
+  ],
+  "k": 15,
+  "epochs": 30,
+  "batch_size": 2048,
+  "learning_rate": 0.001,
+  "classes": [
+    "상품 이송",
+    "상품 이송 실패",
+    "상품 파지",
+    "상품 하역",
+    "이송 위치로 이동",
+    "파지 실패"
+  ],
+  "bootstrap_replicates": 300,
+  "data_scope": "Existing Training only. External Validation/Test used solely for manifest audit.",
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "gpu_snapshot": "NVIDIA GeForce GTX 1660 SUPER, 620.73.04, 6144 MiB, 768 MiB",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "scikit_learn": "1.9.1",
+  "input_sha256": {
+    "training_results/frames.csv": "bb48ddd53db1fb2bf90ce6876a9c3e0127deeb24db97bf1e579be82821ef1172",
+    "model_splits/split_manifest.csv": "a2801690c9dfc33f0af9b69954bc3f340e2cae83d9acf2078b2dee3c9c8109a1",
+    "object_clustering_results/validation_role_manifest.csv": "c01b97e911e95926fbc09b3454d1e666145623152b1124c3a272cc4339902bb9"
+  }
+}

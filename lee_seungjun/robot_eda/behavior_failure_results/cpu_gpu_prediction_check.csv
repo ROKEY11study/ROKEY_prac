@@ -1,0 +1,7 @@
+﻿model,sample_rows,argmax_agreement,max_score_difference
+KNN_uniform,128,1.0,0.0
+KNN_class_weighted,128,1.0,5.9604645e-08
+KNN_Pareto_F1,128,1.0,0.0
+MLP_raw,128,1.0,6.2584877e-07
+Nested_final_AP,128,1.0,4.7683716e-07
+Guarded_transfer,128,1.0,4.7683716e-07

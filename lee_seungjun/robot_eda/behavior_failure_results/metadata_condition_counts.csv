@@ -1,0 +1,37 @@
+﻿behavior,speed,trajectory,rows
+상품 이송,fast,1-via point,6935
+상품 이송,fast,2-via point,7623
+상품 이송,fast,direct move,8459
+상품 이송,slow,1-via point,3615
+상품 이송,slow,2-via point,4077
+상품 이송,slow,direct move,3674
+상품 이송 실패,fast,1-via point,131
+상품 이송 실패,fast,2-via point,142
+상품 이송 실패,fast,direct move,99
+상품 이송 실패,slow,1-via point,40
+상품 이송 실패,slow,2-via point,57
+상품 이송 실패,slow,direct move,38
+상품 파지,fast,1-via point,9282
+상품 파지,fast,2-via point,9658
+상품 파지,fast,direct move,9973
+상품 파지,slow,1-via point,4509
+상품 파지,slow,2-via point,4585
+상품 파지,slow,direct move,5280
+상품 하역,fast,1-via point,3196
+상품 하역,fast,2-via point,3966
+상품 하역,fast,direct move,1139
+상품 하역,slow,1-via point,1695
+상품 하역,slow,2-via point,1945
+상품 하역,slow,direct move,711
+이송 위치로 이동,fast,1-via point,8291
+이송 위치로 이동,fast,2-via point,8275
+이송 위치로 이동,fast,direct move,8911
+이송 위치로 이동,slow,1-via point,3997
+이송 위치로 이동,slow,2-via point,3812
+이송 위치로 이동,slow,direct move,4550
+파지 실패,fast,1-via point,4175
+파지 실패,fast,2-via point,4208
+파지 실패,fast,direct move,4125
+파지 실패,slow,1-via point,2091
+파지 실패,slow,2-via point,2086
+파지 실패,slow,direct move,2128

@@ -1,0 +1,13 @@
+/cache/
+/models/
+/logs/
+/artifact_manifest.csv
+*.npz
+*.joblib
+*.pt
+*.sqlite3
+/*_o[1-5]_classes.csv
+/*_o[1-5]_metrics.csv
+/*_o[1-5]_resources.csv
+/*_o[1-5]_thresholds.csv
+/*_o[1-5]_trials.csv

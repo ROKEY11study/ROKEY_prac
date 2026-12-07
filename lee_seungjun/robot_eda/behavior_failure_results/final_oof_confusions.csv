@@ -1,0 +1,901 @@
+﻿model,actual,predicted,count
+Optuna_Boosting_AP,상품 이송,상품 이송,30114
+Optuna_Boosting_AP,상품 이송,상품 이송 실패,0
+Optuna_Boosting_AP,상품 이송,상품 파지,511
+Optuna_Boosting_AP,상품 이송,상품 하역,979
+Optuna_Boosting_AP,상품 이송,이송 위치로 이동,1104
+Optuna_Boosting_AP,상품 이송,파지 실패,1675
+Optuna_Boosting_AP,상품 이송 실패,상품 이송,481
+Optuna_Boosting_AP,상품 이송 실패,상품 이송 실패,0
+Optuna_Boosting_AP,상품 이송 실패,상품 파지,3
+Optuna_Boosting_AP,상품 이송 실패,상품 하역,22
+Optuna_Boosting_AP,상품 이송 실패,이송 위치로 이동,0
+Optuna_Boosting_AP,상품 이송 실패,파지 실패,1
+Optuna_Boosting_AP,상품 파지,상품 이송,908
+Optuna_Boosting_AP,상품 파지,상품 이송 실패,0
+Optuna_Boosting_AP,상품 파지,상품 파지,38175
+Optuna_Boosting_AP,상품 파지,상품 하역,0
+Optuna_Boosting_AP,상품 파지,이송 위치로 이동,2692
+Optuna_Boosting_AP,상품 파지,파지 실패,1512
+Optuna_Boosting_AP,상품 하역,상품 이송,878
+Optuna_Boosting_AP,상품 하역,상품 이송 실패,0
+Optuna_Boosting_AP,상품 하역,상품 파지,0
+Optuna_Boosting_AP,상품 하역,상품 하역,11774
+Optuna_Boosting_AP,상품 하역,이송 위치로 이동,0
+Optuna_Boosting_AP,상품 하역,파지 실패,0
+Optuna_Boosting_AP,이송 위치로 이동,상품 이송,94
+Optuna_Boosting_AP,이송 위치로 이동,상품 이송 실패,0
+Optuna_Boosting_AP,이송 위치로 이동,상품 파지,4062
+Optuna_Boosting_AP,이송 위치로 이동,상품 하역,0
+Optuna_Boosting_AP,이송 위치로 이동,이송 위치로 이동,32756
+Optuna_Boosting_AP,이송 위치로 이동,파지 실패,924
+Optuna_Boosting_AP,파지 실패,상품 이송,110
+Optuna_Boosting_AP,파지 실패,상품 이송 실패,0
+Optuna_Boosting_AP,파지 실패,상품 파지,9890
+Optuna_Boosting_AP,파지 실패,상품 하역,0
+Optuna_Boosting_AP,파지 실패,이송 위치로 이동,1452
+Optuna_Boosting_AP,파지 실패,파지 실패,7361
+Stacking,상품 이송,상품 이송,31368
+Stacking,상품 이송,상품 이송 실패,1
+Stacking,상품 이송,상품 파지,726
+Stacking,상품 이송,상품 하역,947
+Stacking,상품 이송,이송 위치로 이동,111
+Stacking,상품 이송,파지 실패,1230
+Stacking,상품 이송 실패,상품 이송,480
+Stacking,상품 이송 실패,상품 이송 실패,0
+Stacking,상품 이송 실패,상품 파지,3
+Stacking,상품 이송 실패,상품 하역,23
+Stacking,상품 이송 실패,이송 위치로 이동,0
+Stacking,상품 이송 실패,파지 실패,1
+Stacking,상품 파지,상품 이송,1167
+Stacking,상품 파지,상품 이송 실패,0
+Stacking,상품 파지,상품 파지,37517
+Stacking,상품 파지,상품 하역,0
+Stacking,상품 파지,이송 위치로 이동,1973
+Stacking,상품 파지,파지 실패,2630
+Stacking,상품 하역,상품 이송,860
+Stacking,상품 하역,상품 이송 실패,0
+Stacking,상품 하역,상품 파지,0
+Stacking,상품 하역,상품 하역,11792
+Stacking,상품 하역,이송 위치로 이동,0
+Stacking,상품 하역,파지 실패,0
+Stacking,이송 위치로 이동,상품 이송,46
+Stacking,이송 위치로 이동,상품 이송 실패,0
+Stacking,이송 위치로 이동,상품 파지,4575
+Stacking,이송 위치로 이동,상품 하역,0
+Stacking,이송 위치로 이동,이송 위치로 이동,32713
+Stacking,이송 위치로 이동,파지 실패,502
+Stacking,파지 실패,상품 이송,289
+Stacking,파지 실패,상품 이송 실패,0
+Stacking,파지 실패,상품 파지,8859
+Stacking,파지 실패,상품 하역,0
+Stacking,파지 실패,이송 위치로 이동,149
+Stacking,파지 실패,파지 실패,9516
+Optuna_Boosting_F1,상품 이송,상품 이송,31239
+Optuna_Boosting_F1,상품 이송,상품 이송 실패,29
+Optuna_Boosting_F1,상품 이송,상품 파지,367
+Optuna_Boosting_F1,상품 이송,상품 하역,869
+Optuna_Boosting_F1,상품 이송,이송 위치로 이동,294
+Optuna_Boosting_F1,상품 이송,파지 실패,1585
+Optuna_Boosting_F1,상품 이송 실패,상품 이송,482
+Optuna_Boosting_F1,상품 이송 실패,상품 이송 실패,3
+Optuna_Boosting_F1,상품 이송 실패,상품 파지,2
+Optuna_Boosting_F1,상품 이송 실패,상품 하역,19
+Optuna_Boosting_F1,상품 이송 실패,이송 위치로 이동,0
+Optuna_Boosting_F1,상품 이송 실패,파지 실패,1
+Optuna_Boosting_F1,상품 파지,상품 이송,1122
+Optuna_Boosting_F1,상품 파지,상품 이송 실패,2
+Optuna_Boosting_F1,상품 파지,상품 파지,37653
+Optuna_Boosting_F1,상품 파지,상품 하역,0
+Optuna_Boosting_F1,상품 파지,이송 위치로 이동,2140
+Optuna_Boosting_F1,상품 파지,파지 실패,2370
+Optuna_Boosting_F1,상품 하역,상품 이송,938
+Optuna_Boosting_F1,상품 하역,상품 이송 실패,0
+Optuna_Boosting_F1,상품 하역,상품 파지,0
+Optuna_Boosting_F1,상품 하역,상품 하역,11714
+Optuna_Boosting_F1,상품 하역,이송 위치로 이동,0
+Optuna_Boosting_F1,상품 하역,파지 실패,0
+Optuna_Boosting_F1,이송 위치로 이동,상품 이송,80
+Optuna_Boosting_F1,이송 위치로 이동,상품 이송 실패,0
+Optuna_Boosting_F1,이송 위치로 이동,상품 파지,4221
+Optuna_Boosting_F1,이송 위치로 이동,상품 하역,0
+Optuna_Boosting_F1,이송 위치로 이동,이송 위치로 이동,32878
+Optuna_Boosting_F1,이송 위치로 이동,파지 실패,657
+Optuna_Boosting_F1,파지 실패,상품 이송,167
+Optuna_Boosting_F1,파지 실패,상품 이송 실패,0
+Optuna_Boosting_F1,파지 실패,상품 파지,9041
+Optuna_Boosting_F1,파지 실패,상품 하역,0
+Optuna_Boosting_F1,파지 실패,이송 위치로 이동,381
+Optuna_Boosting_F1,파지 실패,파지 실패,9224
+MLP_base,상품 이송,상품 이송,25893
+MLP_base,상품 이송,상품 이송 실패,0
+MLP_base,상품 이송,상품 파지,43
+MLP_base,상품 이송,상품 하역,3904
+MLP_base,상품 이송,이송 위치로 이동,4074
+MLP_base,상품 이송,파지 실패,469
+MLP_base,상품 이송 실패,상품 이송,445
+MLP_base,상품 이송 실패,상품 이송 실패,0
+MLP_base,상품 이송 실패,상품 파지,2
+MLP_base,상품 이송 실패,상품 하역,54
+MLP_base,상품 이송 실패,이송 위치로 이동,5
+MLP_base,상품 이송 실패,파지 실패,1
+MLP_base,상품 파지,상품 이송,603
+MLP_base,상품 파지,상품 이송 실패,0
+MLP_base,상품 파지,상품 파지,36273
+MLP_base,상품 파지,상품 하역,4
+MLP_base,상품 파지,이송 위치로 이동,5622
+MLP_base,상품 파지,파지 실패,785
+MLP_base,상품 하역,상품 이송,280
+MLP_base,상품 하역,상품 이송 실패,0
+MLP_base,상품 하역,상품 파지,0
+MLP_base,상품 하역,상품 하역,12372
+MLP_base,상품 하역,이송 위치로 이동,0
+MLP_base,상품 하역,파지 실패,0
+MLP_base,이송 위치로 이동,상품 이송,4
+MLP_base,이송 위치로 이동,상품 이송 실패,0
+MLP_base,이송 위치로 이동,상품 파지,3265
+MLP_base,이송 위치로 이동,상품 하역,0
+MLP_base,이송 위치로 이동,이송 위치로 이동,34369
+MLP_base,이송 위치로 이동,파지 실패,198
+MLP_base,파지 실패,상품 이송,14
+MLP_base,파지 실패,상품 이송 실패,0
+MLP_base,파지 실패,상품 파지,8511
+MLP_base,파지 실패,상품 하역,0
+MLP_base,파지 실패,이송 위치로 이동,9163
+MLP_base,파지 실패,파지 실패,1125
+Ablation_knn_uniform,상품 이송,상품 이송,31272
+Ablation_knn_uniform,상품 이송,상품 이송 실패,0
+Ablation_knn_uniform,상품 이송,상품 파지,382
+Ablation_knn_uniform,상품 이송,상품 하역,889
+Ablation_knn_uniform,상품 이송,이송 위치로 이동,492
+Ablation_knn_uniform,상품 이송,파지 실패,1348
+Ablation_knn_uniform,상품 이송 실패,상품 이송,484
+Ablation_knn_uniform,상품 이송 실패,상품 이송 실패,0
+Ablation_knn_uniform,상품 이송 실패,상품 파지,4
+Ablation_knn_uniform,상품 이송 실패,상품 하역,17
+Ablation_knn_uniform,상품 이송 실패,이송 위치로 이동,1
+Ablation_knn_uniform,상품 이송 실패,파지 실패,1
+Ablation_knn_uniform,상품 파지,상품 이송,1173
+Ablation_knn_uniform,상품 파지,상품 이송 실패,0
+Ablation_knn_uniform,상품 파지,상품 파지,37312
+Ablation_knn_uniform,상품 파지,상품 하역,0
+Ablation_knn_uniform,상품 파지,이송 위치로 이동,2388
+Ablation_knn_uniform,상품 파지,파지 실패,2414
+Ablation_knn_uniform,상품 하역,상품 이송,943
+Ablation_knn_uniform,상품 하역,상품 이송 실패,0
+Ablation_knn_uniform,상품 하역,상품 파지,0
+Ablation_knn_uniform,상품 하역,상품 하역,11709
+Ablation_knn_uniform,상품 하역,이송 위치로 이동,0
+Ablation_knn_uniform,상품 하역,파지 실패,0
+Ablation_knn_uniform,이송 위치로 이동,상품 이송,73
+Ablation_knn_uniform,이송 위치로 이동,상품 이송 실패,0
+Ablation_knn_uniform,이송 위치로 이동,상품 파지,4117
+Ablation_knn_uniform,이송 위치로 이동,상품 하역,0
+Ablation_knn_uniform,이송 위치로 이동,이송 위치로 이동,33007
+Ablation_knn_uniform,이송 위치로 이동,파지 실패,639
+Ablation_knn_uniform,파지 실패,상품 이송,379
+Ablation_knn_uniform,파지 실패,상품 이송 실패,0
+Ablation_knn_uniform,파지 실패,상품 파지,9070
+Ablation_knn_uniform,파지 실패,상품 하역,0
+Ablation_knn_uniform,파지 실패,이송 위치로 이동,396
+Ablation_knn_uniform,파지 실패,파지 실패,8968
+Ensemble_soft,상품 이송,상품 이송,30690
+Ensemble_soft,상품 이송,상품 이송 실패,4
+Ensemble_soft,상품 이송,상품 파지,214
+Ensemble_soft,상품 이송,상품 하역,1187
+Ensemble_soft,상품 이송,이송 위치로 이동,512
+Ensemble_soft,상품 이송,파지 실패,1776
+Ensemble_soft,상품 이송 실패,상품 이송,478
+Ensemble_soft,상품 이송 실패,상품 이송 실패,0
+Ensemble_soft,상품 이송 실패,상품 파지,2
+Ensemble_soft,상품 이송 실패,상품 하역,26
+Ensemble_soft,상품 이송 실패,이송 위치로 이동,0
+Ensemble_soft,상품 이송 실패,파지 실패,1
+Ensemble_soft,상품 파지,상품 이송,1029
+Ensemble_soft,상품 파지,상품 이송 실패,0
+Ensemble_soft,상품 파지,상품 파지,37531
+Ensemble_soft,상품 파지,상품 하역,0
+Ensemble_soft,상품 파지,이송 위치로 이동,2394
+Ensemble_soft,상품 파지,파지 실패,2333
+Ensemble_soft,상품 하역,상품 이송,729
+Ensemble_soft,상품 하역,상품 이송 실패,0
+Ensemble_soft,상품 하역,상품 파지,0
+Ensemble_soft,상품 하역,상품 하역,11923
+Ensemble_soft,상품 하역,이송 위치로 이동,0
+Ensemble_soft,상품 하역,파지 실패,0
+Ensemble_soft,이송 위치로 이동,상품 이송,32
+Ensemble_soft,이송 위치로 이동,상품 이송 실패,0
+Ensemble_soft,이송 위치로 이동,상품 파지,3896
+Ensemble_soft,이송 위치로 이동,상품 하역,0
+Ensemble_soft,이송 위치로 이동,이송 위치로 이동,33120
+Ensemble_soft,이송 위치로 이동,파지 실패,788
+Ensemble_soft,파지 실패,상품 이송,73
+Ensemble_soft,파지 실패,상품 이송 실패,0
+Ensemble_soft,파지 실패,상품 파지,8903
+Ensemble_soft,파지 실패,상품 하역,0
+Ensemble_soft,파지 실패,이송 위치로 이동,421
+Ensemble_soft,파지 실패,파지 실패,9416
+Ablation_mahalanobis,상품 이송,상품 이송,31197
+Ablation_mahalanobis,상품 이송,상품 이송 실패,0
+Ablation_mahalanobis,상품 이송,상품 파지,399
+Ablation_mahalanobis,상품 이송,상품 하역,957
+Ablation_mahalanobis,상품 이송,이송 위치로 이동,432
+Ablation_mahalanobis,상품 이송,파지 실패,1398
+Ablation_mahalanobis,상품 이송 실패,상품 이송,483
+Ablation_mahalanobis,상품 이송 실패,상품 이송 실패,0
+Ablation_mahalanobis,상품 이송 실패,상품 파지,4
+Ablation_mahalanobis,상품 이송 실패,상품 하역,19
+Ablation_mahalanobis,상품 이송 실패,이송 위치로 이동,0
+Ablation_mahalanobis,상품 이송 실패,파지 실패,1
+Ablation_mahalanobis,상품 파지,상품 이송,1173
+Ablation_mahalanobis,상품 파지,상품 이송 실패,0
+Ablation_mahalanobis,상품 파지,상품 파지,37247
+Ablation_mahalanobis,상품 파지,상품 하역,0
+Ablation_mahalanobis,상품 파지,이송 위치로 이동,2296
+Ablation_mahalanobis,상품 파지,파지 실패,2571
+Ablation_mahalanobis,상품 하역,상품 이송,940
+Ablation_mahalanobis,상품 하역,상품 이송 실패,0
+Ablation_mahalanobis,상품 하역,상품 파지,0
+Ablation_mahalanobis,상품 하역,상품 하역,11712
+Ablation_mahalanobis,상품 하역,이송 위치로 이동,0
+Ablation_mahalanobis,상품 하역,파지 실패,0
+Ablation_mahalanobis,이송 위치로 이동,상품 이송,70
+Ablation_mahalanobis,이송 위치로 이동,상품 이송 실패,0
+Ablation_mahalanobis,이송 위치로 이동,상품 파지,4147
+Ablation_mahalanobis,이송 위치로 이동,상품 하역,0
+Ablation_mahalanobis,이송 위치로 이동,이송 위치로 이동,32935
+Ablation_mahalanobis,이송 위치로 이동,파지 실패,684
+Ablation_mahalanobis,파지 실패,상품 이송,412
+Ablation_mahalanobis,파지 실패,상품 이송 실패,0
+Ablation_mahalanobis,파지 실패,상품 파지,8968
+Ablation_mahalanobis,파지 실패,상품 하역,0
+Ablation_mahalanobis,파지 실패,이송 위치로 이동,415
+Ablation_mahalanobis,파지 실패,파지 실패,9018
+Ensemble_hard,상품 이송,상품 이송,30684
+Ensemble_hard,상품 이송,상품 이송 실패,5
+Ensemble_hard,상품 이송,상품 파지,218
+Ensemble_hard,상품 이송,상품 하역,1110
+Ensemble_hard,상품 이송,이송 위치로 이동,677
+Ensemble_hard,상품 이송,파지 실패,1689
+Ensemble_hard,상품 이송 실패,상품 이송,478
+Ensemble_hard,상품 이송 실패,상품 이송 실패,0
+Ensemble_hard,상품 이송 실패,상품 파지,2
+Ensemble_hard,상품 이송 실패,상품 하역,25
+Ensemble_hard,상품 이송 실패,이송 위치로 이동,1
+Ensemble_hard,상품 이송 실패,파지 실패,1
+Ensemble_hard,상품 파지,상품 이송,997
+Ensemble_hard,상품 파지,상품 이송 실패,1
+Ensemble_hard,상품 파지,상품 파지,37464
+Ensemble_hard,상품 파지,상품 하역,0
+Ensemble_hard,상품 파지,이송 위치로 이동,2570
+Ensemble_hard,상품 파지,파지 실패,2255
+Ensemble_hard,상품 하역,상품 이송,774
+Ensemble_hard,상품 하역,상품 이송 실패,0
+Ensemble_hard,상품 하역,상품 파지,0
+Ensemble_hard,상품 하역,상품 하역,11878
+Ensemble_hard,상품 하역,이송 위치로 이동,0
+Ensemble_hard,상품 하역,파지 실패,0
+Ensemble_hard,이송 위치로 이동,상품 이송,35
+Ensemble_hard,이송 위치로 이동,상품 이송 실패,0
+Ensemble_hard,이송 위치로 이동,상품 파지,3888
+Ensemble_hard,이송 위치로 이동,상품 하역,0
+Ensemble_hard,이송 위치로 이동,이송 위치로 이동,33250
+Ensemble_hard,이송 위치로 이동,파지 실패,663
+Ensemble_hard,파지 실패,상품 이송,73
+Ensemble_hard,파지 실패,상품 이송 실패,0
+Ensemble_hard,파지 실패,상품 파지,8888
+Ensemble_hard,파지 실패,상품 하역,0
+Ensemble_hard,파지 실패,이송 위치로 이동,646
+Ensemble_hard,파지 실패,파지 실패,9206
+Ablation_combined,상품 이송,상품 이송,30842
+Ablation_combined,상품 이송,상품 이송 실패,67
+Ablation_combined,상품 이송,상품 파지,341
+Ablation_combined,상품 이송,상품 하역,1034
+Ablation_combined,상품 이송,이송 위치로 이동,540
+Ablation_combined,상품 이송,파지 실패,1559
+Ablation_combined,상품 이송 실패,상품 이송,469
+Ablation_combined,상품 이송 실패,상품 이송 실패,8
+Ablation_combined,상품 이송 실패,상품 파지,5
+Ablation_combined,상품 이송 실패,상품 하역,23
+Ablation_combined,상품 이송 실패,이송 위치로 이동,1
+Ablation_combined,상품 이송 실패,파지 실패,1
+Ablation_combined,상품 파지,상품 이송,1087
+Ablation_combined,상품 파지,상품 이송 실패,2
+Ablation_combined,상품 파지,상품 파지,36311
+Ablation_combined,상품 파지,상품 하역,0
+Ablation_combined,상품 파지,이송 위치로 이동,2344
+Ablation_combined,상품 파지,파지 실패,3543
+Ablation_combined,상품 하역,상품 이송,857
+Ablation_combined,상품 하역,상품 이송 실패,0
+Ablation_combined,상품 하역,상품 파지,0
+Ablation_combined,상품 하역,상품 하역,11795
+Ablation_combined,상품 하역,이송 위치로 이동,0
+Ablation_combined,상품 하역,파지 실패,0
+Ablation_combined,이송 위치로 이동,상품 이송,56
+Ablation_combined,이송 위치로 이동,상품 이송 실패,0
+Ablation_combined,이송 위치로 이동,상품 파지,3927
+Ablation_combined,이송 위치로 이동,상품 하역,0
+Ablation_combined,이송 위치로 이동,이송 위치로 이동,32942
+Ablation_combined,이송 위치로 이동,파지 실패,911
+Ablation_combined,파지 실패,상품 이송,256
+Ablation_combined,파지 실패,상품 이송 실패,0
+Ablation_combined,파지 실패,상품 파지,8369
+Ablation_combined,파지 실패,상품 하역,0
+Ablation_combined,파지 실패,이송 위치로 이동,342
+Ablation_combined,파지 실패,파지 실패,9846
+F1_extensions,상품 이송,상품 이송,31090
+F1_extensions,상품 이송,상품 이송 실패,143
+F1_extensions,상품 이송,상품 파지,332
+F1_extensions,상품 이송,상품 하역,946
+F1_extensions,상품 이송,이송 위치로 이동,241
+F1_extensions,상품 이송,파지 실패,1631
+F1_extensions,상품 이송 실패,상품 이송,472
+F1_extensions,상품 이송 실패,상품 이송 실패,11
+F1_extensions,상품 이송 실패,상품 파지,0
+F1_extensions,상품 이송 실패,상품 하역,23
+F1_extensions,상품 이송 실패,이송 위치로 이동,0
+F1_extensions,상품 이송 실패,파지 실패,1
+F1_extensions,상품 파지,상품 이송,1143
+F1_extensions,상품 파지,상품 이송 실패,19
+F1_extensions,상품 파지,상품 파지,36811
+F1_extensions,상품 파지,상품 하역,0
+F1_extensions,상품 파지,이송 위치로 이동,2077
+F1_extensions,상품 파지,파지 실패,3237
+F1_extensions,상품 하역,상품 이송,884
+F1_extensions,상품 하역,상품 이송 실패,0
+F1_extensions,상품 하역,상품 파지,0
+F1_extensions,상품 하역,상품 하역,11768
+F1_extensions,상품 하역,이송 위치로 이동,0
+F1_extensions,상품 하역,파지 실패,0
+F1_extensions,이송 위치로 이동,상품 이송,88
+F1_extensions,이송 위치로 이동,상품 이송 실패,10
+F1_extensions,이송 위치로 이동,상품 파지,4170
+F1_extensions,이송 위치로 이동,상품 하역,0
+F1_extensions,이송 위치로 이동,이송 위치로 이동,32761
+F1_extensions,이송 위치로 이동,파지 실패,807
+F1_extensions,파지 실패,상품 이송,137
+F1_extensions,파지 실패,상품 이송 실패,28
+F1_extensions,파지 실패,상품 파지,8444
+F1_extensions,파지 실패,상품 하역,0
+F1_extensions,파지 실패,이송 위치로 이동,316
+F1_extensions,파지 실패,파지 실패,9888
+Ablation_class_weight,상품 이송,상품 이송,30502
+Ablation_class_weight,상품 이송,상품 이송 실패,292
+Ablation_class_weight,상품 이송,상품 파지,267
+Ablation_class_weight,상품 이송,상품 하역,1167
+Ablation_class_weight,상품 이송,이송 위치로 이동,480
+Ablation_class_weight,상품 이송,파지 실패,1675
+Ablation_class_weight,상품 이송 실패,상품 이송,445
+Ablation_class_weight,상품 이송 실패,상품 이송 실패,31
+Ablation_class_weight,상품 이송 실패,상품 파지,4
+Ablation_class_weight,상품 이송 실패,상품 하역,25
+Ablation_class_weight,상품 이송 실패,이송 위치로 이동,1
+Ablation_class_weight,상품 이송 실패,파지 실패,1
+Ablation_class_weight,상품 파지,상품 이송,1069
+Ablation_class_weight,상품 파지,상품 이송 실패,5
+Ablation_class_weight,상품 파지,상품 파지,33942
+Ablation_class_weight,상품 파지,상품 하역,0
+Ablation_class_weight,상품 파지,이송 위치로 이동,2446
+Ablation_class_weight,상품 파지,파지 실패,5825
+Ablation_class_weight,상품 하역,상품 이송,762
+Ablation_class_weight,상품 하역,상품 이송 실패,1
+Ablation_class_weight,상품 하역,상품 파지,0
+Ablation_class_weight,상품 하역,상품 하역,11889
+Ablation_class_weight,상품 하역,이송 위치로 이동,0
+Ablation_class_weight,상품 하역,파지 실패,0
+Ablation_class_weight,이송 위치로 이동,상품 이송,51
+Ablation_class_weight,이송 위치로 이동,상품 이송 실패,0
+Ablation_class_weight,이송 위치로 이동,상품 파지,3643
+Ablation_class_weight,이송 위치로 이동,상품 하역,0
+Ablation_class_weight,이송 위치로 이동,이송 위치로 이동,32988
+Ablation_class_weight,이송 위치로 이동,파지 실패,1154
+Ablation_class_weight,파지 실패,상품 이송,177
+Ablation_class_weight,파지 실패,상품 이송 실패,0
+Ablation_class_weight,파지 실패,상품 파지,7013
+Ablation_class_weight,파지 실패,상품 하역,0
+Ablation_class_weight,파지 실패,이송 위치로 이동,311
+Ablation_class_weight,파지 실패,파지 실패,11312
+Ablation_GMM_features,상품 이송,상품 이송,31321
+Ablation_GMM_features,상품 이송,상품 이송 실패,0
+Ablation_GMM_features,상품 이송,상품 파지,396
+Ablation_GMM_features,상품 이송,상품 하역,897
+Ablation_GMM_features,상품 이송,이송 위치로 이동,416
+Ablation_GMM_features,상품 이송,파지 실패,1353
+Ablation_GMM_features,상품 이송 실패,상품 이송,486
+Ablation_GMM_features,상품 이송 실패,상품 이송 실패,0
+Ablation_GMM_features,상품 이송 실패,상품 파지,0
+Ablation_GMM_features,상품 이송 실패,상품 하역,20
+Ablation_GMM_features,상품 이송 실패,이송 위치로 이동,0
+Ablation_GMM_features,상품 이송 실패,파지 실패,1
+Ablation_GMM_features,상품 파지,상품 이송,1200
+Ablation_GMM_features,상품 파지,상품 이송 실패,0
+Ablation_GMM_features,상품 파지,상품 파지,37338
+Ablation_GMM_features,상품 파지,상품 하역,0
+Ablation_GMM_features,상품 파지,이송 위치로 이동,2397
+Ablation_GMM_features,상품 파지,파지 실패,2352
+Ablation_GMM_features,상품 하역,상품 이송,947
+Ablation_GMM_features,상품 하역,상품 이송 실패,0
+Ablation_GMM_features,상품 하역,상품 파지,0
+Ablation_GMM_features,상품 하역,상품 하역,11705
+Ablation_GMM_features,상품 하역,이송 위치로 이동,0
+Ablation_GMM_features,상품 하역,파지 실패,0
+Ablation_GMM_features,이송 위치로 이동,상품 이송,70
+Ablation_GMM_features,이송 위치로 이동,상품 이송 실패,0
+Ablation_GMM_features,이송 위치로 이동,상품 파지,4130
+Ablation_GMM_features,이송 위치로 이동,상품 하역,0
+Ablation_GMM_features,이송 위치로 이동,이송 위치로 이동,32990
+Ablation_GMM_features,이송 위치로 이동,파지 실패,646
+Ablation_GMM_features,파지 실패,상품 이송,378
+Ablation_GMM_features,파지 실패,상품 이송 실패,0
+Ablation_GMM_features,파지 실패,상품 파지,9247
+Ablation_GMM_features,파지 실패,상품 하역,0
+Ablation_GMM_features,파지 실패,이송 위치로 이동,436
+Ablation_GMM_features,파지 실패,파지 실패,8752
+Optuna_KNN_AP,상품 이송,상품 이송,26532
+Optuna_KNN_AP,상품 이송,상품 이송 실패,3839
+Optuna_KNN_AP,상품 이송,상품 파지,238
+Optuna_KNN_AP,상품 이송,상품 하역,1353
+Optuna_KNN_AP,상품 이송,이송 위치로 이동,471
+Optuna_KNN_AP,상품 이송,파지 실패,1950
+Optuna_KNN_AP,상품 이송 실패,상품 이송,299
+Optuna_KNN_AP,상품 이송 실패,상품 이송 실패,173
+Optuna_KNN_AP,상품 이송 실패,상품 파지,5
+Optuna_KNN_AP,상품 이송 실패,상품 하역,29
+Optuna_KNN_AP,상품 이송 실패,이송 위치로 이동,0
+Optuna_KNN_AP,상품 이송 실패,파지 실패,1
+Optuna_KNN_AP,상품 파지,상품 이송,904
+Optuna_KNN_AP,상품 파지,상품 이송 실패,122
+Optuna_KNN_AP,상품 파지,상품 파지,32806
+Optuna_KNN_AP,상품 파지,상품 하역,0
+Optuna_KNN_AP,상품 파지,이송 위치로 이동,2194
+Optuna_KNN_AP,상품 파지,파지 실패,7261
+Optuna_KNN_AP,상품 하역,상품 이송,595
+Optuna_KNN_AP,상품 하역,상품 이송 실패,207
+Optuna_KNN_AP,상품 하역,상품 파지,0
+Optuna_KNN_AP,상품 하역,상품 하역,11850
+Optuna_KNN_AP,상품 하역,이송 위치로 이동,0
+Optuna_KNN_AP,상품 하역,파지 실패,0
+Optuna_KNN_AP,이송 위치로 이동,상품 이송,36
+Optuna_KNN_AP,이송 위치로 이동,상품 이송 실패,8
+Optuna_KNN_AP,이송 위치로 이동,상품 파지,3510
+Optuna_KNN_AP,이송 위치로 이동,상품 하역,0
+Optuna_KNN_AP,이송 위치로 이동,이송 위치로 이동,32759
+Optuna_KNN_AP,이송 위치로 이동,파지 실패,1523
+Optuna_KNN_AP,파지 실패,상품 이송,85
+Optuna_KNN_AP,파지 실패,상품 이송 실패,19
+Optuna_KNN_AP,파지 실패,상품 파지,6367
+Optuna_KNN_AP,파지 실패,상품 하역,0
+Optuna_KNN_AP,파지 실패,이송 위치로 이동,247
+Optuna_KNN_AP,파지 실패,파지 실패,12095
+Optuna_KNN_F1,상품 이송,상품 이송,30842
+Optuna_KNN_F1,상품 이송,상품 이송 실패,67
+Optuna_KNN_F1,상품 이송,상품 파지,341
+Optuna_KNN_F1,상품 이송,상품 하역,1034
+Optuna_KNN_F1,상품 이송,이송 위치로 이동,540
+Optuna_KNN_F1,상품 이송,파지 실패,1559
+Optuna_KNN_F1,상품 이송 실패,상품 이송,469
+Optuna_KNN_F1,상품 이송 실패,상품 이송 실패,8
+Optuna_KNN_F1,상품 이송 실패,상품 파지,5
+Optuna_KNN_F1,상품 이송 실패,상품 하역,23
+Optuna_KNN_F1,상품 이송 실패,이송 위치로 이동,1
+Optuna_KNN_F1,상품 이송 실패,파지 실패,1
+Optuna_KNN_F1,상품 파지,상품 이송,1087
+Optuna_KNN_F1,상품 파지,상품 이송 실패,2
+Optuna_KNN_F1,상품 파지,상품 파지,36311
+Optuna_KNN_F1,상품 파지,상품 하역,0
+Optuna_KNN_F1,상품 파지,이송 위치로 이동,2344
+Optuna_KNN_F1,상품 파지,파지 실패,3543
+Optuna_KNN_F1,상품 하역,상품 이송,857
+Optuna_KNN_F1,상품 하역,상품 이송 실패,0
+Optuna_KNN_F1,상품 하역,상품 파지,0
+Optuna_KNN_F1,상품 하역,상품 하역,11795
+Optuna_KNN_F1,상품 하역,이송 위치로 이동,0
+Optuna_KNN_F1,상품 하역,파지 실패,0
+Optuna_KNN_F1,이송 위치로 이동,상품 이송,56
+Optuna_KNN_F1,이송 위치로 이동,상품 이송 실패,0
+Optuna_KNN_F1,이송 위치로 이동,상품 파지,3927
+Optuna_KNN_F1,이송 위치로 이동,상품 하역,0
+Optuna_KNN_F1,이송 위치로 이동,이송 위치로 이동,32942
+Optuna_KNN_F1,이송 위치로 이동,파지 실패,911
+Optuna_KNN_F1,파지 실패,상품 이송,256
+Optuna_KNN_F1,파지 실패,상품 이송 실패,0
+Optuna_KNN_F1,파지 실패,상품 파지,8369
+Optuna_KNN_F1,파지 실패,상품 하역,0
+Optuna_KNN_F1,파지 실패,이송 위치로 이동,342
+Optuna_KNN_F1,파지 실패,파지 실패,9846
+Nested_final_AP,상품 이송,상품 이송,20611
+Nested_final_AP,상품 이송,상품 이송 실패,5413
+Nested_final_AP,상품 이송,상품 파지,190
+Nested_final_AP,상품 이송,상품 하역,3916
+Nested_final_AP,상품 이송,이송 위치로 이동,685
+Nested_final_AP,상품 이송,파지 실패,3568
+Nested_final_AP,상품 이송 실패,상품 이송,163
+Nested_final_AP,상품 이송 실패,상품 이송 실패,282
+Nested_final_AP,상품 이송 실패,상품 파지,3
+Nested_final_AP,상품 이송 실패,상품 하역,55
+Nested_final_AP,상품 이송 실패,이송 위치로 이동,1
+Nested_final_AP,상품 이송 실패,파지 실패,3
+Nested_final_AP,상품 파지,상품 이송,458
+Nested_final_AP,상품 파지,상품 이송 실패,198
+Nested_final_AP,상품 파지,상품 파지,32418
+Nested_final_AP,상품 파지,상품 하역,3
+Nested_final_AP,상품 파지,이송 위치로 이동,1442
+Nested_final_AP,상품 파지,파지 실패,8768
+Nested_final_AP,상품 하역,상품 이송,324
+Nested_final_AP,상품 하역,상품 이송 실패,15
+Nested_final_AP,상품 하역,상품 파지,0
+Nested_final_AP,상품 하역,상품 하역,12313
+Nested_final_AP,상품 하역,이송 위치로 이동,0
+Nested_final_AP,상품 하역,파지 실패,0
+Nested_final_AP,이송 위치로 이동,상품 이송,17
+Nested_final_AP,이송 위치로 이동,상품 이송 실패,3
+Nested_final_AP,이송 위치로 이동,상품 파지,3237
+Nested_final_AP,이송 위치로 이동,상품 하역,0
+Nested_final_AP,이송 위치로 이동,이송 위치로 이동,26732
+Nested_final_AP,이송 위치로 이동,파지 실패,7847
+Nested_final_AP,파지 실패,상품 이송,9
+Nested_final_AP,파지 실패,상품 이송 실패,11
+Nested_final_AP,파지 실패,상품 파지,6312
+Nested_final_AP,파지 실패,상품 하역,0
+Nested_final_AP,파지 실패,이송 위치로 이동,608
+Nested_final_AP,파지 실패,파지 실패,11873
+Baseline_KNN,상품 이송,상품 이송,30427
+Baseline_KNN,상품 이송,상품 이송 실패,0
+Baseline_KNN,상품 이송,상품 파지,372
+Baseline_KNN,상품 이송,상품 하역,1348
+Baseline_KNN,상품 이송,이송 위치로 이동,558
+Baseline_KNN,상품 이송,파지 실패,1678
+Baseline_KNN,상품 이송 실패,상품 이송,472
+Baseline_KNN,상품 이송 실패,상품 이송 실패,0
+Baseline_KNN,상품 이송 실패,상품 파지,4
+Baseline_KNN,상품 이송 실패,상품 하역,29
+Baseline_KNN,상품 이송 실패,이송 위치로 이동,1
+Baseline_KNN,상품 이송 실패,파지 실패,1
+Baseline_KNN,상품 파지,상품 이송,1024
+Baseline_KNN,상품 파지,상품 이송 실패,0
+Baseline_KNN,상품 파지,상품 파지,37274
+Baseline_KNN,상품 파지,상품 하역,0
+Baseline_KNN,상품 파지,이송 위치로 이동,2421
+Baseline_KNN,상품 파지,파지 실패,2568
+Baseline_KNN,상품 하역,상품 이송,766
+Baseline_KNN,상품 하역,상품 이송 실패,0
+Baseline_KNN,상품 하역,상품 파지,0
+Baseline_KNN,상품 하역,상품 하역,11886
+Baseline_KNN,상품 하역,이송 위치로 이동,0
+Baseline_KNN,상품 하역,파지 실패,0
+Baseline_KNN,이송 위치로 이동,상품 이송,67
+Baseline_KNN,이송 위치로 이동,상품 이송 실패,0
+Baseline_KNN,이송 위치로 이동,상품 파지,4106
+Baseline_KNN,이송 위치로 이동,상품 하역,0
+Baseline_KNN,이송 위치로 이동,이송 위치로 이동,32939
+Baseline_KNN,이송 위치로 이동,파지 실패,724
+Baseline_KNN,파지 실패,상품 이송,237
+Baseline_KNN,파지 실패,상품 이송 실패,0
+Baseline_KNN,파지 실패,상품 파지,9060
+Baseline_KNN,파지 실패,상품 하역,0
+Baseline_KNN,파지 실패,이송 위치로 이동,625
+Baseline_KNN,파지 실패,파지 실패,8891
+AP_screen,상품 이송,상품 이송,29084
+AP_screen,상품 이송,상품 이송 실패,2
+AP_screen,상품 이송,상품 파지,248
+AP_screen,상품 이송,상품 하역,1505
+AP_screen,상품 이송,이송 위치로 이동,3106
+AP_screen,상품 이송,파지 실패,438
+AP_screen,상품 이송 실패,상품 이송,473
+AP_screen,상품 이송 실패,상품 이송 실패,0
+AP_screen,상품 이송 실패,상품 파지,1
+AP_screen,상품 이송 실패,상품 하역,31
+AP_screen,상품 이송 실패,이송 위치로 이동,2
+AP_screen,상품 이송 실패,파지 실패,0
+AP_screen,상품 파지,상품 이송,675
+AP_screen,상품 파지,상품 이송 실패,0
+AP_screen,상품 파지,상품 파지,37410
+AP_screen,상품 파지,상품 하역,0
+AP_screen,상품 파지,이송 위치로 이동,4363
+AP_screen,상품 파지,파지 실패,839
+AP_screen,상품 하역,상품 이송,686
+AP_screen,상품 하역,상품 이송 실패,0
+AP_screen,상품 하역,상품 파지,0
+AP_screen,상품 하역,상품 하역,11966
+AP_screen,상품 하역,이송 위치로 이동,0
+AP_screen,상품 하역,파지 실패,0
+AP_screen,이송 위치로 이동,상품 이송,13
+AP_screen,이송 위치로 이동,상품 이송 실패,0
+AP_screen,이송 위치로 이동,상품 파지,3655
+AP_screen,이송 위치로 이동,상품 하역,0
+AP_screen,이송 위치로 이동,이송 위치로 이동,34023
+AP_screen,이송 위치로 이동,파지 실패,145
+AP_screen,파지 실패,상품 이송,39
+AP_screen,파지 실패,상품 이송 실패,0
+AP_screen,파지 실패,상품 파지,9093
+AP_screen,파지 실패,상품 하역,0
+AP_screen,파지 실패,이송 위치로 이동,6674
+AP_screen,파지 실패,파지 실패,3007
+F1_screen,상품 이송,상품 이송,30502
+F1_screen,상품 이송,상품 이송 실패,292
+F1_screen,상품 이송,상품 파지,267
+F1_screen,상품 이송,상품 하역,1167
+F1_screen,상품 이송,이송 위치로 이동,480
+F1_screen,상품 이송,파지 실패,1675
+F1_screen,상품 이송 실패,상품 이송,445
+F1_screen,상품 이송 실패,상품 이송 실패,31
+F1_screen,상품 이송 실패,상품 파지,4
+F1_screen,상품 이송 실패,상품 하역,25
+F1_screen,상품 이송 실패,이송 위치로 이동,1
+F1_screen,상품 이송 실패,파지 실패,1
+F1_screen,상품 파지,상품 이송,1069
+F1_screen,상품 파지,상품 이송 실패,5
+F1_screen,상품 파지,상품 파지,33942
+F1_screen,상품 파지,상품 하역,0
+F1_screen,상품 파지,이송 위치로 이동,2446
+F1_screen,상품 파지,파지 실패,5825
+F1_screen,상품 하역,상품 이송,762
+F1_screen,상품 하역,상품 이송 실패,1
+F1_screen,상품 하역,상품 파지,0
+F1_screen,상품 하역,상품 하역,11889
+F1_screen,상품 하역,이송 위치로 이동,0
+F1_screen,상품 하역,파지 실패,0
+F1_screen,이송 위치로 이동,상품 이송,51
+F1_screen,이송 위치로 이동,상품 이송 실패,0
+F1_screen,이송 위치로 이동,상품 파지,3643
+F1_screen,이송 위치로 이동,상품 하역,0
+F1_screen,이송 위치로 이동,이송 위치로 이동,32988
+F1_screen,이송 위치로 이동,파지 실패,1154
+F1_screen,파지 실패,상품 이송,177
+F1_screen,파지 실패,상품 이송 실패,0
+F1_screen,파지 실패,상품 파지,7013
+F1_screen,파지 실패,상품 하역,0
+F1_screen,파지 실패,이송 위치로 이동,311
+F1_screen,파지 실패,파지 실패,11312
+Ablation_distance_weight,상품 이송,상품 이송,31260
+Ablation_distance_weight,상품 이송,상품 이송 실패,3
+Ablation_distance_weight,상품 이송,상품 파지,413
+Ablation_distance_weight,상품 이송,상품 하역,906
+Ablation_distance_weight,상품 이송,이송 위치로 이동,460
+Ablation_distance_weight,상품 이송,파지 실패,1341
+Ablation_distance_weight,상품 이송 실패,상품 이송,485
+Ablation_distance_weight,상품 이송 실패,상품 이송 실패,0
+Ablation_distance_weight,상품 이송 실패,상품 파지,4
+Ablation_distance_weight,상품 이송 실패,상품 하역,17
+Ablation_distance_weight,상품 이송 실패,이송 위치로 이동,0
+Ablation_distance_weight,상품 이송 실패,파지 실패,1
+Ablation_distance_weight,상품 파지,상품 이송,1156
+Ablation_distance_weight,상품 파지,상품 이송 실패,0
+Ablation_distance_weight,상품 파지,상품 파지,36988
+Ablation_distance_weight,상품 파지,상품 하역,0
+Ablation_distance_weight,상품 파지,이송 위치로 이동,2490
+Ablation_distance_weight,상품 파지,파지 실패,2653
+Ablation_distance_weight,상품 하역,상품 이송,948
+Ablation_distance_weight,상품 하역,상품 이송 실패,0
+Ablation_distance_weight,상품 하역,상품 파지,0
+Ablation_distance_weight,상품 하역,상품 하역,11704
+Ablation_distance_weight,상품 하역,이송 위치로 이동,0
+Ablation_distance_weight,상품 하역,파지 실패,0
+Ablation_distance_weight,이송 위치로 이동,상품 이송,63
+Ablation_distance_weight,이송 위치로 이동,상품 이송 실패,0
+Ablation_distance_weight,이송 위치로 이동,상품 파지,4002
+Ablation_distance_weight,이송 위치로 이동,상품 하역,0
+Ablation_distance_weight,이송 위치로 이동,이송 위치로 이동,33068
+Ablation_distance_weight,이송 위치로 이동,파지 실패,703
+Ablation_distance_weight,파지 실패,상품 이송,329
+Ablation_distance_weight,파지 실패,상품 이송 실패,0
+Ablation_distance_weight,파지 실패,상품 파지,8874
+Ablation_distance_weight,파지 실패,상품 하역,0
+Ablation_distance_weight,파지 실패,이송 위치로 이동,393
+Ablation_distance_weight,파지 실패,파지 실패,9217
+Nested_final_F1,상품 이송,상품 이송,30988
+Nested_final_F1,상품 이송,상품 이송 실패,180
+Nested_final_F1,상품 이송,상품 파지,338
+Nested_final_F1,상품 이송,상품 하역,971
+Nested_final_F1,상품 이송,이송 위치로 이동,293
+Nested_final_F1,상품 이송,파지 실패,1613
+Nested_final_F1,상품 이송 실패,상품 이송,464
+Nested_final_F1,상품 이송 실패,상품 이송 실패,16
+Nested_final_F1,상품 이송 실패,상품 파지,2
+Nested_final_F1,상품 이송 실패,상품 하역,24
+Nested_final_F1,상품 이송 실패,이송 위치로 이동,0
+Nested_final_F1,상품 이송 실패,파지 실패,1
+Nested_final_F1,상품 파지,상품 이송,1117
+Nested_final_F1,상품 파지,상품 이송 실패,21
+Nested_final_F1,상품 파지,상품 파지,36596
+Nested_final_F1,상품 파지,상품 하역,0
+Nested_final_F1,상품 파지,이송 위치로 이동,2128
+Nested_final_F1,상품 파지,파지 실패,3425
+Nested_final_F1,상품 하역,상품 이송,872
+Nested_final_F1,상품 하역,상품 이송 실패,0
+Nested_final_F1,상품 하역,상품 파지,0
+Nested_final_F1,상품 하역,상품 하역,11780
+Nested_final_F1,상품 하역,이송 위치로 이동,0
+Nested_final_F1,상품 하역,파지 실패,0
+Nested_final_F1,이송 위치로 이동,상품 이송,75
+Nested_final_F1,이송 위치로 이동,상품 이송 실패,10
+Nested_final_F1,이송 위치로 이동,상품 파지,4138
+Nested_final_F1,이송 위치로 이동,상품 하역,0
+Nested_final_F1,이송 위치로 이동,이송 위치로 이동,32789
+Nested_final_F1,이송 위치로 이동,파지 실패,824
+Nested_final_F1,파지 실패,상품 이송,139
+Nested_final_F1,파지 실패,상품 이송 실패,28
+Nested_final_F1,파지 실패,상품 파지,8391
+Nested_final_F1,파지 실패,상품 하역,0
+Nested_final_F1,파지 실패,이송 위치로 이동,318
+Nested_final_F1,파지 실패,파지 실패,9937
+AP_extensions,상품 이송,상품 이송,18423
+AP_extensions,상품 이송,상품 이송 실패,6802
+AP_extensions,상품 이송,상품 파지,23
+AP_extensions,상품 이송,상품 하역,4630
+AP_extensions,상품 이송,이송 위치로 이동,464
+AP_extensions,상품 이송,파지 실패,4041
+AP_extensions,상품 이송 실패,상품 이송,86
+AP_extensions,상품 이송 실패,상품 이송 실패,357
+AP_extensions,상품 이송 실패,상품 파지,1
+AP_extensions,상품 이송 실패,상품 하역,59
+AP_extensions,상품 이송 실패,이송 위치로 이동,1
+AP_extensions,상품 이송 실패,파지 실패,3
+AP_extensions,상품 파지,상품 이송,392
+AP_extensions,상품 파지,상품 이송 실패,249
+AP_extensions,상품 파지,상품 파지,31205
+AP_extensions,상품 파지,상품 하역,3
+AP_extensions,상품 파지,이송 위치로 이동,1075
+AP_extensions,상품 파지,파지 실패,10363
+AP_extensions,상품 하역,상품 이송,211
+AP_extensions,상품 하역,상품 이송 실패,20
+AP_extensions,상품 하역,상품 파지,0
+AP_extensions,상품 하역,상품 하역,12421
+AP_extensions,상품 하역,이송 위치로 이동,0
+AP_extensions,상품 하역,파지 실패,0
+AP_extensions,이송 위치로 이동,상품 이송,1
+AP_extensions,이송 위치로 이동,상품 이송 실패,4
+AP_extensions,이송 위치로 이동,상품 파지,3038
+AP_extensions,이송 위치로 이동,상품 하역,0
+AP_extensions,이송 위치로 이동,이송 위치로 이동,25189
+AP_extensions,이송 위치로 이동,파지 실패,9604
+AP_extensions,파지 실패,상품 이송,2
+AP_extensions,파지 실패,상품 이송 실패,13
+AP_extensions,파지 실패,상품 파지,5493
+AP_extensions,파지 실패,상품 하역,0
+AP_extensions,파지 실패,이송 위치로 이동,241
+AP_extensions,파지 실패,파지 실패,13064
+Guarded_F1,상품 이송,상품 이송,31149
+Guarded_F1,상품 이송,상품 이송 실패,153
+Guarded_F1,상품 이송,상품 파지,374
+Guarded_F1,상품 이송,상품 하역,875
+Guarded_F1,상품 이송,이송 위치로 이동,267
+Guarded_F1,상품 이송,파지 실패,1565
+Guarded_F1,상품 이송 실패,상품 이송,470
+Guarded_F1,상품 이송 실패,상품 이송 실패,14
+Guarded_F1,상품 이송 실패,상품 파지,2
+Guarded_F1,상품 이송 실패,상품 하역,20
+Guarded_F1,상품 이송 실패,이송 위치로 이동,0
+Guarded_F1,상품 이송 실패,파지 실패,1
+Guarded_F1,상품 파지,상품 이송,1142
+Guarded_F1,상품 파지,상품 이송 실패,27
+Guarded_F1,상품 파지,상품 파지,37751
+Guarded_F1,상품 파지,상품 하역,1
+Guarded_F1,상품 파지,이송 위치로 이동,2021
+Guarded_F1,상품 파지,파지 실패,2345
+Guarded_F1,상품 하역,상품 이송,928
+Guarded_F1,상품 하역,상품 이송 실패,0
+Guarded_F1,상품 하역,상품 파지,0
+Guarded_F1,상품 하역,상품 하역,11724
+Guarded_F1,상품 하역,이송 위치로 이동,0
+Guarded_F1,상품 하역,파지 실패,0
+Guarded_F1,이송 위치로 이동,상품 이송,71
+Guarded_F1,이송 위치로 이동,상품 이송 실패,10
+Guarded_F1,이송 위치로 이동,상품 파지,4354
+Guarded_F1,이송 위치로 이동,상품 하역,0
+Guarded_F1,이송 위치로 이동,이송 위치로 이동,32747
+Guarded_F1,이송 위치로 이동,파지 실패,654
+Guarded_F1,파지 실패,상품 이송,169
+Guarded_F1,파지 실패,상품 이송 실패,29
+Guarded_F1,파지 실패,상품 파지,9116
+Guarded_F1,파지 실패,상품 하역,0
+Guarded_F1,파지 실패,이송 위치로 이동,334
+Guarded_F1,파지 실패,파지 실패,9165
+Guarded_transfer,상품 이송,상품 이송,19845
+Guarded_transfer,상품 이송,상품 이송 실패,5326
+Guarded_transfer,상품 이송,상품 파지,17
+Guarded_transfer,상품 이송,상품 하역,4572
+Guarded_transfer,상품 이송,이송 위치로 이동,1297
+Guarded_transfer,상품 이송,파지 실패,3326
+Guarded_transfer,상품 이송 실패,상품 이송,162
+Guarded_transfer,상품 이송 실패,상품 이송 실패,281
+Guarded_transfer,상품 이송 실패,상품 파지,1
+Guarded_transfer,상품 이송 실패,상품 하역,58
+Guarded_transfer,상품 이송 실패,이송 위치로 이동,2
+Guarded_transfer,상품 이송 실패,파지 실패,3
+Guarded_transfer,상품 파지,상품 이송,417
+Guarded_transfer,상품 파지,상품 이송 실패,187
+Guarded_transfer,상품 파지,상품 파지,32157
+Guarded_transfer,상품 파지,상품 하역,4
+Guarded_transfer,상품 파지,이송 위치로 이동,2091
+Guarded_transfer,상품 파지,파지 실패,8431
+Guarded_transfer,상품 하역,상품 이송,216
+Guarded_transfer,상품 하역,상품 이송 실패,15
+Guarded_transfer,상품 하역,상품 파지,0
+Guarded_transfer,상품 하역,상품 하역,12421
+Guarded_transfer,상품 하역,이송 위치로 이동,0
+Guarded_transfer,상품 하역,파지 실패,0
+Guarded_transfer,이송 위치로 이동,상품 이송,1
+Guarded_transfer,이송 위치로 이동,상품 이송 실패,3
+Guarded_transfer,이송 위치로 이동,상품 파지,3076
+Guarded_transfer,이송 위치로 이동,상품 하역,0
+Guarded_transfer,이송 위치로 이동,이송 위치로 이동,27156
+Guarded_transfer,이송 위치로 이동,파지 실패,7600
+Guarded_transfer,파지 실패,상품 이송,4
+Guarded_transfer,파지 실패,상품 이송 실패,11
+Guarded_transfer,파지 실패,상품 파지,6207
+Guarded_transfer,파지 실패,상품 하역,0
+Guarded_transfer,파지 실패,이송 위치로 이동,2066
+Guarded_transfer,파지 실패,파지 실패,10525
+Ensemble_weighted,상품 이송,상품 이송,31107
+Ensemble_weighted,상품 이송,상품 이송 실패,19
+Ensemble_weighted,상품 이송,상품 파지,293
+Ensemble_weighted,상품 이송,상품 하역,953
+Ensemble_weighted,상품 이송,이송 위치로 이동,332
+Ensemble_weighted,상품 이송,파지 실패,1679
+Ensemble_weighted,상품 이송 실패,상품 이송,479
+Ensemble_weighted,상품 이송 실패,상품 이송 실패,2
+Ensemble_weighted,상품 이송 실패,상품 파지,2
+Ensemble_weighted,상품 이송 실패,상품 하역,23
+Ensemble_weighted,상품 이송 실패,이송 위치로 이동,0
+Ensemble_weighted,상품 이송 실패,파지 실패,1
+Ensemble_weighted,상품 파지,상품 이송,1094
+Ensemble_weighted,상품 파지,상품 이송 실패,1
+Ensemble_weighted,상품 파지,상품 파지,37687
+Ensemble_weighted,상품 파지,상품 하역,0
+Ensemble_weighted,상품 파지,이송 위치로 이동,2156
+Ensemble_weighted,상품 파지,파지 실패,2349
+Ensemble_weighted,상품 하역,상품 이송,859
+Ensemble_weighted,상품 하역,상품 이송 실패,0
+Ensemble_weighted,상품 하역,상품 파지,0
+Ensemble_weighted,상품 하역,상품 하역,11793
+Ensemble_weighted,상품 하역,이송 위치로 이동,0
+Ensemble_weighted,상품 하역,파지 실패,0
+Ensemble_weighted,이송 위치로 이동,상품 이송,56
+Ensemble_weighted,이송 위치로 이동,상품 이송 실패,0
+Ensemble_weighted,이송 위치로 이동,상품 파지,4112
+Ensemble_weighted,이송 위치로 이동,상품 하역,0
+Ensemble_weighted,이송 위치로 이동,이송 위치로 이동,32993
+Ensemble_weighted,이송 위치로 이동,파지 실패,675
+Ensemble_weighted,파지 실패,상품 이송,113
+Ensemble_weighted,파지 실패,상품 이송 실패,0
+Ensemble_weighted,파지 실패,상품 파지,8947
+Ensemble_weighted,파지 실패,상품 하역,0
+Ensemble_weighted,파지 실패,이송 위치로 이동,342
+Ensemble_weighted,파지 실패,파지 실패,9411
+LightGBM_F6_joint,상품 이송,상품 이송,31157
+LightGBM_F6_joint,상품 이송,상품 이송 실패,189
+LightGBM_F6_joint,상품 이송,상품 파지,431
+LightGBM_F6_joint,상품 이송,상품 하역,854
+LightGBM_F6_joint,상품 이송,이송 위치로 이동,206
+LightGBM_F6_joint,상품 이송,파지 실패,1546
+LightGBM_F6_joint,상품 이송 실패,상품 이송,466
+LightGBM_F6_joint,상품 이송 실패,상품 이송 실패,20
+LightGBM_F6_joint,상품 이송 실패,상품 파지,1
+LightGBM_F6_joint,상품 이송 실패,상품 하역,19
+LightGBM_F6_joint,상품 이송 실패,이송 위치로 이동,0
+LightGBM_F6_joint,상품 이송 실패,파지 실패,1
+LightGBM_F6_joint,상품 파지,상품 이송,1151
+LightGBM_F6_joint,상품 파지,상품 이송 실패,85
+LightGBM_F6_joint,상품 파지,상품 파지,37783
+LightGBM_F6_joint,상품 파지,상품 하역,0
+LightGBM_F6_joint,상품 파지,이송 위치로 이동,2009
+LightGBM_F6_joint,상품 파지,파지 실패,2259
+LightGBM_F6_joint,상품 하역,상품 이송,935
+LightGBM_F6_joint,상품 하역,상품 이송 실패,1
+LightGBM_F6_joint,상품 하역,상품 파지,0
+LightGBM_F6_joint,상품 하역,상품 하역,11716
+LightGBM_F6_joint,상품 하역,이송 위치로 이동,0
+LightGBM_F6_joint,상품 하역,파지 실패,0
+LightGBM_F6_joint,이송 위치로 이동,상품 이송,84
+LightGBM_F6_joint,이송 위치로 이동,상품 이송 실패,26
+LightGBM_F6_joint,이송 위치로 이동,상품 파지,4333
+LightGBM_F6_joint,이송 위치로 이동,상품 하역,0
+LightGBM_F6_joint,이송 위치로 이동,이송 위치로 이동,32782
+LightGBM_F6_joint,이송 위치로 이동,파지 실패,611
+LightGBM_F6_joint,파지 실패,상품 이송,159
+LightGBM_F6_joint,파지 실패,상품 이송 실패,80
+LightGBM_F6_joint,파지 실패,상품 파지,9216
+LightGBM_F6_joint,파지 실패,상품 하역,0
+LightGBM_F6_joint,파지 실패,이송 위치로 이동,268
+LightGBM_F6_joint,파지 실패,파지 실패,9090
