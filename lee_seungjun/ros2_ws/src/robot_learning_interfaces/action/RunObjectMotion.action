@@ -1,0 +1,12 @@
+Selection selection
+float64[] initial
+uint32 candidate_count
+float64 stage_duration
+float64 sample_period
+float64 playback_rate
+# 0 uses the configured default, 1 plays once, 2 repeats until canceled.
+uint8 repeat_policy
+---
+PlaybackReport report
+---
+PlaybackState status

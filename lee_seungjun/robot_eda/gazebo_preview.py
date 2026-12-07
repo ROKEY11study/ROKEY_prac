@@ -127,13 +127,14 @@ class Gazebo:
             time.sleep(.12)
         raise RuntimeError(f"Gazebo visual pose service did not start. See {self.log}")
 
-    def wait_positions(self, centers, rotations, timeout=3.):
+    def wait_positions(self, centers, rotations, timeout=3., *, return_observed=False):
         matched = Event()
         error_m = float("inf")
         rotation_error = float("inf")
+        observed, quats = None, None
 
         def receive(message):
-            nonlocal error_m, rotation_error
+            nonlocal error_m, rotation_error, observed, quats
             feedback = {p.name: p for p in message.pose if p.name in NAMES}
             if not matched.is_set() and len(feedback) == len(NAMES):
                 observed = np.asarray([(p.position.x,p.position.y,p.position.z) for p in (feedback[n] for n in NAMES)])
@@ -155,6 +156,8 @@ class Gazebo:
             self.node.unsubscribe(topic)
         if not received:
             raise RuntimeError(f"No matching six-link pose feedback (last error {error_m:.4g} m). See {self.log}.")
+        if return_observed:
+            return error_m, rotation_error, observed, quats
         return error_m, rotation_error
 
     def close(self):

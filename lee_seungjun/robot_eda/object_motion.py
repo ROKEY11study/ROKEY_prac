@@ -65,12 +65,15 @@ class PostureModels:
         representative = group.iloc[[index]].reset_index(drop=True)
         return train[[index]], train, group, representative, "observed_medoid_without_model"
 
-    def chain(self, product, mode, count, seed):
+    def chain(self, product, mode, count, seed, *, behaviors=STAGES, current_raw=None):
         rng = np.random.default_rng(seed)
-        rows, pools, current = [], [], None
-        for stage, behavior in enumerate(STAGES, 1):
+        # A new sampling seed changes the draw while reusing a frozen fit.
+        fit_seed = seed if seed in SEEDS else SEEDS[0]
+        rows, pools = [], []
+        current = None if current_raw is None else self.scaler.transform([current_raw])[0]
+        for stage, behavior in enumerate(behaviors, 1):
             key = product, behavior
-            payload = self.candidates(key, mode, count, seed, rng)
+            payload = self.candidates(key, mode, count, fit_seed, rng)
             if payload is None:
                 rows.append(dict(stage=stage, behavior=behavior, status="condition_without_saved_model",
                                  training_rows=len(self.train[key]) if key in self.train else 0))
@@ -85,7 +88,7 @@ class PostureModels:
                 centers = nll = np.full(len(points), np.nan)
                 groups = components = np.full(len(points), -1)
             else:
-                model = fit["raw6", seed]
+                model = fit["raw6", fit_seed]
                 kmeans = model["kmeans"]
                 groups, components = kmeans.predict(points), model["gmm"].predict(points)
                 centers = np.linalg.norm(points-kmeans.cluster_centers_[groups], axis=1)
