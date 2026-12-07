@@ -1,0 +1,10 @@
+﻿model,score_source,fold,rows,argmax_agreement,max_score_difference
+RandomForest_raw,screen,1,512,1.0,2.978868907099752e-08
+RandomForest_raw_serial,screen,1,512,1.0,2.978868907099752e-08
+Nested_final_F1,optimize,1,512,1.0,2.9798681300263752e-08
+Nested_final_AP,optimize,1,512,1.0,5.960464477539062e-07
+Guarded_F1,guarded,1,512,1.0,2.9798681300263752e-08
+Guarded_transfer,guarded,1,512,1.0,5.960464477539062e-07
+Ensemble_soft,optimize,1,512,1.0,4.311903126774652e-07
+Ensemble_weighted,supplement,1,512,1.0,2.0649369247838223e-07
+Stacking,optimize,1,512,1.0,5.076846559814996e-07

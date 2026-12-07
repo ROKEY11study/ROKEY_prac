@@ -1,0 +1,59 @@
+{
+  "fold": 1,
+  "classes": [
+    "상품 이송",
+    "상품 이송 실패",
+    "상품 파지",
+    "상품 하역",
+    "이송 위치로 이동",
+    "파지 실패"
+  ],
+  "inputs": [
+    "j1",
+    "j2",
+    "j3",
+    "j4",
+    "j5",
+    "j6"
+  ],
+  "alarm_rule": "score > threshold",
+  "calibration": "inner out-of-fold scores only",
+  "alarms": [
+    {
+      "model": "Guarded_F1",
+      "scope": "transfer_vs_transfer",
+      "target_fpr": 0.01,
+      "threshold": 0.2731121778488159
+    },
+    {
+      "model": "Guarded_F1",
+      "scope": "transfer_vs_nonfailure",
+      "target_fpr": 0.01,
+      "threshold": 0.05604475736618042
+    },
+    {
+      "model": "Guarded_F1",
+      "scope": "any_failure",
+      "target_fpr": 0.01,
+      "threshold": 0.6576400399208069
+    },
+    {
+      "model": "Guarded_transfer",
+      "scope": "transfer_vs_transfer",
+      "target_fpr": 0.01,
+      "threshold": 0.916444718837738
+    },
+    {
+      "model": "Guarded_transfer",
+      "scope": "transfer_vs_nonfailure",
+      "target_fpr": 0.01,
+      "threshold": 0.8397518396377563
+    },
+    {
+      "model": "Guarded_transfer",
+      "scope": "any_failure",
+      "target_fpr": 0.01,
+      "threshold": 0.8466039896011353
+    }
+  ]
+}

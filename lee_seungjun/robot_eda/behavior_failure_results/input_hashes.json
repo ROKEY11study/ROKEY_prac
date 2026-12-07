@@ -1,0 +1,6 @@
+{
+  "training_results/frames.csv": "bb48ddd53db1fb2bf90ce6876a9c3e0127deeb24db97bf1e579be82821ef1172",
+  "model_splits/split_manifest.csv": "a2801690c9dfc33f0af9b69954bc3f340e2cae83d9acf2078b2dee3c9c8109a1",
+  "object_clustering_results/validation_role_manifest.csv": "c01b97e911e95926fbc09b3454d1e666145623152b1124c3a272cc4339902bb9",
+  "behavior_group_cv_results/split_manifest.csv": "966f7a17b4902a70dc21c20d64e7dfebd57fbb81a1510750558ce79b61b1021e"
+}

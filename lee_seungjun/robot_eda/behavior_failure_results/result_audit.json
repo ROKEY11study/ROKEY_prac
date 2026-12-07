@@ -1,0 +1,50 @@
+{
+  "aligned_rows": 147478,
+  "videos": 92314,
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "oof_models": [
+    "AP_extensions",
+    "AP_screen",
+    "Ablation_GMM_features",
+    "Ablation_class_weight",
+    "Ablation_combined",
+    "Ablation_distance_weight",
+    "Ablation_knn_uniform",
+    "Ablation_mahalanobis",
+    "Baseline_KNN",
+    "Ensemble_hard",
+    "Ensemble_soft",
+    "Ensemble_weighted",
+    "F1_extensions",
+    "F1_screen",
+    "Guarded_F1",
+    "Guarded_transfer",
+    "LightGBM_F6_joint",
+    "MLP_base",
+    "Nested_final_AP",
+    "Nested_final_F1",
+    "Optuna_Boosting_AP",
+    "Optuna_Boosting_F1",
+    "Optuna_KNN_AP",
+    "Optuna_KNN_F1",
+    "Stacking"
+  ],
+  "incomplete_oof_models": [],
+  "bootstrap_replicates": 300,
+  "complete_trials": {
+    "KNN": 30,
+    "LightGBM": 24,
+    "XGBoost": 6
+  },
+  "robustness_seed": 43,
+  "robustness_policy_folds": 10,
+  "reloaded_model_checks": 9,
+  "cross_split_source_and_video_overlap": 0,
+  "final_thresholds_calibrated_on_inner_only": true
+}

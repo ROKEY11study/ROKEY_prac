@@ -1,0 +1,24 @@
+{
+  "Guarded_F1": {
+    "model": "LightGBM_F3",
+    "source": "extended",
+    "inner_f1": 0.6902585641565789,
+    "inner_ap": 0.034793305978167856,
+    "classifier_fpr": 0.0374535488212861,
+    "classifier_precision": 0.6572652624062835,
+    "transfer_recall": 0.1625615763546798,
+    "transfer_precision": 0.06049495875343722,
+    "eligible": true
+  },
+  "Guarded_transfer": {
+    "model": "MLP_none",
+    "source": "extended",
+    "inner_f1": 0.5488024830886168,
+    "inner_ap": 0.054821875816709796,
+    "classifier_fpr": 0.006105708740136744,
+    "classifier_precision": 0.5135975135975136,
+    "transfer_recall": 0.21428571428571427,
+    "transfer_precision": 0.07823741007194245,
+    "eligible": false
+  }
+}

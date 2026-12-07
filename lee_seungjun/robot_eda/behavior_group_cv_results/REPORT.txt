@@ -1,0 +1,115 @@
+작업 행동 6종 분류의 영상 단위 5-fold 교차검증
+
+1. 이번에 확인하려는 것
+
+이전 분류 실험은 하나의 학습/검증 분할에서 성능을 비교했다. 이번에는
+검증 영상 묶음을 바꿔도 모델 간 성능 차이와 실패 검출 한계가 반복되는지
+확인했다. 새 기준을 고르거나 Gazebo에 넣을 모델을 재학습하는 작업과는
+별개인 분류 평가다. 6축 관절값만 쓰는 기존 Softmax, MLP, KNN을 비교했다.
+
+2. 분할과 적합
+
+기존 Training 147,478행, 92,314개 영상을 StratifiedGroupKFold로 나눴다.
+video_id를 그룹으로 묶고 행동 빈도를 기준으로 층화했다. 무작위 행 분할은
+같은 영상의 다른 관측이 모델 적합과 평가에 함께 들어갈 수 있어 제외했다.
+고정 분할은 적합 횟수가 적고 빠르지만 다른 영상 묶음에 대한 점수 변동을
+보여주기 어려워 이번에는 검증 fold를 다섯 번 바꿨다.
+
+Fold   검증 행   해당 fold에서 적합에 사용한 행   검증 이송 실패 행
+  1     29496              117982                       102
+  2     29496              117982                       102
+  3     29495              117983                       101
+  4     29496              117982                       101
+  5     29495              117983                       101
+
+fold별 학습/검증 video_id 교집합은 0, 원본 파일명 중복은 0이었다.
+모든 행을 검증에 정확히 한 번 사용했다. 각 fold의 검증 영상에는 두 개
+이상의 행동이 있을 수 있어 fold_class_support.csv의 클래스별 영상 수는
+클래스 간 합산이 불가능하다.
+
+표준화기와 모델은 각 fold의 적합 행에서 새로 적합했다. Softmax는 6→6
+선형층, MLP는 6→64→32→6과 ReLU, 둘 다 Adam 0.001, 배치 2,048,
+30 epoch, 모델 시드 42·43이다. 기존 6축 오류 분석의 설정을 고정했다.
+검증 fold는 최종 예측에 사용했다. KNN은 기존 튜닝 결과인 15개 이웃의
+균등 다수결을 고정하고, 폴드별 Training 자세를 참조했다. 여기서 KNN의
+15는 투표에 쓰는 이웃 수이며 교차검증의 5는 데이터 분할 수다.
+고정 설정 비교이므로 내부 튜닝 루프를 추가하는 nested CV는 수행하지 않았다.
+
+구분된 Validation과 Test의 예측·점수는 이번 계산에 사용하지 않았다.
+분할 검증을 위해 원본 Manifest와 Validation 역할 표의 메타데이터만
+읽었다. 기존 Train 내 영상 간 일반화를 보는 실험이라 새 장비, 새
+데이터셋 및 로봇의 실제 파지 성공에 대한 평가로 확대할 수 없다.
+
+3. 점수 읽는 법
+
+각 fold에서 Softmax와 MLP는 두 시드 점수를 먼저 평균했고, KNN은 한 번
+계산했다. cv_summary.csv는 이렇게 얻은 다섯 fold의 평균과 표본 표준편차다.
+표준편차는 fold 간 변동을 뜻한다. 아래에 추가한 전체 OOF 점수는 시드별로
+147,478개 검증 예측을 모아서 계산했다. OOF bootstrap은 영상 단위로
+300회 재표집한 95% 구간이다. 동일한 OOF 예측을 고정하고 계산했으므로
+이 구간은 학습 분할을 새로 구성할 때의 모델 변동까지 반영하지 않는다.
+
+4. 실측 결과
+
+모델       정확도 평균   Macro F1 평균±표본 표준편차   실패 Recall   정상 오탐률
+KNN           82.33%          0.67377 ± 0.00161           46.02%        3.88%
+MLP           74.99%          0.57363 ± 0.01503           13.83%        3.22%
+Softmax       69.52%          0.50516 ± 0.00140            0.00%       약 0.00%
+
+실패 Recall은 두 종류의 실패 행동을 하나로 묶은 지표다. KNN은
+다섯 fold 모두 Macro F1이 가장 높았고 범위는 0.67131~0.67553이었다.
+같은 fold에서 MLP는 0.55794~0.59632였다. KNN은 MLP보다 평균 정밀도와
+실패 Recall이 높았지만 정상 오탐률도 0.66%p 높았다.
+
+KNN OOF Macro F1은 0.67377, 영상 부트스트랩 95% 구간은
+[0.67233, 0.67546]이었다. 기존 탐색적 Test KNN Macro F1 0.67342와
+수치가 비슷했다. 두 값은 평가 영상과 적합 표본 수가 다르므로
+개선 폭으로 비교하지 않는다.
+
+전체 18,813건의 파지 실패 중 KNN은 8,891건을 정확한 행동 라벨로
+예측해 Recall 47.26%였다. 이송 실패는 세 모델 모두 507건 중
+정탐이 0건이었다. 각 검증 fold에 이송 실패가 101~102건 있어,
+같은 실패가 작은 단일 검증 분할에 한정하지 않고 재현됐다.
+이 비교는 관절값 6개에 포함된 정보로 평가했다. 센서와 연속 동작
+로그가 실패 검출에 얼마만큼 기여하는지는 이 실험에서 측정하지 않았다.
+
+5. 실행 환경과 변경 기록
+
+2026-12-07 15:17:35~15:19:07 KST, 스크립트 계측 91.68초.
+CUDA GTX 1660 SUPER, PyTorch 2.14.1+cu126, scikit-learn 1.9.1에서
+통과했다. 20회 신경망 적합과 다섯 KNN 평가를 완료했다. Softmax
+학습 시간 중앙값 1.96초, MLP 2.86초, KNN 평가 시간 중앙값 0.63초였다.
+PyTorch가 보고한 최대 할당 VRAM은 Softmax 30.95MiB, MLP 31.00MiB,
+KNN 140.56MiB였다. 이 값은 GPU의 전체 프로세스 VRAM 사용량과 다르다.
+
+환경 점검 첫 명령에서 scikit-learn을 import하지 못했다. 해당 Python은
+CUDA를 제공하지만 기존 실험의 scikit-learn은 프로젝트 .venv에 있다.
+이전 실험에서 사용한 PYTHONPATH를 지정해 같은 버전으로 실행했다.
+패키지 교체나 CUDA를 CPU로 대체할 필요 없이 실행할 수 있었다.
+
+작업 폴더
+  /home/rokey/ROKEY_prac/lee_seungjun
+
+신규 실행 코드
+  /home/rokey/ROKEY_prac/lee_seungjun/robot_eda/behavior_group_cv.py
+
+신규 결과 폴더
+  /home/rokey/ROKEY_prac/lee_seungjun/robot_eda/behavior_group_cv_results
+
+  cv_summary.csv          5-fold 평균, 표준편차
+  fold_means.csv          fold별 시드 평균
+  fold_metrics.csv        fold·시드별 점수, 시간, VRAM
+  fold_class_metrics.csv  fold·시드별 클래스 정밀도와 Recall
+  fold_class_support.csv  적합/검증 표본 수와 영상 교집합
+  oof_summary.csv         OOF 점수 및 영상 부트스트랩 구간
+  oof_class_metrics.csv   OOF 클래스별 점수
+  pooled_confusions.csv   전체 OOF 혼동행렬
+  fold_comparison.png     fold별 Macro F1과 실패 Recall
+  run_summary.json        시간·GPU·설정, 입력 파일 SHA-256
+  split_manifest.csv      영상별 검증 fold 배정 (로컬 재현용)
+  predictions.csv         영상·원본 행별 OOF 예측 (로컬 재현용)
+
+재실행은 새 출력 폴더로 지정한다.
+
+  cd /home/rokey/ROKEY_prac/lee_seungjun
+  PYTHONPATH="$PWD/.venv/lib/python3.12/site-packages" MPLBACKEND=Agg /home/rokey/venvs/ai/bin/python3 robot_eda/behavior_group_cv.py robot_eda/behavior_group_cv_rerun

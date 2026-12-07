@@ -1,0 +1,111 @@
+{
+  "Optuna_KNN_F1": {
+    "family": "KNN",
+    "feature": "F0",
+    "parameters": {
+      "k": 15,
+      "metric": "euclidean",
+      "vote": "uniform",
+      "balance": "rare_sqrt"
+    }
+  },
+  "Optuna_KNN_AP": {
+    "family": "KNN",
+    "feature": "F0",
+    "parameters": {
+      "k": 31,
+      "metric": "minkowski3",
+      "vote": "inverse_square",
+      "balance": "rare_sqrt"
+    }
+  },
+  "Optuna_Boosting_F1": {
+    "family": "LightGBM",
+    "feature": "F3",
+    "parameters": {
+      "max_depth": 8,
+      "n_estimators": 110,
+      "learning_rate": 0.05368313643468918,
+      "reg_alpha": 0.0015889567916575348,
+      "reg_lambda": 0.015889567916575347,
+      "subsample": 0.8611173739929507,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.8682019924388713,
+      "min_child_samples": 10,
+      "num_leaves": 63
+    }
+  },
+  "Optuna_Boosting_AP": {
+    "family": "LightGBM",
+    "feature": "F3",
+    "parameters": {
+      "max_depth": 4,
+      "n_estimators": 70,
+      "learning_rate": 0.035894104275824304,
+      "reg_alpha": 0.012296853222214852,
+      "reg_lambda": 0.12296853222214853,
+      "subsample": 0.7613816043123126,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.7541207142365551,
+      "min_child_samples": 35,
+      "num_leaves": 15
+    }
+  },
+  "F1_screen": {
+    "family": "F1_screen",
+    "source": "screen",
+    "model": "KNN_euclidean_uniform_k15_rare_sqrt"
+  },
+  "AP_screen": {
+    "family": "AP_screen",
+    "source": "screen",
+    "model": "ExtraTrees"
+  },
+  "F1_extensions": {
+    "family": "F1_extensions",
+    "source": "extended",
+    "model": "LightGBM_F3"
+  },
+  "AP_extensions": {
+    "family": "AP_extensions",
+    "source": "extended",
+    "model": "MLP_random_oversampling"
+  },
+  "MLP_base": {
+    "family": "MLP_base",
+    "source": "extended",
+    "model": "MLP_none"
+  },
+  "ensemble_diagnostics": {
+    "a": "Optuna_KNN_F1",
+    "b": "Optuna_Boosting_F1",
+    "third": "MLP_base",
+    "disagreement": 0.07951993083749354,
+    "a_unique_correct": 0.027436156056381004,
+    "b_unique_correct": 0.04144664909351347,
+    "eligible": true
+  },
+  "Nested_final_F1": {
+    "candidate": "F1_extensions",
+    "family": "F1_extensions",
+    "source": "extended",
+    "model": "LightGBM_F3"
+  },
+  "Nested_final_AP": {
+    "candidate": "Optuna_Boosting_AP",
+    "family": "LightGBM",
+    "feature": "F3",
+    "parameters": {
+      "max_depth": 4,
+      "n_estimators": 70,
+      "learning_rate": 0.035894104275824304,
+      "reg_alpha": 0.012296853222214852,
+      "reg_lambda": 0.12296853222214853,
+      "subsample": 0.7613816043123126,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.7541207142365551,
+      "min_child_samples": 35,
+      "num_leaves": 15
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-07T15:28:10+09:00",
+  "finished": "2026-12-07T17:28:24.284882+09:00",
+  "seconds": 7214,
+  "deadline": "2026-12-07T21:28:10+09:00",
+  "status": "completed",
+  "source_trial_count": 60,
+  "checked_saved_models": 15,
+  "verification_png_count": 7
+}

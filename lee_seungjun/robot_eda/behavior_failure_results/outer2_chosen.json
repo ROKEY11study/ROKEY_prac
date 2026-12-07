@@ -1,0 +1,96 @@
+{
+  "Optuna_KNN_F1": {
+    "family": "KNN",
+    "feature": "F0",
+    "parameters": {
+      "k": 15,
+      "metric": "euclidean",
+      "vote": "uniform",
+      "balance": "none"
+    }
+  },
+  "Optuna_KNN_AP": {
+    "family": "KNN",
+    "feature": "F0",
+    "parameters": {
+      "k": 31,
+      "metric": "mahalanobis",
+      "vote": "inverse",
+      "balance": "inverse_frequency"
+    }
+  },
+  "Optuna_Boosting_F1": {
+    "family": "XGBoost",
+    "feature": "F0",
+    "parameters": {
+      "max_depth": 8,
+      "n_estimators": 70,
+      "learning_rate": 0.15154128870410646,
+      "reg_alpha": 0.025936409264581285,
+      "reg_lambda": 0.25936409264581284,
+      "subsample": 0.8920233576561178,
+      "colsample_bytree": 0.8774722529605422,
+      "min_child_weight": 6.0
+    }
+  },
+  "Optuna_Boosting_AP": {
+    "family": "XGBoost",
+    "feature": "F0",
+    "parameters": {
+      "max_depth": 5,
+      "n_estimators": 130,
+      "learning_rate": 0.05953103583714917,
+      "reg_alpha": 0.3615406481789404,
+      "reg_lambda": 3.6154064817894036,
+      "subsample": 0.9971883038058372,
+      "colsample_bytree": 0.9993538442785631,
+      "min_child_weight": 4.0
+    }
+  },
+  "F1_screen": {
+    "family": "F1_screen",
+    "source": "screen",
+    "model": "KNN_euclidean_uniform_k15_rare_sqrt"
+  },
+  "AP_screen": {
+    "family": "AP_screen",
+    "source": "screen",
+    "model": "RandomForest"
+  },
+  "F1_extensions": {
+    "family": "F1_extensions",
+    "source": "extended",
+    "model": "XGBoost_cost_sensitive"
+  },
+  "AP_extensions": {
+    "family": "AP_extensions",
+    "source": "extended",
+    "model": "MLP_weighted_random_sampler"
+  },
+  "MLP_base": {
+    "family": "MLP_base",
+    "source": "extended",
+    "model": "MLP_none"
+  },
+  "ensemble_diagnostics": {
+    "a": "Optuna_KNN_F1",
+    "b": "Optuna_Boosting_F1",
+    "third": "MLP_base",
+    "disagreement": 0.06002610567713719,
+    "a_unique_correct": 0.022393246427421132,
+    "b_unique_correct": 0.025970063229984235,
+    "eligible": true
+  },
+  "Nested_final_F1": {
+    "candidate": "F1_extensions",
+    "family": "F1_extensions",
+    "source": "extended",
+    "model": "XGBoost_cost_sensitive"
+  },
+  "Nested_final_AP": {
+    "candidate": "AP_extensions",
+    "family": "AP_extensions",
+    "source": "extended",
+    "model": "MLP_weighted_random_sampler"
+  }
+}

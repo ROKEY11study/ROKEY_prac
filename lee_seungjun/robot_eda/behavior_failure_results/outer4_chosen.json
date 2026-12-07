@@ -1,0 +1,100 @@
+{
+  "Optuna_KNN_F1": {
+    "family": "KNN",
+    "feature": "F0",
+    "parameters": {
+      "k": 15,
+      "metric": "manhattan",
+      "vote": "inverse",
+      "balance": "none"
+    }
+  },
+  "Optuna_KNN_AP": {
+    "family": "KNN",
+    "feature": "F0",
+    "parameters": {
+      "k": 21,
+      "metric": "mahalanobis",
+      "vote": "gaussian",
+      "balance": "inverse_frequency"
+    }
+  },
+  "Optuna_Boosting_F1": {
+    "family": "LightGBM",
+    "feature": "F6",
+    "parameters": {
+      "max_depth": 8,
+      "n_estimators": 150,
+      "learning_rate": 0.03621643343854446,
+      "reg_alpha": 0.001234881500098841,
+      "reg_lambda": 0.01234881500098841,
+      "subsample": 0.7582118564606573,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.7582094911683808,
+      "min_child_samples": 35,
+      "num_leaves": 63
+    }
+  },
+  "Optuna_Boosting_AP": {
+    "family": "LightGBM",
+    "feature": "F6",
+    "parameters": {
+      "max_depth": 4,
+      "n_estimators": 70,
+      "learning_rate": 0.0359247056912827,
+      "reg_alpha": 0.0010897625760240952,
+      "reg_lambda": 0.010897625760240951,
+      "subsample": 0.7639276681689415,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.7555050901194337,
+      "min_child_samples": 35,
+      "num_leaves": 15
+    }
+  },
+  "F1_screen": {
+    "family": "F1_screen",
+    "source": "screen",
+    "model": "KNN_euclidean_uniform_k15_rare_sqrt"
+  },
+  "AP_screen": {
+    "family": "AP_screen",
+    "source": "screen",
+    "model": "ExtraTrees"
+  },
+  "F1_extensions": {
+    "family": "F1_extensions",
+    "source": "extended",
+    "model": "LightGBM_F6"
+  },
+  "AP_extensions": {
+    "family": "AP_extensions",
+    "source": "extended",
+    "model": "MLP_random_oversampling"
+  },
+  "MLP_base": {
+    "family": "MLP_base",
+    "source": "extended",
+    "model": "MLP_none"
+  },
+  "ensemble_diagnostics": {
+    "a": "Optuna_KNN_F1",
+    "b": "Optuna_Boosting_F1",
+    "third": "MLP_base",
+    "disagreement": 0.056847654726992256,
+    "a_unique_correct": 0.021121866047363158,
+    "b_unique_correct": 0.025003814141140175,
+    "eligible": true
+  },
+  "Nested_final_F1": {
+    "candidate": "F1_extensions",
+    "family": "F1_extensions",
+    "source": "extended",
+    "model": "LightGBM_F6"
+  },
+  "Nested_final_AP": {
+    "candidate": "AP_extensions",
+    "family": "AP_extensions",
+    "source": "extended",
+    "model": "MLP_random_oversampling"
+  }
+}
