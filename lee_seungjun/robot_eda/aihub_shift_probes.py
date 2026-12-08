@@ -27,6 +27,12 @@ def run(args):
     rand=np.random.default_rng(73)
     val=frame.index[frame.role.eq("val")].to_numpy()
     test=frame.index[frame.role.eq("test")].to_numpy()
+    choices={role:np.sort(rand.choice(ids,min(len(ids),3000),replace=False))
+             for role,ids in (("val",val),("historical_test",test))}
+    envelope=np.bitwise_or.reduce(bits[frame.role.eq("train").to_numpy()],axis=0)
+    fixed_mask=torch.from_numpy(np.unpackbits(envelope).reshape(1,1,80,80)).cuda().float()
+    fixed_mask=F.interpolate(F.max_pool2d(fixed_mask,5,stride=1,padding=2),
+                             size=(PIXELS,PIXELS),mode="nearest").bool()
     output=[]
 
     def batch(idx):
@@ -46,8 +52,7 @@ def run(args):
         for name,freeze,view in options:
             net=Transfer(name,freeze,view,task,len(classes) if task=="action" else 6,args.weights).cuda().eval()
             net.load_state_dict(torch.load(p/task/f"{name}_{freeze}_{view}_{seed}/best.pt",weights_only=True))
-            for role,ids in (("val",val),("historical_test",test)):
-                choice=np.sort(rand.choice(ids,min(len(ids),3000),replace=False))
+            for role,choice in choices.items():
                 for mode in ("clean","darker","brighter","central_occlusion","reduced_resolution",
                              "replacement_background","remove_robot_pixels","background_only_zero_joint_mask"):
                     pred=[]
@@ -56,6 +61,7 @@ def run(args):
                         rgb,mask=batch(idx)
                         mask_pixels=F.interpolate(mask.float(),size=(PIXELS,PIXELS),mode="nearest").bool()
                         joint=torch.from_numpy(q[idx]).cuda()
+                        detection=torch.from_numpy(found[idx]).cuda()
                         if mode in ("darker","brighter"):
                             rgb=(rgb.float()*(.55 if mode=="darker" else 1.30)).clamp(0,255).to(torch.uint8)
                         elif mode=="central_occlusion":
@@ -71,14 +77,16 @@ def run(args):
                             donor,donor_mask=batch(donor_idx)
                             donor_shape=F.interpolate(donor_mask.float(),size=(PIXELS,PIXELS),mode="nearest").bool()
                             rgb=torch.where(mask_pixels,rgb,torch.where(donor_shape,114,donor))
-                        elif mode.startswith(("remove_robot","background_only")):
+                        elif mode=="remove_robot_pixels":
                             rgb=torch.where(mask_pixels,114,rgb)
-                            if mode.startswith("background_only"):
-                                mask.zero_()
-                                joint.zero_()
+                        elif mode=="background_only_zero_joint_mask":
+                            rgb=torch.where(fixed_mask,114,rgb)
+                            mask.zero_()
+                            joint.zero_()
+                            detection.zero_()
                         with torch.autocast("cuda",torch.float16):
                             z=net(rgb,mask,torch.from_numpy(boxes[idx]).cuda(),
-                                  torch.from_numpy(found[idx]).cuda(),joint)
+                                  detection,joint)
                         pred.append(z.float().cpu().numpy())
                     pred=np.concatenate(pred)
                     scores={"macro_f1":f1_score(frame.behavior.iloc[choice],np.array(classes)[pred.argmax(1)],
@@ -99,8 +107,7 @@ def run(args):
         features=[[],[]]
         for i in range(0,len(idx),96):
             rgb,mask=batch(idx[i:i+96])
-            region=F.interpolate(mask.float(),size=(PIXELS,PIXELS),mode="nearest").bool()
-            versions=(rgb,torch.where(region,114,rgb))
+            versions=(rgb,torch.where(fixed_mask,114,rgb))
             for j,x in enumerate(versions):
                 with torch.autocast("cuda",torch.float16):
                     z=backbone((x.float()/255-mean)/std)
@@ -112,7 +119,9 @@ def run(args):
         head.fit(samples["train"][j],frame.behavior.iloc[training])
         results.append(dict(input=kind,train=len(training),val=len(val),
             macro_f1=f1_score(frame.behavior.iloc[val],head.predict(samples["val"][j]),average="macro")))
-    pd.DataFrame(results).to_csv(args.output/"background_control.csv",index=False)
+    pd.DataFrame(results).assign(
+        removed_fraction=float(fixed_mask.float().mean())
+    ).to_csv(args.output/"background_control.csv",index=False)
 
 
 if __name__=="__main__":

@@ -9,13 +9,22 @@ import joblib
 import numpy as np
 import pandas as pd
 from scipy.spatial import cKDTree
-from scipy.spatial.distance import jensenshannon
+from scipy.special import rel_entr
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.linear_model import LinearRegression, Ridge, SGDClassifier
 from sklearn.metrics import f1_score, r2_score
 from sklearn.preprocessing import StandardScaler
 
 from aihub_state_pairs import FAILURE, JOINTS
+
+
+def posterior_distance(a,b):
+    a,b=(np.maximum(x.astype(np.float64),1e-15) for x in (a,b))
+    a=a/a.sum(axis=1,keepdims=True)
+    b=b/b.sum(axis=1,keepdims=True)
+    middle=(a+b)/2
+    divergence=(rel_entr(a,middle)+rel_entr(b,middle)).sum(1)/2
+    return np.sqrt(np.maximum(divergence,0.))
 
 
 def geometry(source, out, frame, posture):
@@ -48,7 +57,7 @@ def geometry(source, out, frame, posture):
             estimated_knn=behavior[closest_pred[:,0]]
             moments.append(dict(seed=seed,role=role,rows=len(gap),vector_l2=np.linalg.norm(z-y,axis=1).mean(),
                 p95_vector_l2=np.quantile(np.linalg.norm(z-y,axis=1),.95),posterior_l1=np.abs(prob-forecast).sum(1).mean(),
-                posterior_js=jensenshannon(prob.astype(np.float64),forecast.astype(np.float64),axis=1).mean(),knn_top10_overlap=overlap.mean(),
+                posterior_js=posterior_distance(prob,forecast).mean(),knn_top10_overlap=overlap.mean(),
                 knn_top1_equal=(closest[:,0]==closest_pred[:,0]).mean(),
                 knn_actual_macro=f1_score(values.behavior,real_knn,average="macro"),
                 knn_pred_macro=f1_score(values.behavior,estimated_knn,average="macro"),
@@ -120,13 +129,42 @@ def forecasts(source,out,frame,rgb,posture):
     (out/"forecast_runtime.json").write_text(json.dumps(dict(seconds=monotonic()-fit_start),indent=2))
 
 
+def group_keys(frame):
+    return {"product":frame.object_name,
+            "date":frame.video_id.str.extract(r"_(\d{8})\.mp4$")[0],
+            "CR_code":frame.video_id.str.extract(r"_(CR\d+)_")[0]}
+
+
+def size_matched_holdout(out,frame,rgb):
+    train=frame.role.eq("train")
+    val=frame.role.eq("val")
+    groups=pd.read_csv(out/"holdout_groups.csv",dtype={"value":str})
+    reference=pd.read_csv(out/"group_holdout.csv").query(
+        "regime == 'held_group_removed' and test_slice == 'held_group'").set_index("holdout")
+    rows=[]
+    for name,values in group_keys(frame).items():
+        held=set(groups.loc[groups.type.eq(name),"value"])
+        video_sizes=frame.loc[train & values.notna(),"video_id"].value_counts()
+        videos=np.random.default_rng(42).permutation(video_sizes.index)
+        cut=np.searchsorted(video_sizes.reindex(videos).to_numpy().cumsum(),
+                            reference.loc[name,"train_rows"],side="left")+1
+        matching=train & frame.video_id.isin(videos[:cut])
+        subset=val & values.isin(held)
+        scaler=StandardScaler().fit(rgb[matching])
+        model=SGDClassifier(loss="log_loss",max_iter=16,tol=None,random_state=42)
+        model.fit(scaler.transform(rgb[matching]),frame.loc[matching,"behavior"])
+        pred=model.predict(scaler.transform(rgb[subset]))
+        rows.append(dict(holdout=name,train_size=int(matching.sum()),val_size=int(subset.sum()),
+                         excluded_group_f1=reference.loc[name,"macro_f1"],
+                         size_matched_with_group_f1=f1_score(frame.loc[subset,"behavior"],pred,average="macro")))
+    pd.DataFrame(rows).to_csv(out/"size_matched_holdout.csv",index=False)
+
+
 def holdout(out,frame,rgb):
     historical_train=frame.role.eq("train")
     validation=frame.role.eq("val")
-    token=frame.video_id.str.extract(r"_(CR\d+)_")[0]
-    date=frame.video_id.str.extract(r"_(\d{8})\.mp4$")[0]
     rows=[]; selected=[]
-    for name,values in (("product",frame.object_name),("date",date),("CR_code",token)):
+    for name,values in group_keys(frame).items():
         valid=values[historical_train & values.notna()].value_counts()
         choices=sorted(valid.index,key=lambda v:hashlib.sha256(str(v).encode()).hexdigest())
         held=set(choices[:max(1,len(choices)//5)])
@@ -159,6 +197,7 @@ def main(args):
     rgb=load_rgb(args.source,frame)
     forecasts(args.source,args.output,frame,rgb,posture)
     holdout(args.output,frame,rgb)
+    size_matched_holdout(args.output,frame,rgb)
 
 
 if __name__=="__main__":

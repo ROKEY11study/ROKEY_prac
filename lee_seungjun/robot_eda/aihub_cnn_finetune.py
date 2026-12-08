@@ -225,9 +225,25 @@ def run(args):
                 torch.cuda.reset_peak_memory_stats()
                 best=-float("inf") if task=="action" else float("inf")
                 trace=[]
-                for epoch in range(1,args.epochs+1):
+                resume_path=target/"resume.pt"
+                start_epoch=1
+                if resume_path.exists():
+                    checkpoint=torch.load(resume_path,map_location="cpu",weights_only=True)
+                    if checkpoint["epochs"] != args.epochs or checkpoint["batch"] != args.batch:
+                        raise ValueError(f"Resume configuration changed: {target}")
+                    net.load_state_dict(checkpoint["model"])
+                    optimizer.load_state_dict(checkpoint["optimizer"])
+                    amp.load_state_dict(checkpoint["amp"])
+                    torch.set_rng_state(checkpoint["rng_cpu"])
+                    torch.cuda.set_rng_state(checkpoint["rng_cuda"])
+                    trace,best=checkpoint["trace"],checkpoint["best"]
+                    start_epoch=len(trace)+1
+                elif (target/"best.pt").exists():
+                    (target/"best.pt").rename(target/"interrupted_best.pt")
+                previous_seconds=trace[-1][3] if trace else 0.
+                for epoch in range(start_epoch,args.epochs+1):
                     net.train()
-                    total=0.
+                    total=torch.zeros((),device="cuda")
                     for data in loaders["train"]:
                         tensors=[t.cuda(non_blocking=True) for t in data]
                         optimizer.zero_grad(set_to_none=True)
@@ -236,17 +252,25 @@ def run(args):
                         amp.scale(l).backward()
                         amp.step(optimizer)
                         amp.update()
-                        total+=float(l)*len(tensors[-1])
+                        total+=l.detach()*len(tensors[-1])
                     valid=value("val",evaluate("val"))
-                    trace.append((epoch,total/int(groups["train"].sum()),valid,monotonic()-start))
+                    trace.append((epoch,float(total)/int(groups["train"].sum()),valid,
+                                  previous_seconds+monotonic()-start))
                     if (valid>best if task=="action" else valid<best):
                         best=valid
-                        torch.save(net.state_dict(),target/"best.pt")
+                        torch.save(net.state_dict(),target/"best.partial")
+                        (target/"best.partial").replace(target/"best.pt")
+                    torch.save(dict(model=net.state_dict(),optimizer=optimizer.state_dict(),
+                                    amp=amp.state_dict(),rng_cpu=torch.get_rng_state(),
+                                    rng_cuda=torch.cuda.get_rng_state(),trace=trace,best=best,
+                                    epochs=args.epochs,batch=args.batch),target/"resume.partial")
+                    (target/"resume.partial").replace(resume_path)
+                    print(task,key,"epoch",epoch,round(valid,5),flush=True)
                 pd.DataFrame(trace,columns=["epoch","train_loss","validation","seconds"]).to_csv(
                     target/"curve.csv",index=False)
                 row=dict(backbone=name,freeze=freeze,view=view,seed=seed,validation=best,
                          trainable=sum(p.numel() for p in net.parameters() if p.requires_grad),
-                         parameters=sum(p.numel() for p in net.parameters()),seconds=monotonic()-start,
+                         parameters=sum(p.numel() for p in net.parameters()),seconds=trace[-1][3],
                          cuda_mib=torch.cuda.max_memory_reserved()/2**20)
                 (target/"result.json").write_text(json.dumps(row,indent=2))
                 rows.append(row)
