@@ -2,6 +2,7 @@
 import argparse
 from pathlib import Path
 
+import joblib
 import numpy as np
 import pandas as pd
 from sklearn.metrics import r2_score
@@ -35,6 +36,7 @@ def run(args):
     masks={r:frame.role.eq(r).to_numpy() for r in ("train","val","test")}
     xfit=StandardScaler().fit(raw[masks["train"]])
     yfit=StandardScaler().fit(target[masks["train"]])
+    joblib.dump(dict(input=xfit,target=yfit),args.output/"scalers.joblib")
     x={r:torch.from_numpy(xfit.transform(raw[m])).cuda() for r,m in masks.items()}
     y={r:torch.from_numpy(yfit.transform(target[m])).cuda() for r,m in masks.items()}
     classes=pd.Categorical(frame.behavior).codes.astype(np.int64)
