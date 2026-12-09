@@ -59,11 +59,7 @@ class RobotInference:
         return canvas.float().div_(255),whole.float().div_(255),bounds,torch.stack(images).cuda()
 
     @torch.inference_mode()
-    def infer(self, paths, measured=None):
-        if measured is not None:
-            measured = np.asarray(measured,dtype=np.float32)
-            if measured.shape != (len(paths),6) or not np.isfinite(measured).all():
-                raise ValueError("Expected six finite measured joints per frame")
+    def observations(self, paths):
         canvas,whole,bounds,small = self.prepare(paths)
         settings = dict(conf=.25,classes=[0],max_det=1,device=0,quantize=16,verbose=False)
         segmentation = self.segmenter.predict(canvas,**settings)
@@ -79,6 +75,15 @@ class RobotInference:
         size = bounds[:,2:]-bounds[:,:2]
         boxes = ((torch.cat([low,high],1)-bounds[:,:2].repeat(1,2))/size.repeat(1,2)*PIXELS).clamp(0,PIXELS)
         boxes = torch.where(found[:,None],boxes,boxes.new_tensor([0,0,PIXELS,PIXELS]))
+        return whole,small,mask,boxes,found,masks
+
+    @torch.inference_mode()
+    def infer(self, paths, measured=None, *, details=False):
+        if measured is not None:
+            measured = np.asarray(measured,dtype=np.float32)
+            if measured.shape != (len(paths),6) or not np.isfinite(measured).all():
+                raise ValueError("Expected six finite measured joints per frame")
+        whole,small,mask,boxes,found,masks = self.observations(paths)
         with torch.autocast("cuda",torch.float16):
             raw_pose = self.pose(small,mask,boxes,found,None).float().cpu().numpy()
             estimated = self.q_pose.inverse_transform(raw_pose)
@@ -97,7 +102,11 @@ class RobotInference:
                 residual = self.correction.predict(self.x_scale.transform(np.c_[joints,visual,base]))
                 delta = base+self.y_scale.inverse_transform(residual)
                 outcomes[source] = (scores,delta)
-        return estimated,rgb_only,outcomes,found.cpu().numpy()
+        result = estimated,rgb_only,outcomes,found.cpu().numpy()
+        if details:
+            return (*result,dict(boxes=(boxes/PIXELS).cpu().numpy(),masks=mask[:,0].bool().cpu().numpy(),
+                                 embeddings=embeddings,mask_found=masks.flatten(1).any(1).cpu().numpy()))
+        return result
 
     def predict(self, path, measured=None):
         actual = None if measured is None else [measured]
