@@ -44,3 +44,5 @@ ZIP 805개 CRC와 RGB·Depth 전수 감사를 완료했다. 위 표는 초기 �
 | 오프라인 실행 | 6차 기존 로봇 경로 | 상품 RGB-D 관측 30.30ms, 두 경로 순차 실행 99.51ms, batch 1 p50 |
 
 상품·로봇 연결은 작업 그룹 후보이며 센서 시간 정합을 증명하지 않는다. 기존 로봇 모델을 교체하지 않았다. 7차 상품 경로의 성공 확률은 미제공이다. 상세 지표와 실패 사례는 [7차 연구 보고서](AIHUB_SUCTION_PHASE7.md)에 있다.
+
+7차는 현재 지표와 체크포인트를 기준으로 종료했다. 상품 위치 검출의 Micro/Macro/Weighted F1은 81.34%/81.01%/81.81%, 다중 클래스 검출은 13.70%/9.39%/10.32%였다. 하위 상품과 전체 Precision·Recall·AP는 [198종 상품별 표](aihub_suction_results/product_198_comparison.csv)에 있다. [혼동행렬](aihub_suction_results/multiclass_confusion_matrix_198.csv)과 [포장·표면별 F1](aihub_suction_results/packaging_surface_f1.csv)도 고정했다.
