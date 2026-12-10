@@ -14,10 +14,12 @@ from torch import nn
 from torch.nn import functional as F
 from torch.utils.data import DataLoader
 from torchvision.models import resnet18
-from torchvision.ops import roi_align
 from ultralytics import YOLO, settings
 
 from aihub_vision_features import Frames
+
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.preprocessing.robot import crop
 
 VIEWS = ("rgb", "roi", "mask", "foreground", "rgb_mask", "oracle_mask", "oracle_foreground")
 
@@ -42,12 +44,6 @@ class MaskFrames(Frames):
 def sha(path):
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
-
-
-def crop(x, box, size=224):
-    indices = torch.arange(len(x), device=x.device, dtype=x.dtype)[:, None]
-    return roi_align(x, torch.cat([indices, box.to(x.dtype)], dim=1), (size, size),
-                     sampling_ratio=1, aligned=True)
 
 
 def box_iou(a, b):

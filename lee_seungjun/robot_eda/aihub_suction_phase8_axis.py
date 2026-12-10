@@ -8,6 +8,9 @@ import torch
 
 from aihub_suction_pointnet import SurfacePointNet
 
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.preprocessing.product import one_model
+
 
 def load(root, role):
     fields = ("sample_id", "cloud", "cloud_valid", "direction")
@@ -24,13 +27,6 @@ def load(root, role):
 
 def angular(pred, target):
     return np.degrees(np.arccos(np.clip(np.abs(np.sum(pred*target, axis=-1)), 0, 1)))
-
-
-def one_model(network, voxels, support):
-    device = next(network.parameters()).device
-    voxels = torch.as_tensor(voxels, device=device)
-    support = torch.as_tensor(support, device=device)
-    return network(voxels, support, None)
 
 
 def run(previous, output, epochs):

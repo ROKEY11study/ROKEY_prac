@@ -9,46 +9,14 @@ import numpy as np
 import pandas as pd
 from PIL import Image
 import torch
-from torch import nn
-from torch.nn import functional as F
 
 from aihub_suction_data import ZipMembers
 from aihub_suction_surface import neighbor_points
 from aihub_suction_surface_robust import pca
 
-
-class SurfacePointNet(nn.Module):
-    def __init__(self, use_pca):
-        super().__init__()
-        self.use_pca = use_pca
-        self.encoder = nn.Sequential(nn.Linear(3, 32), nn.ReLU(), nn.Linear(32, 64), nn.ReLU())
-        self.head = nn.Sequential(nn.Linear(67 if use_pca else 64, 48), nn.ReLU(), nn.Linear(48, 3))
-
-    def forward(self, points, valid, baseline):
-        encoded = self.encoder(points).masked_fill(~valid[..., None], -torch.inf).amax(dim=1)
-        if self.use_pca:
-            encoded = torch.cat((encoded, baseline), dim=1)
-        result = self.head(encoded)
-        return F.normalize(result + baseline if self.use_pca else result, dim=1)
-
-
-def encode_cloud(points):
-    local = points - points.mean(axis=0)
-    scale = np.sqrt(np.square(local).sum(axis=1).mean())
-    if not np.isfinite(scale) or scale <= 0:
-        return None
-    padded = np.zeros((160, 3), dtype=np.float32)
-    padded[:len(local)] = local / scale
-    return padded, np.arange(160) < len(local)
-
-
-def load_axis_ensemble(paths):
-    models = []
-    for path in paths:
-        model = SurfacePointNet(False).eval()
-        model.load_state_dict(torch.load(path, weights_only=True, map_location="cpu"))
-        models.append(model)
-    return models
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.models.product import SurfacePointNet, load_axis_ensemble
+from runtime.preprocessing.product import encode_cloud
 
 
 @torch.inference_mode()

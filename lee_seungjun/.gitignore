@@ -69,3 +69,13 @@ __pycache__/
 /robot_eda/gazebo_preview_results/metadata_audit.json
 /robot_eda/gazebo_preview_results/preview_world.sdf
 /robot_eda/*_rerun*/
+
+# Runtime and maintenance evidence stays in explicit local output directories
+/.local/
+*.mcap
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+/runtime/**/*.pt
+/runtime/**/*.pth
+/runtime/**/*.joblib

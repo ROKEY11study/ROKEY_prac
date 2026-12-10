@@ -4,11 +4,14 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import io
 from pathlib import Path
-from zipfile import BadZipFile, ZipFile
+from zipfile import BadZipFile
 
 import numpy as np
 import pandas as pd
 from PIL import Image
+
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from data.zip_members import open_archive
 
 
 def scan(root,output,workers):
@@ -25,7 +28,7 @@ def scan(root,output,workers):
         if target.exists():
             return target
         records=[]
-        with ZipFile(root/path,metadata_encoding="cp866") as archive:
+        with open_archive(root/path) as archive:
             entries=archive.infolist()
             for row in rows.itertuples(index=False):
                 record=row._asdict()

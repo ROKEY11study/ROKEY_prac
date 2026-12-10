@@ -16,26 +16,9 @@ from aihub_suction_mask_fusion import rasterize
 from aihub_suction_rgbd_pilot import SuctionPilot
 from aihub_suction_surface import neighborhood
 
-
-def backproject_depth_code(depth, pixel, intrinsics):
-    u, v = pixel
-    x, y = round(u), round(v)
-    h, w = depth.shape
-    if not (0 <= x < w and 0 <= y < h):
-        return None
-    window = depth[max(0, y - 2):y + 3, max(0, x - 2):x + 3]
-    valid = window[window > 0]
-    if not len(valid):
-        return None
-    z = float(np.median(valid))
-    return [(u - intrinsics["cx"]) * z / intrinsics["fx"],
-            (v - intrinsics["cy"]) * z / intrinsics["fy"], z]
-
-
-def encode_region(mask):
-    edges = np.flatnonzero(np.diff(np.r_[False, mask.ravel(), False]))
-    starts, ends = edges.reshape(-1, 2).T
-    return {"shape": list(mask.shape), "positive_runs": np.c_[starts, ends - starts].tolist()}
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.preprocessing.product import encode_region
+from runtime.geometry import backproject_depth_code
 
 
 def load_product_checkpoints(segmentation, heatmap, preprocessing):
@@ -45,7 +28,6 @@ def load_product_checkpoints(segmentation, heatmap, preprocessing):
     head.load_state_dict(checkpoint["model"])
     scale = float(preprocessing.read_text().split("=")[1])
     return detector, head, scale
-
 
 
 def load_preview_models(results):

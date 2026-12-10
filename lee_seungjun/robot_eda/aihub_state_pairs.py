@@ -13,7 +13,9 @@ from sklearn.mixture import GaussianMixture
 from sklearn.preprocessing import StandardScaler
 import joblib
 
-JOINTS = [f"j{i}" for i in range(1, 7)]
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.contracts import JOINTS
+
 FAILURE = ["파지 실패", "상품 이송 실패"]
 
 
@@ -25,7 +27,6 @@ def transitions(pairs, left, right, name, out):
     failure = pairs.groupby(["role", "gap_bin", left], observed=True)["next_failure"].agg(
         observations="size", failures="sum", probability="mean")
     failure.to_csv(out / f"{name}_failure_risk.csv")
-
 
 
 def markov_reference(pairs, out):
