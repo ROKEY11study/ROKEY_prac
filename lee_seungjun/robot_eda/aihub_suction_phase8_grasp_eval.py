@@ -83,11 +83,11 @@ def choose_axis(data, output, config):
     return config
 
 
-def held(data, previous, output, config):
+def held(data, previous, output, config, split="holdout", label="phase8_locked"):
     root = output / "grasp_selection"
-    p7 = pd.read_parquet(previous / "selected_api_held/predictions.parquet").query("role=='holdout'")
+    p7 = pd.read_parquet(previous / "selected_api_held/predictions.parquet").query("role == @split")
     product = Phase8Product(config, classification=False)
-    ds = GraspPoseDataset(data, config["product_dataset"], "holdout")
+    ds = GraspPoseDataset(data, config["product_dataset"], split)
     rows = ds.rows.loc[ds.rows.sample_id.isin(p7.sample_id)].sort_values(["rgb_archive_path", "rgb_member_id"])
     if len(rows) != len(p7):
         raise ValueError("The fixed phase-seven grasp comparison cohort changed")
@@ -110,7 +110,7 @@ def held(data, previous, output, config):
     scored = pd.DataFrame(records)
     scored.to_parquet(root / "holdout_details.parquet", index=False)
     point = []
-    sources = [("phase7", p7), ("phase8_locked", scored)]
+    sources = [("phase7", p7), (label, scored)]
     for kind, frame in sources:
         for field, values in (("overall", [("all", frame)]), ("product", frame.groupby("product_class"))):
             for level, f in values:

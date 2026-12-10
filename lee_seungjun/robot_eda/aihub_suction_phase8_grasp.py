@@ -114,10 +114,14 @@ def uv_targets(content, indices, transform):
     return uv
 
 
-def points(logits, mask, k, transform=None):
+def points(logits, mask, k, transform=None, *, threshold=0., separation=1):
     side = logits.shape[-1]
     visible = F.adaptive_max_pool2d(mask, (side, side))[:, 0] > 0
     values = logits.float().masked_fill(~visible, -torch.inf).clone()
+    if threshold:
+        peak = logits.detach().float().masked_fill(~visible, -torch.inf).flatten(1).softmax(1).reshape_as(values)
+        relative = peak / peak.amax(dim=(1,2), keepdim=True).clamp_min(1e-12)
+        values.masked_fill_(relative < threshold, -torch.inf)
     sequence = []
     index = torch.arange(side, device=values.device)
     for _ in range(k):
@@ -128,8 +132,8 @@ def points(logits, mask, k, transform=None):
             uv = (torch.bmm(transform[:, :, :2], (2*uv-1)[:, :, None]).squeeze(-1)+transform[:, :, 2]+1)/2
         uv = uv.masked_fill(~scores.isfinite()[:, None], torch.nan)
         sequence.append(uv)
-        blocked = ((index[None, :, None]-y[:, None, None]).abs() <= 1) & (
-            (index[None, None, :]-x[:, None, None]).abs() <= 1)
+        blocked = ((index[None, :, None]-y[:, None, None]).abs() <= separation) & (
+            (index[None, None, :]-x[:, None, None]).abs() <= separation)
         values.masked_fill_(blocked, -torch.inf)
     return torch.stack(sequence, dim=1).cpu().numpy()
 

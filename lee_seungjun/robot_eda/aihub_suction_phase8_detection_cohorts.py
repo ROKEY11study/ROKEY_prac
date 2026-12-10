@@ -10,13 +10,13 @@ from aihub_suction_phase8_product_selection import cohort
 from aihub_suction_taxonomy_evaluate import greedy_matches, pairwise_iou, rates, truth_for_scene
 
 
-def run(previous, output):
+def run(previous, output, *, reference="phase7_multiclass", reference_confidence=.25, source_output=None):
     root = output / "product_selection"
     winning = json.loads((root / "selected.json").read_text())
-    rows, _ = cohort(previous, output, "holdout")
+    rows, _ = cohort(previous, source_output or output, "holdout")
     names = json.loads((previous / "product_taxonomy/dataset.yaml").read_text())["names"]
     classes = dict(zip(names, range(len(names))))
-    methods = [("phase7_multiclass", .25), (winning["method"], winning["confidence"])]
+    methods = [(reference, reference_confidence), (winning["method"], winning["confidence"])]
     methods = list(dict.fromkeys(methods))
     all_scores = []
     all_recall = []

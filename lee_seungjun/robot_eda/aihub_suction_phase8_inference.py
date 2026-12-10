@@ -23,7 +23,7 @@ from aihub_suction_preview import backproject_depth_code, encode_region
 from aihub_suction_surface import neighbor_points, neighborhood
 
 
-def predict_axis(depth, intr, pixel, networks, radii):
+def predict_axis(depth, intr, pixel, networks, radii, samples=160):
     axes = []
     for radius in radii:
         support = neighbor_points(depth, intr, *pixel, radius=radius)
@@ -31,7 +31,7 @@ def predict_axis(depth, intr, pixel, networks, radii):
         if encoded is not None:
             cloud, valid = encoded
             for net in networks:
-                axes.append(one_model(net, cloud[None], valid[None]).cpu().numpy()[0])
+                axes.append(one_model(net, cloud[None, :samples], valid[None, :samples]).cpu().numpy()[0])
     if not axes:
         return None
     axes = np.stack(axes)
@@ -62,9 +62,11 @@ class Phase8Product:
             axis.load_state_dict(weights["model"])
             self.axis_models = [axis]
             self.radii = weights["radii"]
+            self.axis_samples = weights.get("samples", 160)
         else:
             self.axis_models = load_axis_ensemble(config["phase7_axis"])
             self.radii = [23]
+            self.axis_samples = 160
         self.classification = config.get("product_categories") if classification else None
         self.roi = None
         if self.classification:
@@ -105,13 +107,25 @@ class Phase8Product:
             "rgb": np.array(Image.fromarray(rgb).resize((side, side), Image.Resampling.BILINEAR))[None],
             "depth": np.array(Image.fromarray(depth).resize((side, side), Image.Resampling.NEAREST))[None],
         }
-        transform = warp(mask) if self.kind == "roi" else None
+        point_config = self.config.get("point_operating", {})
+        transform = warp(mask, point_config.get("padding", .10)) if self.kind == "roi" else None
         with torch.autocast("cuda", dtype=torch.float16):
             sample_input = batch(sample, mask, [0], self.depth_scale, self.size, transform)
             heatmap = point_output(self.point, sample_input, self.kind)
-            uv = points(heatmap, sample_input[2], 5, transform.cuda() if transform is not None else None)[0]
+            heat_scale = point_config.get("heat_scale", 1.)
+            if heat_scale != 1.:
+                size = round(heatmap.shape[-1] * heat_scale)
+                heatmap = F.interpolate(heatmap[:, None], size=(size, size), mode="bilinear",
+                                        align_corners=False)[:, 0]
+            uv = points(heatmap, sample_input[2], point_config.get("top_k", 5),
+                        transform.cuda() if transform is not None else None,
+                        threshold=point_config.get("peak", 0.),
+                        separation=point_config.get("separation", 1))[0]
             area_rgb, area_z, area_mask = batch(sample, mask, [0], self.region_scale, 128)
-            region = self.region(torch.cat((area_rgb, area_z), dim=1)).ge(0) & area_mask[:, 0].gt(0)
+            logits = self.region(torch.cat((area_rgb, area_z), dim=1))
+            threshold = self.config.get("region_operating", {}).get("threshold", .50)
+            threshold_logit = float(np.log(threshold / (1-threshold)))
+            region = logits.ge(threshold_logit) & area_mask[:, 0].gt(0)
         h, w = depth.shape
         candidates = []
         for guess in uv[np.isfinite(uv).all(1)]:
@@ -119,11 +133,12 @@ class Phase8Product:
             candidates.append(dict(uv=px, camera_depth_code_xyz=backproject_depth_code(depth, px, intrinsics)))
         first = candidates[0]["uv"] if candidates else None
         plane = neighborhood(depth, intrinsics, *first, 23) if first else None
-        axis = predict_axis(depth, intrinsics, first, self.axis_models, self.radii) if first else None
+        axis = predict_axis(depth, intrinsics, first, self.axis_models, self.radii, self.axis_samples) if first else None
         class_boxes = []
         if self.classification:
             checkpoint = self.classification["checkpoint"][0]
             proposal = self.detector(checkpoint).predict(frame, imgsz=512, device=0, conf=.001, max_det=100,
+                                                         iou=self.classification.get("nms", .7),
                                                          quantize=16, verbose=False)[0]
             confidence = proposal.boxes.conf.cpu().numpy()
             bbox = proposal.boxes.xyxy.cpu().numpy()
@@ -159,6 +174,10 @@ class Phase8Observations:
                 if updated:
                     state = torch.load(updated, map_location="cpu", weights_only=True)
                     self.robot.model.fusion.load_state_dict(state["model"])
+                    if self.config.get("robot_action_scaler"):
+                        import joblib
+
+                        self.robot.model.q_action = joblib.load(self.config["robot_action_scaler"])
             robot = self.robot.predict(robot_image, joints)
         return dict(product_observation=perception, robot_observation=robot,
                     cross_sensor_registration="unverified", product_used_in_robot_forecast=False)
