@@ -1,0 +1,13 @@
+- {ros_topic_name: /clock, gz_topic_name: /clock, ros_type_name: 'rosgraph_msgs/msg/Clock', gz_type_name: gz.msgs.Clock, direction: GZ_TO_ROS}
+- {ros_topic_name: /product_camera/image_raw, gz_topic_name: /cell/product/image, ros_type_name: 'sensor_msgs/msg/Image', gz_type_name: gz.msgs.Image, direction: GZ_TO_ROS, qos_profile: SENSOR_DATA}
+- {ros_topic_name: /product_camera/depth/image_raw, gz_topic_name: /cell/product/depth_image, ros_type_name: 'sensor_msgs/msg/Image', gz_type_name: gz.msgs.Image, direction: GZ_TO_ROS, qos_profile: SENSOR_DATA}
+- {ros_topic_name: /product_camera/camera_info, gz_topic_name: /cell/product/camera_info, ros_type_name: 'sensor_msgs/msg/CameraInfo', gz_type_name: gz.msgs.CameraInfo, direction: GZ_TO_ROS, qos_profile: SENSOR_DATA}
+- {ros_topic_name: /robot_camera/image_raw, gz_topic_name: /cell/robot/image, ros_type_name: 'sensor_msgs/msg/Image', gz_type_name: gz.msgs.Image, direction: GZ_TO_ROS, qos_profile: SENSOR_DATA}
+- {ros_topic_name: /cell/contact, gz_topic_name: /world/suction_cell/model/suction_surrogate/link/suction_tip/sensor/suction_contact/contact, ros_type_name: 'ros_gz_interfaces/msg/Contacts', gz_type_name: gz.msgs.Contacts, direction: GZ_TO_ROS}
+- {ros_topic_name: /cell/suction/target, gz_topic_name: /cell/suction/target, ros_type_name: 'std_msgs/msg/String', gz_type_name: gz.msgs.StringMsg, direction: ROS_TO_GZ}
+- {ros_topic_name: /cell/suction/request, gz_topic_name: /cell/suction/request, ros_type_name: 'std_msgs/msg/Bool', gz_type_name: gz.msgs.Boolean, direction: ROS_TO_GZ}
+- {ros_topic_name: /cell/suction/state, gz_topic_name: /cell/suction/state, ros_type_name: 'std_msgs/msg/String', gz_type_name: gz.msgs.StringMsg, direction: GZ_TO_ROS}
+- {ros_topic_name: /cell/object/sample_a/pose, gz_topic_name: /cell/object/sample_a/pose, ros_type_name: 'geometry_msgs/msg/Pose', gz_type_name: gz.msgs.Pose, direction: GZ_TO_ROS}
+- {ros_topic_name: /cell/object/sample_b/pose, gz_topic_name: /cell/object/sample_b/pose, ros_type_name: 'geometry_msgs/msg/Pose', gz_type_name: gz.msgs.Pose, direction: GZ_TO_ROS}
+- {ros_topic_name: /cell/object/sample_c/pose, gz_topic_name: /cell/object/sample_c/pose, ros_type_name: 'geometry_msgs/msg/Pose', gz_type_name: gz.msgs.Pose, direction: GZ_TO_ROS}
+- {service_name: /world/suction_cell/set_pose, ros_type_name: 'ros_gz_interfaces/srv/SetEntityPose', gz_req_type_name: gz.msgs.Pose, gz_rep_type_name: gz.msgs.Boolean}

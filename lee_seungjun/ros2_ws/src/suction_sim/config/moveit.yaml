@@ -1,0 +1,28 @@
+robot_description_kinematics:
+  arm:
+    kinematics_solver: kdl_kinematics_plugin/KDLKinematicsPlugin
+    kinematics_solver_search_resolution: 0.005
+    kinematics_solver_timeout: 0.12
+planning_pipelines: [ompl]
+default_planning_pipeline: ompl
+ompl:
+  planning_plugins: [ompl_interface/OMPLPlanner]
+  request_adapters: [default_planning_request_adapters/ResolveConstraintFrames, default_planning_request_adapters/ValidateWorkspaceBounds, default_planning_request_adapters/CheckStartStateBounds, default_planning_request_adapters/CheckStartStateCollision]
+  response_adapters: [default_planning_response_adapters/AddTimeOptimalParameterization, default_planning_response_adapters/ValidateSolution, default_planning_response_adapters/DisplayMotionPath]
+  planner_configs:
+    RRTConnectkConfigDefault: {type: geometric::RRTConnect, range: 0.0}
+  arm: {planner_configs: [RRTConnectkConfigDefault]}
+publish_robot_description_semantic: true
+publish_planning_scene: true
+publish_geometry_updates: true
+publish_state_updates: true
+publish_transforms_updates: true
+allow_trajectory_execution: false
+robot_description_planning:
+  joint_limits:
+    j1: {has_velocity_limits: true, max_velocity: 1.6, has_acceleration_limits: true, max_acceleration: 2.0}
+    j2: {has_velocity_limits: true, max_velocity: 1.6, has_acceleration_limits: true, max_acceleration: 2.0}
+    j3: {has_velocity_limits: true, max_velocity: 1.6, has_acceleration_limits: true, max_acceleration: 2.0}
+    j4: {has_velocity_limits: true, max_velocity: 1.6, has_acceleration_limits: true, max_acceleration: 2.0}
+    j5: {has_velocity_limits: true, max_velocity: 1.6, has_acceleration_limits: true, max_acceleration: 2.0}
+    j6: {has_velocity_limits: true, max_velocity: 1.6, has_acceleration_limits: true, max_acceleration: 2.0}

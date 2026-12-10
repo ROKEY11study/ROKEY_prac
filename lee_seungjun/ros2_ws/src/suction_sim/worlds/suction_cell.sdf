@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="suction_cell">
+    <physics name="cell" type="ignored"><max_step_size>0.002</max_step_size><real_time_factor>1</real_time_factor></physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <scene><ambient>.56 .56 .56 1</ambient><background>.22 .26 .30 1</background></scene>
+    <light name="sun" type="directional"><pose>0 0 3 0 0 0</pose><diffuse>.8 .8 .8 1</diffuse><direction>-.2 .15 -1</direction><cast_shadows>true</cast_shadows></light>
+    <model name="floor"><static>true</static><link name="ground"><pose>0 0 -.02 0 0 0</pose>
+      <collision name="ground_collision"><geometry><box><size>4 4 .04</size></box></geometry></collision>
+      <visual name="ground_visual"><geometry><box><size>4 4 .04</size></box></geometry><material><diffuse>.38 .41 .44 1</diffuse></material></visual>
+    </link></model>
+    <model name="table"><static>true</static><pose>.52 0 .44 0 0 0</pose><link name="surface">
+      <collision name="table_collision"><geometry><box><size>.72 .83 .04</size></box></geometry></collision>
+      <visual name="table_visual"><geometry><box><size>.72 .83 .04</size></box></geometry><material><diffuse>.48 .49 .46 1</diffuse></material></visual>
+    </link></model>
+    <model name="source_tray"><static>true</static><pose>.47 -.16 .47 0 0 0</pose><link name="rim">
+      <visual name="rim_link"><pose>0 0 -.009 0 0 0</pose><geometry><box><size>.22 .20 .002</size></box></geometry><material><diffuse>.22 .32 .41 1</diffuse></material></visual>
+    </link></model>
+    <model name="drop_tray"><static>true</static><pose>.48 .22 .46 0 0 0</pose><link name="rim">
+      <visual name="tile"><pose>0 0 .001 0 0 0</pose><geometry><box><size>.22 .21 .002</size></box></geometry><material><diffuse>.19 .46 .35 1</diffuse></material></visual>
+      <collision name="edge_a"><pose>0 .112 .017 0 0 0</pose><geometry><box><size>.23 .012 .034</size></box></geometry></collision>
+      <collision name="edge_b"><pose>0 -.112 .017 0 0 0</pose><geometry><box><size>.23 .012 .034</size></box></geometry></collision>
+      <visual name="edge_a"><pose>0 .112 .017 0 0 0</pose><geometry><box><size>.23 .012 .034</size></box></geometry><material><diffuse>.19 .46 .35 1</diffuse></material></visual>
+      <visual name="edge_b"><pose>0 -.112 .017 0 0 0</pose><geometry><box><size>.23 .012 .034</size></box></geometry><material><diffuse>.19 .46 .35 1</diffuse></material></visual>
+    </link></model>
+    <model name="sample_a"><pose>.47 -.16 .496 0 0 0</pose><link name="body">
+      <inertial><mass>.12</mass><inertia><ixx>.000095</ixx><iyy>.00013</iyy><izz>.00014</izz></inertia></inertial>
+      <collision name="object_collision"><geometry><box><size>.088 .072 .07</size></box></geometry></collision>
+      <visual name="object_visual"><geometry><box><size>.088 .072 .07</size></box></geometry><material><diffuse>.78 .21 .13 1</diffuse></material></visual>
+      <visual name="label"><pose>0 0 .0352 0 0 0</pose><geometry><box><size>.054 .042 .0005</size></box></geometry><material><diffuse>.96 .81 .34 1</diffuse></material></visual>
+    </link></model>
+    <model name="sample_b"><pose>.69 -.28 .497 0 0 0</pose><link name="body">
+      <inertial><mass>.13</mass><inertia><ixx>.000087</ixx><iyy>.000087</iyy><izz>.00008</izz></inertia></inertial>
+      <collision name="object_collision"><geometry><cylinder><radius>.04</radius><length>.072</length></cylinder></geometry></collision>
+      <visual name="object_visual"><geometry><cylinder><radius>.04</radius><length>.072</length></cylinder></geometry><material><diffuse>.25 .44 .74 1</diffuse></material></visual>
+    </link></model>
+    <model name="sample_c"><pose>.71 .11 .481 0 0 0</pose><link name="body">
+      <inertial><mass>.05</mass><inertia><ixx>.000013</ixx><iyy>.000014</iyy><izz>.000014</izz></inertia></inertial>
+      <collision name="object_collision"><geometry><box><size>.046 .035 .04</size></box></geometry></collision>
+      <visual name="object_visual"><geometry><box><size>.046 .035 .04</size></box></geometry><material><diffuse>.41 .68 .30 1</diffuse></material></visual>
+    </link></model>
+    <model name="product_camera"><static>true</static><pose>.49 0 1.32 0 1.57079632679 0</pose>
+      <link name="product_camera_link"><sensor name="product_rgbd" type="rgbd_camera">
+        <topic>/cell/product</topic><gz_frame_id>product_camera_optical_frame</gz_frame_id>
+        <always_on>true</always_on><update_rate>12</update_rate>
+        <camera><horizontal_fov>1.02</horizontal_fov><image><width>640</width><height>480</height><format>R8G8B8</format></image>
+          <clip><near>.09</near><far>3</far></clip>
+        </camera>
+      </sensor></link>
+    </model>
+    <model name="robot_camera"><static>true</static><pose>.95 -1.07 .93 0 .19 2.10</pose>
+      <link name="robot_camera_link"><sensor name="robot_rgb" type="camera">
+        <topic>/cell/robot/image</topic><gz_frame_id>robot_camera_optical_frame</gz_frame_id>
+        <always_on>true</always_on><update_rate>12</update_rate>
+        <camera><horizontal_fov>1.08</horizontal_fov><image><width>640</width><height>480</height><format>R8G8B8</format></image>
+          <clip><near>.08</near><far>4</far></clip>
+        </camera>
+      </sensor></link>
+    </model>
+  </world>
+</sdf>

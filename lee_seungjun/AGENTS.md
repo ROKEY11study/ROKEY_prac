@@ -58,3 +58,19 @@ DESIGN.md 29절의 이번 작업은 두 문서의 정합화 및 기존 상태 �
 2026-12-09의 7차 연구는 AI Hub RGB-D와 진공 흡착 데이터로 확장한다. 기존 1~6차 모델과 결과를 보존하고, 기존 튜닝은 별도 산출물로 유지한다. ZIP 원본을 보존하며 전체 추출 없이 접근한다. 기존 영상 분할에 연결된 보류 그룹은 신규 학습과 통계 추정에도 사용하지 않는다. 데이터 검증 상태와 진행은 [7차 연구 기록](robot_eda/AIHUB_SUCTION_PHASE7.md)을 따른다.
 
 확정 상품 Test와 Holdout 각각 300개 그룹에서 선택된 통합 API를 그대로 평가했다. 상품 조건부 자세 검색은 동일 갤러리와 학습 내부 작업 그룹 CV를 사용한다. 전체 라벨 통계와 평가 모델이 처리 가능한 데이터의 통계는 별도로 기록한다.
+
+7차는 종료했다. 결과·체크포인트·선택 Manifest를 고정한다. 8차는 [취약 지표 개선과 모델 선정 기록](robot_eda/AIHUB_PHASE8.md)을 따른다. 과제별 기존 기준과 최대 두 가지 개선 방법, 최초 최대 30 epoch, 명확한 개선 지속 시 최대 50 epoch를 적용한다. 평가했던 Test·Holdout은 모델 선택에 사용하지 않는다. 신규 Caption/VLM·다운로드·광범위 HPO를 실행하지 않는다. 8차 종료 후 9차는 자동으로 시작하지 않는다.
+
+8차의 사전 비교와 통합 API 지연 검증을 종료했다. 선택된 상품 분류·분할·흡착점과 기존 로봇·U-Net·PointNet 경로는 `suction_phase8/phase8_selected_manifest.json`에 고정한다. [1~8차 종합 비교](robot_eda/AIHUB_PHASE1_8_COMPARISON.md).
+
+## 36. 최종 하이퍼파라미터 최적화
+
+2026-12-09 12:45 UTC에 별도 사용자 지시로 9차를 시작했다. 전체 100 Trial, 기존 GPU 최대 4시간, SSD 여유 50 GiB를 유지한다. 기존 8차 구조와 동결 범위를 유지하고 상품 및 행동 개발 그룹에서만 모델·작동점을 선택한다. 결과가 완성된 단계는 SQLite와 고정 선택 Manifest를 읽어 재개한다. [9차 HPO 보고서](robot_eda/AIHUB_PHASE9_HPO.md)
+
+10차는 ROS 2 Jazzy 및 Gazebo Sim 통합에 해당하며 별도 요청 이후 실행한다.
+
+2026-12-09 13:00 UTC에 9차를 종료했다. 53 Trial과 고정 Test·Holdout 결과를 기록했다. 최종 설정과 검증 체크포인트는 `suction_phase9/phase9_final_manifest.json`에 고정한다. [1~9차 종합 비교](robot_eda/AIHUB_PHASE1_9_COMPARISON.md)
+
+## 37. ROS 2 Jazzy·Gazebo Harmonic 시스템 통합
+
+10차 사용자 지시에 따라 미리 선택한 9차 관측 모델을 동결하고 6축 시뮬레이션 셀을 구축했다. 수락된 제어 명령과 관측 및 결과를 rosbag2에서 구분한다. 실제 하드웨어 제어와 11차 자동 진입은 금지한다. Oracle과 기하 조건은 각 3회 배치에 성공했고, ML은 세 번 모두 대상 검출에서 종료됐다. [10차 연구 보고서](robot_eda/AIHUB_PHASE10_SIMULATION.md) · [1~10차 종합 비교](robot_eda/AIHUB_PHASE1_10_COMPARISON.md)
