@@ -1,0 +1,438 @@
+{
+  "gazebo": [
+    {
+      "fixture": "bag_observation.npz",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 307200,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 10,
+      "highest_proposal": 0.273681640625,
+      "highest_by_input_size": {
+        "512": 0.273681640625,
+        "640": 0.10821533203125,
+        "768": 0.1766357421875
+      },
+      "proposals_above": {
+        "0.01": 3,
+        "0.05": 2,
+        "0.1": 2,
+        "0.25": 1,
+        "0.30000000000000004": 0
+      },
+      "frozen_detections": 0,
+      "segmentation_instances": 1,
+      "heatmap_candidates": 5,
+      "learned_axis": true
+    },
+    {
+      "fixture": "live_00.npz",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 307200,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 4,
+      "highest_proposal": 0.044342041015625,
+      "highest_by_input_size": {
+        "512": 0.044342041015625,
+        "640": 0.162353515625,
+        "768": 0.00591278076171875
+      },
+      "proposals_above": {
+        "0.01": 3,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.30000000000000004": 0
+      },
+      "frozen_detections": 0,
+      "segmentation_instances": 1,
+      "heatmap_candidates": 0,
+      "learned_axis": false
+    },
+    {
+      "fixture": "live_01.npz",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 307200,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 3,
+      "highest_proposal": 0.004024505615234375,
+      "highest_by_input_size": {
+        "512": 0.004024505615234375,
+        "640": 0.00815582275390625,
+        "768": 0.027801513671875
+      },
+      "proposals_above": {
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.30000000000000004": 0
+      },
+      "frozen_detections": 0,
+      "segmentation_instances": 1,
+      "heatmap_candidates": 0,
+      "learned_axis": false
+    },
+    {
+      "fixture": "live_02.npz",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 307200,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 4,
+      "highest_proposal": 0.0154266357421875,
+      "highest_by_input_size": {
+        "512": 0.0154266357421875,
+        "640": 0.019866943359375,
+        "768": 0.0103302001953125
+      },
+      "proposals_above": {
+        "0.01": 1,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.30000000000000004": 0
+      },
+      "frozen_detections": 0,
+      "segmentation_instances": 0,
+      "heatmap_candidates": 0,
+      "learned_axis": false
+    },
+    {
+      "fixture": "live_03.npz",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 307200,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 5,
+      "highest_proposal": 0.4765625,
+      "highest_by_input_size": {
+        "512": 0.4765625,
+        "640": 0.0618896484375,
+        "768": 0.06658935546875
+      },
+      "proposals_above": {
+        "0.01": 2,
+        "0.05": 2,
+        "0.1": 1,
+        "0.25": 1,
+        "0.30000000000000004": 1
+      },
+      "frozen_detections": 1,
+      "segmentation_instances": 0,
+      "heatmap_candidates": 5,
+      "learned_axis": true
+    },
+    {
+      "fixture": "live_04.npz",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 307200,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 8,
+      "highest_proposal": 0.00864410400390625,
+      "highest_by_input_size": {
+        "512": 0.00864410400390625,
+        "640": 0.00690460205078125,
+        "768": 0.00933837890625
+      },
+      "proposals_above": {
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.30000000000000004": 0
+      },
+      "frozen_detections": 0,
+      "segmentation_instances": 0,
+      "heatmap_candidates": 0,
+      "learned_axis": false
+    },
+    {
+      "fixture": "live_05.npz",
+      "rgb_shape": [
+        480,
+        640,
+        3
+      ],
+      "depth_shape": [
+        480,
+        640
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 307200,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 7,
+      "highest_proposal": 0.004665374755859375,
+      "highest_by_input_size": {
+        "512": 0.004665374755859375,
+        "640": 0.003635406494140625,
+        "768": 0.006771087646484375
+      },
+      "proposals_above": {
+        "0.01": 0,
+        "0.05": 0,
+        "0.1": 0,
+        "0.25": 0,
+        "0.30000000000000004": 0
+      },
+      "frozen_detections": 0,
+      "segmentation_instances": 0,
+      "heatmap_candidates": 0,
+      "learned_axis": false
+    }
+  ],
+  "aihub_validation": [
+    {
+      "manifest_index": 9,
+      "rgb_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "depth_shape": [
+        1080,
+        1920
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 1624735,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 10,
+      "highest_proposal": 0.32763671875,
+      "highest_by_input_size": {
+        "512": 0.32763671875,
+        "640": 0.2958984375,
+        "768": 0.462890625
+      },
+      "proposals_above": {
+        "0.01": 2,
+        "0.05": 1,
+        "0.1": 1,
+        "0.25": 1,
+        "0.30000000000000004": 1
+      },
+      "frozen_detections": 1,
+      "segmentation_instances": 1,
+      "heatmap_candidates": 5,
+      "learned_axis": true
+    },
+    {
+      "manifest_index": 42,
+      "rgb_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "depth_shape": [
+        1080,
+        1920
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 1633624,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 24,
+      "highest_proposal": 0.43408203125,
+      "highest_by_input_size": {
+        "512": 0.43408203125,
+        "640": 0.282958984375,
+        "768": 0.1871337890625
+      },
+      "proposals_above": {
+        "0.01": 9,
+        "0.05": 5,
+        "0.1": 3,
+        "0.25": 1,
+        "0.30000000000000004": 1
+      },
+      "frozen_detections": 1,
+      "segmentation_instances": 5,
+      "heatmap_candidates": 5,
+      "learned_axis": true
+    },
+    {
+      "manifest_index": 89,
+      "rgb_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "depth_shape": [
+        1080,
+        1920
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 1829380,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 53,
+      "highest_proposal": 0.2322998046875,
+      "highest_by_input_size": {
+        "512": 0.2322998046875,
+        "640": 0.381103515625,
+        "768": 0.7041015625
+      },
+      "proposals_above": {
+        "0.01": 24,
+        "0.05": 14,
+        "0.1": 7,
+        "0.25": 0,
+        "0.30000000000000004": 0
+      },
+      "frozen_detections": 0,
+      "segmentation_instances": 7,
+      "heatmap_candidates": 5,
+      "learned_axis": true
+    },
+    {
+      "manifest_index": 256,
+      "rgb_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "depth_shape": [
+        1080,
+        1920
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 1682288,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 10,
+      "highest_proposal": 0.5390625,
+      "highest_by_input_size": {
+        "512": 0.5390625,
+        "640": 0.525390625,
+        "768": 0.77734375
+      },
+      "proposals_above": {
+        "0.01": 9,
+        "0.05": 8,
+        "0.1": 8,
+        "0.25": 7,
+        "0.30000000000000004": 5
+      },
+      "frozen_detections": 5,
+      "segmentation_instances": 8,
+      "heatmap_candidates": 5,
+      "learned_axis": true
+    },
+    {
+      "manifest_index": 680,
+      "rgb_shape": [
+        1080,
+        1920,
+        3
+      ],
+      "depth_shape": [
+        1080,
+        1920
+      ],
+      "depth_dtype": "uint16",
+      "rgb_dtype": "uint8",
+      "valid_depth": 1759837,
+      "classes": 200,
+      "distinct_class_names": 200,
+      "reference_confidence": 0.30000000000000004,
+      "raw_proposals": 24,
+      "highest_proposal": 0.82666015625,
+      "highest_by_input_size": {
+        "512": 0.82666015625,
+        "640": 0.71044921875,
+        "768": 0.638671875
+      },
+      "proposals_above": {
+        "0.01": 14,
+        "0.05": 9,
+        "0.1": 7,
+        "0.25": 7,
+        "0.30000000000000004": 5
+      },
+      "frozen_detections": 5,
+      "segmentation_instances": 6,
+      "heatmap_candidates": 5,
+      "learned_axis": true
+    }
+  ]
+}

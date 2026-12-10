@@ -1,0 +1,659 @@
+[
+  {
+    "condition": "geometry",
+    "mode": "current",
+    "run": "release_matrix",
+    "n": 3,
+    "success": 3,
+    "failures": {},
+    "detected": {
+      "n": 3,
+      "count": 3
+    },
+    "attached": {
+      "n": 3,
+      "count": 3
+    },
+    "lifted": {
+      "n": 3,
+      "count": 3
+    },
+    "placed": {
+      "n": 3,
+      "count": 3
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 18.738072080343652,
+      "sample_sd": 0.33949054873983725
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 119.09772564346592,
+      "sample_sd": 0.5526857027714573
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 17.697504003687452,
+      "sample_sd": 2.146886629994352
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 1,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 12.485528141997444,
+      "sample_sd": 4.50301967512809
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 9,
+      "mean": 0.0011974022422713347,
+      "sample_sd": 0.00043906524203024175
+    },
+    "yaw_errors_deg": {
+      "n": 6,
+      "mean": 0.04282732881867411,
+      "sample_sd": 0.05268521934184743
+    }
+  },
+  {
+    "condition": "geometry",
+    "mode": "fixed",
+    "run": "fixed_transport_recheck",
+    "n": 3,
+    "success": 3,
+    "failures": {},
+    "detected": {
+      "n": 3,
+      "count": 3
+    },
+    "attached": {
+      "n": 3,
+      "count": 3
+    },
+    "lifted": {
+      "n": 3,
+      "count": 3
+    },
+    "placed": {
+      "n": 3,
+      "count": 3
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 18.54136159767707,
+      "sample_sd": 0.0544059900347908
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 106.12649967273076,
+      "sample_sd": 0.6404406519294317
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 14.102651989863565,
+      "sample_sd": 0.7797468472501564
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 1,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 11.422600790353803,
+      "sample_sd": 0.2634306950572906
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    },
+    "yaw_errors_deg": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    }
+  },
+  {
+    "condition": "geometry",
+    "mode": "randomized",
+    "run": "release_matrix",
+    "n": 3,
+    "success": 3,
+    "failures": {},
+    "detected": {
+      "n": 3,
+      "count": 3
+    },
+    "attached": {
+      "n": 3,
+      "count": 3
+    },
+    "lifted": {
+      "n": 3,
+      "count": 3
+    },
+    "placed": {
+      "n": 3,
+      "count": 3
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 18.977000204341795,
+      "sample_sd": 0.04835564666809717
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 121.16984964814037,
+      "sample_sd": 1.801662307297587
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 16.97836849295224,
+      "sample_sd": 1.640938899112493
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 1,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 10.550586713012308,
+      "sample_sd": 1.3299217658371187
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 9,
+      "mean": 0.0013027766165199105,
+      "sample_sd": 0.00034401266327472544
+    },
+    "yaw_errors_deg": {
+      "n": 6,
+      "mean": 0.08094663655184117,
+      "sample_sd": 0.17420618552831127
+    }
+  },
+  {
+    "condition": "ml",
+    "mode": "current",
+    "run": "release_matrix",
+    "n": 3,
+    "success": 1,
+    "failures": {
+      "no_valid_dynamic_candidate": 1,
+      "product_detection_missing": 1
+    },
+    "detected": {
+      "n": 3,
+      "count": 2
+    },
+    "attached": {
+      "n": 3,
+      "count": 1
+    },
+    "lifted": {
+      "n": 3,
+      "count": 1
+    },
+    "placed": {
+      "n": 3,
+      "count": 1
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 8.416536307660863,
+      "sample_sd": 8.846621385979482
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 119.64067999118318,
+      "sample_sd": 0.5236355521273802
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 16.88800899622341,
+      "sample_sd": 4.436500234642211
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 0.3333333333333333,
+      "sample_sd": 0.5773502691896257
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 9.98062456868744,
+      "sample_sd": 0.3335467783704387
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 1,
+      "mean": 0.0010467738855146084,
+      "sample_sd": null
+    },
+    "yaw_errors_deg": {
+      "n": 1,
+      "mean": 0.05969529571778269,
+      "sample_sd": null
+    }
+  },
+  {
+    "condition": "ml",
+    "mode": "fixed",
+    "run": "release_matrix",
+    "n": 3,
+    "success": 0,
+    "failures": {
+      "product_detection_missing": 3
+    },
+    "detected": {
+      "n": 3,
+      "count": 0
+    },
+    "attached": {
+      "n": 3,
+      "count": 0
+    },
+    "lifted": {
+      "n": 3,
+      "count": 0
+    },
+    "placed": {
+      "n": 3,
+      "count": 0
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 3.3053187823388726,
+      "sample_sd": 0.05820236937357407
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 107.00298096829404,
+      "sample_sd": 0.20009854084756123
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 14.95285266234229,
+      "sample_sd": 1.2582732621014057
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 9.85449333259991,
+      "sample_sd": 0.29225759170142707
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    },
+    "yaw_errors_deg": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    }
+  },
+  {
+    "condition": "ml",
+    "mode": "randomized",
+    "run": "release_matrix",
+    "n": 3,
+    "success": 0,
+    "failures": {
+      "product_detection_missing": 3
+    },
+    "detected": {
+      "n": 3,
+      "count": 0
+    },
+    "attached": {
+      "n": 3,
+      "count": 0
+    },
+    "lifted": {
+      "n": 3,
+      "count": 0
+    },
+    "placed": {
+      "n": 3,
+      "count": 0
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 3.6148601746729887,
+      "sample_sd": 0.29694254119093144
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 120.41718730082114,
+      "sample_sd": 1.5066969306962612
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 17.371071347345907,
+      "sample_sd": 3.4302998594212992
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 10.088454304379411,
+      "sample_sd": 0.6904401297531889
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    },
+    "yaw_errors_deg": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    }
+  },
+  {
+    "condition": "ml_localization",
+    "mode": "current",
+    "run": "localization_pilot",
+    "n": 3,
+    "success": 0,
+    "failures": {
+      "model_mask_missing": 3
+    },
+    "detected": {
+      "n": 3,
+      "count": 0
+    },
+    "attached": {
+      "n": 3,
+      "count": 0
+    },
+    "lifted": {
+      "n": 3,
+      "count": 0
+    },
+    "placed": {
+      "n": 3,
+      "count": 0
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 3.5360327483698106,
+      "sample_sd": 0.39353551351921817
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 119.39961067400873,
+      "sample_sd": 0.20261150589383137
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 17.859851010143757,
+      "sample_sd": 4.645154152749993
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 9.88368567901974,
+      "sample_sd": 0.031060959028528935
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    },
+    "yaw_errors_deg": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    }
+  },
+  {
+    "condition": "oracle",
+    "mode": "fixed",
+    "run": "fixed_transport_recheck",
+    "n": 3,
+    "success": 3,
+    "failures": {},
+    "detected": {
+      "n": 0,
+      "count": 0
+    },
+    "attached": {
+      "n": 3,
+      "count": 3
+    },
+    "lifted": {
+      "n": 3,
+      "count": 3
+    },
+    "placed": {
+      "n": 3,
+      "count": 3
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 18.499553810999107,
+      "sample_sd": 0.12350152393562892
+    },
+    "inference_p50_ms": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 14.085738473416617,
+      "sample_sd": 1.0752288018627125
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 1,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 10.303538289736025,
+      "sample_sd": 1.3673394000402432
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    },
+    "yaw_errors_deg": {
+      "n": 0,
+      "mean": null,
+      "sample_sd": null
+    }
+  },
+  {
+    "condition": "oracle",
+    "mode": "randomized",
+    "run": "release_matrix",
+    "n": 3,
+    "success": 3,
+    "failures": {},
+    "detected": {
+      "n": 3,
+      "count": 3
+    },
+    "attached": {
+      "n": 3,
+      "count": 3
+    },
+    "lifted": {
+      "n": 3,
+      "count": 3
+    },
+    "placed": {
+      "n": 3,
+      "count": 3
+    },
+    "collision_or_constraint": {
+      "n": 3,
+      "count": 0
+    },
+    "recovered": {
+      "n": 3,
+      "count": 3
+    },
+    "wall_seconds": {
+      "n": 3,
+      "mean": 19.39925354567822,
+      "sample_sd": 0.043519632062597714
+    },
+    "inference_p50_ms": {
+      "n": 3,
+      "mean": 119.25265872074912,
+      "sample_sd": 0.5715722880762248
+    },
+    "planning_p50_ms": {
+      "n": 3,
+      "mean": 15.826598838126907,
+      "sample_sd": 0.841662560574958
+    },
+    "candidate_attempts": {
+      "n": 3,
+      "mean": 1,
+      "sample_sd": 0.0
+    },
+    "reset_wall_seconds": {
+      "n": 3,
+      "mean": 10.24527596697832,
+      "sample_sd": 0.2850464884575223
+    },
+    "retry_count": {
+      "n": 3,
+      "mean": 0,
+      "sample_sd": 0.0
+    },
+    "position_errors_m": {
+      "n": 9,
+      "mean": 0.0013034688583263997,
+      "sample_sd": 0.0003437965165674622
+    },
+    "yaw_errors_deg": {
+      "n": 6,
+      "mean": 0.08101813112802712,
+      "sample_sd": 0.17416776298528716
+    }
+  }
+]

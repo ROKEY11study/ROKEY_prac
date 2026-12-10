@@ -26,14 +26,15 @@ from .suction import Vacuum
 
 
 class Cell(Node):
-    def __init__(self, journal):
+    def __init__(self, journal, *, track_default_pose=True):
         super().__init__("suction_episode",parameter_overrides=[
             rclpy.parameter.Parameter("use_sim_time",rclpy.Parameter.Type.BOOL,True)])
         self.samples={}
         self.tf=Buffer()
         self.listener=TransformListener(self.tf,self)
         self.create_subscription(JointState,"/joint_states",lambda x:self.samples.update(joints=x),qos_profile_sensor_data)
-        self.create_subscription(Pose,f"/cell/object/{OBJECT}/pose",lambda x:self.samples.update(object=x),10)
+        if track_default_pose:
+            self.create_subscription(Pose,f"/cell/object/{OBJECT}/pose",lambda x:self.samples.update(object=x),10)
         self.create_subscription(String,"/cell/suction/state",lambda x:self.samples.update(suction=x.data),10)
         self.create_subscription(String,"/cell/perception",lambda x:self.samples.update(perception=json.loads(x.data)),10)
         self.motion = Motion(self)
@@ -80,6 +81,9 @@ class Cell(Node):
     def reset(self):
         self.vacuum.set(False)
         self.until(lambda: not self.samples.get("suction","").startswith("attached:"),2.,"reset_detach_timeout")
+        # The target and vacuum commands cross separate Gazebo topics. Select
+        # while the cup is off, before sending any activation command.
+        self.vacuum.select(OBJECT)
         self.scene.carrying(False)
         self.motion.move(HOME,"Home")
         req=SetEntityPose.Request()
@@ -88,7 +92,6 @@ class Cell(Node):
         req.pose=pose(ORIGIN)
         if not self.request(self.reset_obj,req).success:
             raise EpisodeError("scene_reset_rejected")
-        self.vacuum.select(OBJECT)
         self.vacuum.set(True, record=False)
         stop=self.get_clock().now().nanoseconds+250_000_000
         self.until(lambda: self.get_clock().now().nanoseconds>=stop,3.,"clock_did_not_advance")
@@ -217,16 +220,27 @@ class Cell(Node):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("condition",choices=["oracle","geometry","ml"])
+    p.add_argument("condition",choices=["oracle","geometry","ml","ml_localization"])
     p.add_argument("output",type=Path)
+    p.add_argument("--mode", choices=["fixed", "randomized", "current"], default="fixed")
+    p.add_argument("--seed", type=int, default=410)
+    p.add_argument("--objects", type=int, choices=(1, 2, 3), default=1)
     p.add_argument("--episodes",type=int,default=1)
     p.add_argument("--offset",type=int,default=0)
     args=p.parse_args()
     if not 1<=args.episodes<=30 or not 0<=args.offset<=29 or args.offset+args.episodes>30:
         p.error("The condition limit is 30 episodes")
+    if args.mode == "fixed" and (args.objects != 1 or args.condition == "ml_localization"):
+        p.error("The fixed baseline uses one object and supports oracle, geometry and ml")
     args.output.mkdir(parents=True,exist_ok=True)
     rclpy.init()
-    node=Cell(args.output/f"{args.condition}_events.jsonl")
+    if args.mode == "fixed":
+        node = Cell(args.output / f"{args.condition}_events.jsonl")
+    else:
+        from .dynamic_episode import DynamicCell
+
+        node = DynamicCell(args.output / f"{args.condition}_events.jsonl", args.mode, args.seed,
+                           object_limit=args.objects)
     try:
         node.ready()
         rows=[node.episode(args.offset+i+1,args.condition) for i in range(args.episodes)]

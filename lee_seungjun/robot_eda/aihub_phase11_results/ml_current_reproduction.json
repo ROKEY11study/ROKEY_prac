@@ -1,0 +1,86 @@
+[
+  {
+    "episode": 1,
+    "condition": "ml",
+    "stage": "Perception",
+    "sim_ns": 16800000000,
+    "wall_ns": 1796881604269558199,
+    "inference_latency_ms": 118.52995492517948,
+    "observation_stamp": 16668000000,
+    "product_detections": 1,
+    "model_masks": 0,
+    "instances": 3,
+    "tf_chain_error": 0.0
+  },
+  {
+    "episode": 1,
+    "condition": "ml",
+    "stage": "Select_grasp_candidate",
+    "sim_ns": 16800000000,
+    "wall_ns": 1796881604270203037,
+    "candidate": 1,
+    "source": "tabletop_ml",
+    "candidate_xyz": [
+      0.5369244530402407,
+      -0.052444976914819946,
+      -0.06955042362192854
+    ],
+    "product": "화장솜",
+    "score": 0.486328125
+  },
+  {
+    "episode": 1,
+    "condition": "ml",
+    "stage": "Attached",
+    "sim_ns": 22414000000,
+    "wall_ns": 1796881609883862678,
+    "object": "sample_a"
+  },
+  {
+    "episode": 1,
+    "condition": "ml",
+    "stage": "Verify_placement",
+    "sim_ns": 28752000000,
+    "wall_ns": 1796881616222693163,
+    "object_world_xyz": [
+      0.39308061118855026,
+      0.2129739856508483,
+      0.49499924358533454
+    ]
+  },
+  {
+    "episode": 1,
+    "condition": "ml",
+    "stage": "Outcome",
+    "sim_ns": 32326000000,
+    "wall_ns": 1796881619794015995,
+    "outcome": {
+      "episode": 1,
+      "seed": 410,
+      "mode": "current",
+      "condition": "ml",
+      "status": "success",
+      "failure": "",
+      "detected": true,
+      "detected_objects": 1,
+      "ground_truth_objects": 3,
+      "pose_matches": 1,
+      "position_errors_m": [
+        0.0010467738855146084
+      ],
+      "yaw_errors_deg": [
+        0.05969529571778269
+      ],
+      "candidate_attempts": 1,
+      "object": "sample_a",
+      "attached": true,
+      "lifted": true,
+      "placed": true,
+      "collision_or_constraint": false,
+      "issued_trajectories": 10,
+      "wall_seconds": 18.986819860059768,
+      "inference_p50_ms": 118.52995492517948,
+      "planning_p50_ms": 13.947465515229851
+    }
+  }
+]

@@ -1,6 +1,6 @@
 # AI Hub 로봇 관측과 ROS 2 흡착 셀 설계
 
-현재 성능, 차단 조건과 확인 범위는 [STATUS.md](STATUS.md)를 따른다. 1~9차는 오프라인 실험, 10차는 시뮬레이션 시스템 통합이다. 장기 궤적 연구의 Phase 0a~0d 및 Track은 별도의 타당성 계획이다. 초기 상태표와 상세 설계는 [10차 직후 설계 기록](docs/research/pre_maintenance_design.md)에 보존한다.
+현재 성능, 차단 조건과 확인 범위는 [STATUS.md](STATUS.md)를 따른다. 1~9차는 오프라인 실험, 10차는 시뮬레이션 시스템 통합, 11차는 동적 배치를 처리하는 셀의 확장이다. 장기 궤적 연구의 Phase 0a~0d 및 Track은 별도의 타당성 계획이다. 초기 상태표와 상세 설계는 [10차 직후 설계 기록](docs/research/pre_maintenance_design.md)에 보존한다.
 
 ## 현재 실행 경로
 
@@ -51,6 +51,14 @@ flowchart TD
 - PointNet은 부호 미정인 방향 축을 반환한다. 관측 표면과 축의 정렬을 확인하고 접근 부호를 정한다. TCP의 로컬 +X가 접근축이다. 후순위 후보는 해당 표면 법선을 사용한다.
 - Oracle 위치, 센서 기하 후보와 ML 후보는 각각 지정한 경로로 입력한다. 단계별 FK/IK, 위치 제한, 충돌·부착 검사와 Timeout을 거친 후 `FollowJointTrajectory`로 실행한다. Gazebo의 결합은 접촉·상대 자세 조건을 통과한 물체에 대해 동작하고 Lift 직후에는 일반 충돌 설정으로 복귀한다.
 - Episode 이벤트는 `/cell/episode_events`, 수락한 궤적은 `/cell/issued_trajectory`에 기록한다. 흡착 명령·상태는 `/cell/suction/request`와 `/cell/suction/state`, 접촉은 `/cell/contact`다. `/cell/perception`, `/joint_states`, `/tf`, `/tf_static`, `/clock` 및 `/arm_controller/follow_joint_trajectory`를 유지한다. [전체 토픽과 실행 순서](ros2_ws/SUCTION_CELL.md)
+
+### 동적 배치와 월드 Reset
+
+- Gazebo 월드는 기존 Xacro를 SDFormat으로 변환한 기체를 초기 상태에 포함한다. `persistent_robot:=false`는 10차의 동적 Spawn 경로를 재현한다. 네이티브 전체 Reset 뒤 컨트롤러 복구 노드가 기존 등록 상태를 조회하고 누락된 작업만 수행한다. 초기 월드에 포함된 RGB-D와 로봇 Bridge, MoveIt 프로세스를 재사용한다.
+- 기본 월드의 컵 접촉 시스템은 Harmonic 물리의 접촉 컴포넌트를 복구하고 동일한 Gazebo 및 ROS 토픽으로 제공한다. 네이티브 Reset에서 시간이 되감기면 작업 중인 후보를 폐기한다. 물체 결합은 기존과 같이 최신 접촉과 자세 검사를 통과해야 한다.
+- `fixed`는 기존 재배치, `randomized`는 Episode 번호와 Seed가 지정된 배치, `current`는 센서로 관측한 배치다. `current` 시작 시 물체를 이동시키는 호출이 없다. Simulator 위치는 Oracle의 목표, 외부 시험 배치와 결과 검증에 사용한다.
+- RGB-D 후보는 카메라 시야, 작업대 높이와 로봇 작업 영역에서 찾는다. Timestamp가 같은 Camera→World→Base 결과와 직접 Camera→Base 결과를 대조한다. 물체 높이·반경과 관측한 수평축을 추정하고, 컵 주변의 평탄 영역을 검사한다. 회전 대칭이거나 불확실한 윤곽에서 yaw는 비어 있다.
+- `/cell/perception`의 기존 키를 유지하며 동적 실행에서 `dynamic`에 객체·기하 후보·ML 후보·TF 차이와 관측 처리시간을 추가한다. `ml`은 상품명 검출 상자, `ml_localization`은 동결 분할 Mask에서 모델이 제시한 점과 관측 3D 객체의 일치를 요구한다. 두 경로 모두 상품명 검출 임계값과 동결 모델을 그대로 사용하며 `ml_localization`은 이름을 비워 둔다. 10차와 동일한 흡착 계약 및 MoveIt 제어 경로를 사용한다. [11차 실행과 조작](ros2_ws/SUCTION_CELL.md)
 
 ## 장기 궤적 연구 방향
 

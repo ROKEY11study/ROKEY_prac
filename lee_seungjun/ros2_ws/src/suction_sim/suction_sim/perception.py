@@ -20,6 +20,7 @@ from .cell_contract import RESULT_MAX_AGE_NS, ROBOT_RGB_SKEW_NS
 from .geometry import Camera, depth_meters, image_array, rotation, stamp_ns, valid_depth
 from .observation import OPTICAL, validate_observation
 from .worker import InferenceWorker
+from . import tabletop
 
 
 def camera_transform(msg):
@@ -33,13 +34,13 @@ class Perception(Node):
     def __init__(self):
         super().__init__("suction_perception")
         for key, value in (("manifest",""),("worker",""),("worker_python","/usr/bin/python"),
-                           ("worker_pythonpath",""),("enable_ml",False)):
+                           ("worker_pythonpath",""),("enable_ml",False),("dynamic_geometry",False)):
             self.declare_parameter(key,value)
         self.samples={}
         self.pool=ThreadPoolExecutor(max_workers=1,thread_name_prefix="frozen_inference")
         self.future=None
         self.worker = None
-        self.tf=Buffer()
+        self.tf=Buffer(node=self)
         self.listener=TransformListener(self.tf,self)
         for key, topic, cls in (("rgb","/product_camera/image_raw",Image),("depth","/product_camera/depth/image_raw",Image),
                                 ("cal","/product_camera/camera_info",CameraInfo),("robot","/robot_camera/image_raw",Image),
@@ -52,6 +53,8 @@ class Perception(Node):
         self.region=self.create_publisher(Image,"/cell/suction_mask",qos_profile_sensor_data)
         self.create_timer(.12,self.tick)
         self.previous=-1
+        self.last_clock_ns = None
+        self.dynamic_geometry = self.get_parameter("dynamic_geometry").value
         if self.get_parameter("enable_ml").value:
             self.worker = InferenceWorker(
                 script=self.get_parameter("worker").value,
@@ -61,15 +64,22 @@ class Perception(Node):
             )
 
     def tick(self):
+        now = self.get_clock().now().nanoseconds
+        if self.last_clock_ns is not None and now < self.last_clock_ns:
+            self.previous = -1
+            self.samples.clear()
+            # A task started before the reset may finish in the new clock epoch.
+            self.snapshot = None
+        self.last_clock_ns = now
         if self.future and self.future.done():
             self.finish()
         if self.future or not all(x in self.samples for x in ("rgb","depth","cal","joint")):
             return
         img,dep,cal,js=[self.samples[x] for x in ("rgb","depth","cal","joint")]
-        now = self.get_clock().now().nanoseconds
         joints = validate_observation(img, dep, cal, js, now, self.previous)
         if joints is None:
             return
+        processing_start = time.perf_counter()
         frame = stamp_ns(img.header.stamp)
         try:
             trans=self.tf.lookup_transform("base_link",OPTICAL,Time.from_msg(img.header.stamp))
@@ -78,13 +88,25 @@ class Perception(Node):
             depth=depth_meters(dep)
             rot,shift=camera_transform(trans)
             geometry=source_candidates(depth,camera,rot,shift)
+            if self.dynamic_geometry:
+                world_to_base = self.tf.lookup_transform("base_link", "world", Time.from_msg(img.header.stamp))
+                optical_to_world = self.tf.lookup_transform("world", OPTICAL, Time.from_msg(img.header.stamp))
+                outer_r, outer_t = camera_transform(world_to_base)
+                inner_r, inner_t = camera_transform(optical_to_world)
+                chain_error = max(float(np.max(np.abs(rot - outer_r @ inner_r))),
+                                  float(np.linalg.norm(shift - (outer_r @ inner_t + outer_t))))
+                if chain_error > 1e-6:
+                    return
+                objects, dynamic, mask = tabletop.detect(rgb, depth, camera, rot, shift)
+                self.dynamic_snapshot = objects, dynamic, mask, chain_error
             robot_msg=self.samples.get("robot")
             synchronized=robot_msg is not None and abs(stamp_ns(robot_msg.header.stamp)-frame)<=ROBOT_RGB_SKEW_NS
             robot=image_array(robot_msg) if synchronized else None
         except (ValueError,KeyError,TransformException):
             return
         self.previous=frame
-        self.snapshot=(img.header,rgb,depth,camera,rot,shift,joints,geometry,time.perf_counter(),int(stamp_ns(dep.header.stamp)-frame))
+        self.snapshot=(img.header,rgb,depth,camera,rot,shift,joints,geometry,
+                       time.perf_counter(),int(stamp_ns(dep.header.stamp)-frame),processing_start)
         self.publish_cloud(img.header,depth,camera)
         if self.worker:
             self.future=self.pool.submit(self.worker.predict,rgb,depth,robot,camera)
@@ -98,10 +120,11 @@ class Perception(Node):
             inference=task.result()
         except (ValueError,RuntimeError,OSError) as exc:
             inference={"error":str(exc)}
-        self.emit(inference)
+        if self.snapshot is not None:
+            self.emit(inference)
 
     def emit(self,inference):
-        header,rgb,depth,camera,rot,shift,joints,geometric,begin,skew=self.snapshot
+        header,rgb,depth,camera,rot,shift,joints,geometric,begin,skew,processing_start=self.snapshot
         timestamp=stamp_ns(header.stamp)
         fresh=0<=self.get_clock().now().nanoseconds-timestamp<=RESULT_MAX_AGE_NS
         result=dict(stamp_ns=timestamp,frame_id="base_link",rgb_depth_skew_ns=skew,valid=fresh,
@@ -111,8 +134,22 @@ class Perception(Node):
             product=inference["product_observation"]
             result["ml"] = model_candidates(product, depth, camera, rot, shift)
             self.publish_masks(header,rgb.shape,product)
+        if self.dynamic_geometry:
+            objects, dynamic, mask, chain_error = self.dynamic_snapshot
+            result["dynamic"] = dict(objects=objects if fresh else [], geometry=dynamic if fresh else [],
+                                     ml=[], ml_localization=[], tf_chain_error=chain_error)
+            if inference and fresh and not inference.get("error"):
+                result["dynamic"]["ml"] = tabletop.associate_model(
+                    inference["product_observation"], depth, camera, rot, shift, objects)
+                result["dynamic"]["ml_localization"] = tabletop.associate_model(
+                    inference["product_observation"], depth, camera, rot, shift, objects, localization_only=True)
+            elif fresh:
+                h, w = mask.shape
+                self.mask.publish(Image(header=header, height=h, width=w, encoding="mono8",
+                                        step=w, data=mask.tobytes()))
+            result["dynamic"]["processing_ms"] = (time.perf_counter() - processing_start) * 1000
         self.result.publish(String(data=json.dumps(result,allow_nan=False)))
-        self.publish_markers(result,header)
+        self.publish_markers(result["dynamic"] if self.dynamic_geometry else result,header)
 
     def publish_cloud(self,header,depth,cam):
         yy,xx=np.mgrid[0:depth.shape[0]:8,0:depth.shape[1]:8]
@@ -150,8 +187,8 @@ class Perception(Node):
     def publish_markers(self,result,header):
         arr=MarkerArray()
         arr.markers.append(Marker(action=Marker.DELETEALL))
-        for label,color in (("geometry",.25),("ml",.9)):
-            for i,c in enumerate(result[label]):
+        for label,color in (("geometry",.25),("ml",.9),("ml_localization",.65)):
+            for i,c in enumerate(result.get(label, [])):
                 m=Marker()
                 m.header.stamp=header.stamp
                 m.header.frame_id="base_link"
@@ -184,6 +221,9 @@ def main():
         rclpy.spin(node)
     except (KeyboardInterrupt,rclpy.executors.ExternalShutdownException):
         pass
+    except RuntimeError:
+        if rclpy.ok():
+            raise
     finally:
         node.close()
         node.destroy_node()
