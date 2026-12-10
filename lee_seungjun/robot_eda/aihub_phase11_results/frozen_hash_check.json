@@ -1,0 +1,157 @@
+[
+  {
+    "name": "best.pt",
+    "match": true,
+    "sha256": "608a7e706de1fb3a5b6350ab59dae351f3dac6f2f1d13bedea84fb445262a736"
+  },
+  {
+    "name": "best.pt",
+    "match": true,
+    "sha256": "7766ac1fd31dd992fb8fbe93eb8961f1196bf34a7275ccb521d2d9dc8113a247"
+  },
+  {
+    "name": "point_roi_best.pt",
+    "match": true,
+    "sha256": "a469f1a436ab24b2d4cbffa7d2b3c039247c765195684c3fe5d1a96c175d5d2e"
+  },
+  {
+    "name": "selected.pt",
+    "match": true,
+    "sha256": "4fb7f22679f1d79ff9496bc8a6bcbf3ffd616204ab303d18975bf0dd2ade7f87"
+  },
+  {
+    "name": "manifest.json",
+    "match": true,
+    "sha256": "88b7c605911be9d15becb51947d47c9748157b64f2e2360a6763bc90fdfca489"
+  },
+  {
+    "name": "best.pt",
+    "match": true,
+    "sha256": "6c54d86e260d069786bd6ab927ae48a4f0fd69c86926e78f6b9b5489bbd5a531"
+  },
+  {
+    "name": "selected.pt",
+    "match": true,
+    "sha256": "16e6ed7078c7ad9efa91b41e4f3324c322778ea782404e2c170b96e7d96aa997"
+  },
+  {
+    "name": "best.pt",
+    "match": true,
+    "sha256": "bd2f4716df9b81862830c6edfe3778d6f5238467d6e9589f57856361534e1564"
+  },
+  {
+    "name": "smooth_l1.pt",
+    "match": true,
+    "sha256": "e64633e5067073ab3d4918ebd9c0b6862d5fef3933db1a09aabbc2fe80af215f"
+  },
+  {
+    "name": "gap0.joblib",
+    "match": true,
+    "sha256": "2eb42931ad5eb230e0d98fac63a95eab35b4c8f9049d871d200efb030a901df2"
+  },
+  {
+    "name": "forecast_oof_42.joblib",
+    "match": true,
+    "sha256": "ba9b102f4ea814bed4fb18f729bd3f135affcc164abb181b3b0cf28da6b4fd9d"
+  },
+  {
+    "name": "forecast_oof_43.joblib",
+    "match": true,
+    "sha256": "b01bc1e9510ee49bed71babe6b0245b0c3ec88ef857af037101bc1d6457affd3"
+  },
+  {
+    "name": "best.pt",
+    "match": true,
+    "sha256": "a07515c481936976c4a317b36bd02e12b884ce8d03200f03372e200ad188432f"
+  },
+  {
+    "name": "forecast_pca.joblib",
+    "match": true,
+    "sha256": "36adf10ac129e846f04383fb2bbcc20fede501a2f2c705f2938d27322825ebd7"
+  },
+  {
+    "name": "posture_models.joblib",
+    "match": true,
+    "sha256": "11f32538966a0a72cc7fdbf62fcc182193aed2e87ae04314da4c4aaf8f0949c5"
+  },
+  {
+    "name": "frames.parquet",
+    "match": true,
+    "sha256": "1c928bc432d0c7a90e55102198fe4b6a5fc834d39cab40d96ee98b8f0dd0b9a6"
+  },
+  {
+    "name": "failure_calibration.joblib",
+    "match": true,
+    "sha256": "5e050f86c22a4686910e94c2aafd8dbe3df1a7f6d69bbf84fcc63fd30a6f0555"
+  },
+  {
+    "name": "pca.joblib",
+    "match": true,
+    "sha256": "36adf10ac129e846f04383fb2bbcc20fede501a2f2c705f2938d27322825ebd7"
+  },
+  {
+    "name": "weights.pt",
+    "match": true,
+    "sha256": "3f13919f26faebc72a93b408db2b743aa4d4280b2caace1bd7917fc436276073"
+  },
+  {
+    "name": "scalers.joblib",
+    "match": true,
+    "sha256": "2044e11322a4e791c482812621c7805b7b89443faed66cbbabfa1f3c0caa143f"
+  },
+  {
+    "name": "weights.pt",
+    "match": true,
+    "sha256": "7b041d51a84c491cf62235d7b59fc1006f3546ce6cd873d012c354fbdccdb1ac"
+  },
+  {
+    "name": "scalers.joblib",
+    "match": true,
+    "sha256": "1d82731619388d9c265720cc5430a6f323b89ba8cb2f995f4e523f7f0c4e63c5"
+  },
+  {
+    "name": "joint_scaler.joblib",
+    "match": true,
+    "sha256": "b48fd7326ddc27872acec99dc103dd1a526729094beab2034d98d9e5c57c5504"
+  },
+  {
+    "name": "lock.json",
+    "match": true,
+    "sha256": "e2a8a5c865f3b4e2f005d7378b185fd01b7b75b571a1a912a6b4e5d90c9162ec"
+  },
+  {
+    "name": "joint_scaler.joblib",
+    "match": true,
+    "sha256": "b48fd7326ddc27872acec99dc103dd1a526729094beab2034d98d9e5c57c5504"
+  },
+  {
+    "name": "weights.pt",
+    "match": true,
+    "sha256": "17d4033126c8c6c00b5515c3f8928106f35681342a2cdf5820170f2bd4e047da"
+  },
+  {
+    "name": "scaler.joblib",
+    "match": true,
+    "sha256": "151df84b562e075929fe720c446d409be21567b1b3d40070ceb11d8e032af33e"
+  },
+  {
+    "name": "completed.json",
+    "match": true,
+    "sha256": "2cd4964aa9e61517e568cfd807fd87b31301483b3734710a9e43c29552d16582"
+  },
+  {
+    "name": "best.pt",
+    "match": true,
+    "sha256": "df0f7a3fd1c3d9dc17df3da752f749888978941328d06f322b279a5160319548"
+  },
+  {
+    "name": "resnet18-f37072fd.pth",
+    "match": true,
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  {
+    "name": "phase9_final_manifest.json",
+    "match": true,
+    "sha256": "9db92a3924473d9119b39939697d868615abe16545e43faee9f2864fbb546a20"
+  }
+]

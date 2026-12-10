@@ -13,7 +13,7 @@ target_compile_features(suction_contact_system PRIVATE cxx_std_17)
 target_link_libraries(suction_contact_system PRIVATE gz-sim8::gz-sim8 gz-transport13::gz-transport13)
 install(TARGETS suction_contact_system LIBRARY DESTINATION lib)
 ament_python_install_package(suction_sim)
-install(PROGRAMS scripts/perception_node scripts/episode scripts/smoke DESTINATION lib/${PROJECT_NAME})
+install(PROGRAMS scripts/perception_node scripts/episode scripts/smoke scripts/controller_recovery scripts/task_services DESTINATION lib/${PROJECT_NAME})
 install(DIRECTORY config launch description worlds rviz DESTINATION share/${PROJECT_NAME})
 
 ament_package()

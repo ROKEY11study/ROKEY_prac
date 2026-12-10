@@ -46,13 +46,15 @@ def main():
     listener=TransformListener(tf,node)
     stop=time.monotonic()+args.timeout
     try:
-        while len(collected)<6 and time.monotonic()<stop:
+        frames = ("base_link", "suction_tip", "product_camera_optical_frame", "robot_camera_optical_frame")
+        while time.monotonic() < stop:
+            if len(collected) == 6 and all(tf.can_transform("world", key, Time()) for key in frames):
+                break
             rclpy.spin_once(node,timeout_sec=.2)
         log["topics"]=sorted(collected)
         log["missing_topics"]=sorted(set(("/product_camera/image_raw","/product_camera/depth/image_raw",
           "/product_camera/camera_info","/robot_camera/image_raw","/joint_states","/clock"))-set(collected))
-        log["tf"]={k:tf.can_transform("world",k,Time()) for k in
-                   ("base_link","suction_tip","product_camera_optical_frame","robot_camera_optical_frame")}
+        log["tf"]={k:tf.can_transform("world",k,Time()) for k in frames}
         c=node.create_client(ListControllers,"/controller_manager/list_controllers")
         if c.wait_for_service(timeout_sec=2.):
             future=c.call_async(ListControllers.Request())

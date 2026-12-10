@@ -1,0 +1,56 @@
+{
+  "reset_accepted": true,
+  "interrupted_status": "failed",
+  "interrupted_failure": "world_reset_during_episode",
+  "resumed_status": "success",
+  "resumed_object": "sample_a",
+  "robot_entities": 1,
+  "controller_manager_nodes": 1,
+  "smoke": {
+    "topics": [
+      "/clock",
+      "/joint_states",
+      "/product_camera/camera_info",
+      "/product_camera/depth/image_raw",
+      "/product_camera/image_raw",
+      "/robot_camera/image_raw"
+    ],
+    "missing_topics": [],
+    "tf": {
+      "base_link": 1,
+      "suction_tip": 1,
+      "product_camera_optical_frame": 1,
+      "robot_camera_optical_frame": 1
+    },
+    "controllers": {
+      "arm_controller": "active",
+      "joint_state_broadcaster": "active"
+    },
+    "real_time_factor": 1.0015933210399468,
+    "product": {
+      "width": 640,
+      "height": 480,
+      "frame": "product_camera_optical_frame",
+      "encoding": "rgb8"
+    },
+    "robot": {
+      "width": 640,
+      "height": 480,
+      "frame": "robot_camera_optical_frame",
+      "encoding": "rgb8"
+    },
+    "depth": {
+      "frame": "product_camera_optical_frame",
+      "encoding": "32FC1",
+      "valid_count": 307200,
+      "median_m": 0.8600000143051147
+    },
+    "latest_rgb_depth_skew_ms": 0.0,
+    "intrinsics": {
+      "fx": 572.0836934328222,
+      "fy": 572.0836934328222,
+      "cx": 320.0,
+      "cy": 240.0
+    }
+  }
+}

@@ -1,6 +1,61 @@
-# 10차 흡착 Pick-and-Place 시뮬레이션
+# 흡착 Pick-and-Place 시뮬레이션
 
-이 셀은 기존 6축 시각화 가정의 회전축과 링크 오프셋을 사용한다. AI Hub에 등장한 실제 로봇 모델명과 카메라 외부 보정은 확인 범위 밖이다. 셀에는 직육면체 대상, 원통형과 작은 직육면체 방해 객체, 두 작업 트레이, 상부 RGB-D 및 측면 RGB 카메라가 있다. 현재 Episode의 반복 대상은 직육면체 하나다.
+이 셀은 기존 6축 시각화 가정의 회전축과 링크 오프셋을 사용한다. AI Hub에 등장한 실제 로봇 모델명과 카메라 외부 보정은 확인 범위 밖이다. 셀에는 직육면체, 원통형 및 작은 직육면체, 두 작업 트레이, 상부 RGB-D 및 측면 RGB 카메라가 있다. `fixed`는 10차의 직육면체 단일 대상 절차를 실행한다. 11차의 `current`와 `randomized`는 셀 내에서 정합된 RGB-D로 여러 객체를 탐색한다.
+
+## 다른 인스턴스에서 실행
+
+Ubuntu 24.04와 ROS 2 Jazzy가 설치된 인스턴스에서 저장소를 가져온 후, 11차 변경이 포함된 브랜치에서 다음을 실행한다. 의존성 설치가 필요한 환경에서는 초기화된 `rosdep`과 `--install-deps` 옵션을 사용한다. 모든 셸은 동일한 `ROS_DOMAIN_ID`와 `GZ_PARTITION`을 사용해야 한다. 기본값은 각각 `73`과 `rokey_phase11_cell`이다.
+
+```bash
+cd ROKEY_prac/lee_seungjun/ros2_ws
+./tools/setup_ros2.sh --install-deps
+./tools/run_gazebo.sh
+```
+
+같은 인스턴스의 데스크톱이나 원격 데스크톱에서 다음을 실행하면 GUI를 연결한다. 서버만 필요한 환경에서는 이 단계를 생략한다. EGL 초기화에 실패하고 디스플레이가 연결되어 있다면 서버에 `egl:=false`를 지정할 수 있다.
+
+```bash
+cd ROKEY_prac/lee_seungjun/ros2_ws
+./tools/run_gazebo_gui.sh
+```
+
+Gazebo의 Translate와 Rotate 도구로 `sample_a`, `sample_b`, `sample_c`를 카메라에서 보이는 작업대 위에 놓는다. 일시정지 중에 편집했다면 재생 버튼을 눌러 새 관측을 발행하게 한다. Reset 버튼은 모든 객체와 로봇을 월드 초기 상태로 되돌린다. 현재 배치를 집게 하려면 Reset 대신 다른 셸에서 다음을 실행한다.
+
+```bash
+./tools/run_episode.sh geometry results/current-01 --mode current
+```
+
+| 하고 싶은 작업 | 실행 |
+|---|---|
+| 원래 위치에서 Oracle 실행 | `./tools/run_episode.sh oracle results/oracle-01` |
+| 원래 위치에서 RGB-D 실행 | `./tools/run_episode.sh geometry results/fixed-01` |
+| 현재 배치에서 연속 작업 | `./tools/run_episode.sh geometry results/continuous-01 --mode current --episodes 3` |
+| 시드 기반 무작위 배치 | `./tools/run_episode.sh geometry results/randomized-01 --mode randomized --objects 3 --seed 410 --episodes 3` |
+| 동결 모델로 현재 배치 평가 | ML 서버에서 `./tools/run_episode.sh ml results/ml-01 --mode current` |
+| 동결 분할 모델로 이름 없이 현재 배치 평가 | ML 서버에서 `./tools/run_episode.sh ml_localization results/ml-mask-01 --mode current` |
+| 8개 조건 반복 비교 | ML 서버에서 `./tools/run_benchmark.sh results/benchmark-01 --episodes 3 --seed 410` |
+
+작업 중에는 GUI에서 물체를 다시 옮기기 전에 해당 작업의 `Outcome`을 확인한다. 검출 후보는 RViz2 `/cell/candidates_markers`, 결과와 실패 사유는 `/cell/episode_events`에서 확인한다. 아래 서비스로도 장면의 다음 작업을 요청할 수 있다. 서비스 응답에 로그와 결과 CSV가 저장되는 경로가 돌아온다.
+
+```bash
+source /opt/ros/jazzy/setup.bash
+source install/setup.bash
+export ROS_DOMAIN_ID=73 ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+ros2 service call /cell/run_current std_srvs/srv/Trigger '{}'
+```
+
+지원 서비스는 `/cell/run_oracle`, `/cell/run_geometry`, `/cell/run_ml`, `/cell/run_ml_current`, `/cell/run_ml_localization`, `/cell/run_randomized`, `/cell/run_continuous`다. 일반 사용에서는 CLI와 서비스 중 하나를 선택해 같은 셀에서 동시에 두 작업을 실행하지 않는다. `run_continuous`는 최대 세 Episode를 실행하고 각 Episode에서 최신 센서로 다시 탐색한다. 배치 영역에 이미 있는 물체는 다음 대상에서 제외한다. 작업 가능 범위 밖, 차폐, 높이·자세가 불안정한 표면에 대해서는 검증에서 탈락할 수 있다. 배치 실패 뒤 물체가 붙어 있으면 제어를 정지하고 월드 Reset을 기다린다.
+
+동결 ML을 활성화하려면 로컬 Manifest 위치와 CUDA Python을 지정한다. 경로를 옮긴 인스턴스는 포함된 절대 경로를 확인하고 로컬 Manifest 사본을 사용한다. [모델과 파일 경로 계약](../DESIGN.md)
+
+```bash
+SUCTION_MANIFEST=/path/to/phase9_final_manifest.json \
+SUCTION_WORKER_PYTHON=/path/to/ngc-python \
+SUCTION_WORKER_PYTHONPATH=/path/to/local/worker-deps \
+  ./tools/run_gazebo.sh
+```
+
+`SUCTION_BUILD_ROOT`로 빌드·설치·로그 루트를 바꿀 수 있다. `ROS_SETUP`과 `SUCTION_INSTALL`은 기존 Jazzy 설치 또는 colcon 설치를 재사용할 때 지정한다. `run_benchmark.sh`는 각 시험 시작 시 네이티브 월드 Reset을 하고 `current` 평가용 배치를 외부에서 적용하므로 작업용 GUI 세션과 분리해 실행한다.
 
 ## 데이터와 제어 흐름
 
@@ -54,7 +109,7 @@ out=$(mktemp -d /workspace/results/aihub_vision/suction_repro.XXXXXX)
 colcon --log-base "$out/build_logs" build --base-paths lee_seungjun/ros2_ws/src \
   --packages-select suction_sim --build-base "$out/build" --install-base "$out/install"
 source "$out/install/setup.bash"
-ros2 launch suction_sim cell.launch.py seed:=410 egl:=true
+ros2 launch suction_sim cell.launch.py seed:=410 egl:=true persistent_robot:=false
 ```
 
 ```bash

@@ -42,7 +42,9 @@ result = model.predict(rgb, depth, intrinsics, robot_image=Path("robot_rgb.png")
 
 ## ROS 2 빌드 및 테스트
 
-저장소 루트에서 다음 명령을 실행한다. 출력 경로는 기존 실행과 다른 새 위치를 사용한다.
+11차 동적 셀은 `./tools/setup_ros2.sh`, `./tools/run_gazebo.sh`, `./tools/run_gazebo_gui.sh`로 실행할 수 있다. GUI에서 물체를 배치한 뒤 `./tools/run_episode.sh geometry results/current-01 --mode current`를 실행한다. 경로는 `lee_seungjun/ros2_ws` 기준이다. [동적 셀 설치·실행 및 서비스](ros2_ws/SUCTION_CELL.md)
+
+10차 구성의 개별 환경을 재현할 때는 저장소 루트에서 다음 명령을 실행한다. 출력 경로는 기존 실행과 다른 새 위치를 사용한다.
 
 ```bash
 source /opt/ros/jazzy/setup.bash
@@ -52,7 +54,7 @@ colcon --log-base "$out/log" build --base-paths lee_seungjun/ros2_ws/src \
 source "$out/install/setup.bash"
 export ROS_DOMAIN_ID=73 GZ_PARTITION=rokey_phase10_cell
 export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
-ros2 launch suction_sim cell.launch.py seed:=410 egl:=true
+ros2 launch suction_sim cell.launch.py seed:=410 egl:=true persistent_robot:=false
 ```
 
 CPU 단위 및 계약 검사는 저장소 루트에서 `python -m pytest -q lee_seungjun/tests/unit`으로 실행한다. 실제 모델이나 ROS 노드가 필요한 검사는 [재현 명령과 실측 결과](REFACTOR_REPORT.md)를 따른다.
