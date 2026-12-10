@@ -14,8 +14,11 @@ from torch.nn import functional as F
 from ultralytics import YOLO
 
 from aihub_suction_data import GraspPoseDataset
-from aihub_suction_rgbd_pilot import SuctionPilot, encoder
+from aihub_suction_rgbd_pilot import SuctionPilot
 from aihub_suction_yolo import polygons
+
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.models.product import EarlyHead
 
 
 class LateHead(nn.Module):
@@ -26,19 +29,6 @@ class LateHead(nn.Module):
 
     def forward(self, image, depth, _mask):
         return tuple((a + b) / 2 for a, b in zip(self.rgb(image, depth), self.depth(image, depth)))
-
-
-class EarlyHead(nn.Module):
-    def __init__(self, use_mask):
-        super().__init__()
-        self.use_mask = use_mask
-        self.visual = encoder(6 if use_mask else 5)
-        self.heatmap = nn.Conv2d(96, 1, 1)
-        self.outcome = nn.Linear(96, 1)
-
-    def forward(self, image, depth, mask):
-        features = self.visual(torch.cat((image, depth, mask) if self.use_mask else (image, depth), dim=1))
-        return self.outcome(features.mean((2, 3))).squeeze(1), self.heatmap(features).flatten(1)
 
 
 def load_mask_checkpoint(path):

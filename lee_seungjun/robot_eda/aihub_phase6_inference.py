@@ -2,46 +2,21 @@
 import argparse
 import json
 from pathlib import Path
-from time import perf_counter
 
 import joblib
 import numpy as np
 import pandas as pd
-import torch
-from PIL import Image
-from scipy.spatial import cKDTree
 from sklearn.metrics import average_precision_score, brier_score_loss
 from sklearn.linear_model import LogisticRegression
 
-from aihub_integrated_inference import RobotInference
 from aihub_phase6_baseline import save
 from aihub_state_pairs import JOINTS
 
-
-def camera_forecast(models,pca,q,rgb):
-    v=pca.transform(rgb)
-    estimates=[]
-    for forest,sc,head,sy in models:
-        base=forest.predict(q)
-        estimates.append(base+sy.inverse_transform(head.predict(sc.transform(np.c_[q,v,base]))))
-    return np.mean(estimates,axis=0)
-
-
-def failure_head(path):
-    state=torch.load(path/"weights.pt",weights_only=True,map_location="cpu")
-    width=state["0.weight"].shape[1]
-    model=torch.nn.Sequential(torch.nn.Linear(width,128),torch.nn.ReLU(),torch.nn.Dropout(.1),
-                              torch.nn.Linear(128,64),torch.nn.ReLU(),torch.nn.Linear(64,1))
-    model.load_state_dict(state)
-    model.eval()
-    return model,joblib.load(path/"scalers.joblib")["input"]
-
-
-def future_score(model,q,features):
-    network,scale=model
-    inputs=features if q is None else np.c_[q,features]
-    with torch.inference_mode():
-        return network(torch.from_numpy(scale.transform(inputs).astype(np.float32))).sigmoid().numpy()[:,0]
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.inference.robot import (
+    RobotObservations as Phase6Inference,
+    SingleDecodeRobot, camera_forecast, failure_head, future_score,
+)
 
 
 def make_manifest(results,weights,output):
@@ -169,106 +144,6 @@ def make_manifest(results,weights,output):
                   measured_pca=str(results/"phase4/residual/pca.joblib"),
                   observation_horizon="next annotated endpoint, observation gap unsupplied")
     (output/"manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
-
-
-class SingleDecodeRobot(RobotInference):
-    """Match the original PIL transforms with one decode per input."""
-
-    def prepare(self, paths):
-        canvas,whole,bounds,small=[],[],[],[]
-        for file in paths:
-            with Image.open(file) as source:
-                image=source.convert("RGB")
-            width,height=image.size
-            ratio=640/max(width,height)
-            size=(round(width*ratio),round(height*ratio))
-            left,top=((640-x)//2 for x in size)
-            square=Image.new("RGB",(640,640),(114,114,114))
-            square.paste(image.resize(size,Image.Resampling.BILINEAR),(left,top))
-            canvas.append(np.asarray(square))
-            whole.append(np.asarray(image.resize((224,224),Image.Resampling.BILINEAR)))
-            small.append(np.asarray(image.resize((160,160),Image.Resampling.BILINEAR)))
-            bounds.append([left,top,left+size[0],top+size[1]])
-
-        def tensor(images):
-            return torch.from_numpy(np.stack(images)).permute(0,3,1,2).cuda()
-
-        return (tensor(canvas).float().div_(255),tensor(whole).float().div_(255),
-                torch.tensor(bounds,device="cuda"),tensor(small))
-
-
-class Phase6Inference:
-    """Upload-independent local API for measured, partial and missing joint sensors."""
-    def __init__(self,manifest):
-        self.cfg=json.loads(Path(manifest).read_text())
-        self.model=SingleDecodeRobot(Path(self.cfg["results"]),Path(self.cfg["weights"]))
-        self.alt=[joblib.load(p) for p in self.cfg["camera_forecasters"]]
-        self.pca=joblib.load(self.cfg["camera_pca"])
-        self.posture=joblib.load(self.cfg["posture"])
-        data=pd.read_parquet(self.cfg["gallery_manifest"])
-        self.gallery=data.loc[data.role.eq("train")].reset_index(drop=True)
-        self.tree=cKDTree(self.posture["scaler"].transform(self.gallery[JOINTS]))
-        self.future={k:failure_head(Path(p)) for k,p in self.cfg["future_failure"].items()}
-        self.calibration=joblib.load(self.cfg["failure_calibrators"])
-
-    def predict(self,path,joints=None):
-        started=perf_counter()
-        j=None if joints is None else np.asarray(joints,dtype=np.float32)
-        if j is not None and (j.shape!=(6,) or np.isinf(j).any()):
-            raise ValueError("Expected six ordered joint values (NaN for unavailable)")
-        available=np.zeros(6,dtype=bool) if j is None else np.isfinite(j)
-        fully_measured=bool(available.all())
-        values=j[None] if fully_measured else None
-        pose,rgb,out,found,detail=self.model.infer([Path(path).resolve()],values,details=True)
-        effective=pose[0].copy()
-        if j is not None:
-            effective[available]=j[available]
-        if fully_measured:
-            scores,delta=out["measured"]
-            scores,delta=scores[0],delta[0]
-        else:
-            scores=out["estimated"][0][0] if found[0] else rgb[0]
-            # Partial observed joints are surfaced, while the camera endpoint model uses
-            # the same all-estimated representation on which it was validated.
-            delta=camera_forecast(self.alt,self.pca,pose,detail["embeddings"])[0]
-        point=effective if fully_measured else pose[0]
-        input_frame=pd.DataFrame([point],columns=JOINTS)
-        standard=self.posture["scaler"].transform(input_frame)
-        km=self.posture["kmeans"]
-        cluster=int(km.predict(standard.astype(km.cluster_centers_.dtype))[0])
-        posterior=self.posture["gmm"].predict_proba(self.posture["pca"].transform(standard)[:,:4])[0]
-        dist,near=self.tree.query(standard,k=5)
-        mask=detail["masks"][0]
-        flat=mask.ravel(order="C").astype(np.uint8)
-        edges=np.flatnonzero(np.diff(np.r_[0,flat,0]))
-        runs=np.column_stack([edges[::2],edges[1::2]-edges[::2]])
-        radius=np.asarray(self.cfg["pose_interval_half_width"])
-        future_mode="measured" if fully_measured else "camera"
-        future=future_score(self.future[future_mode],values,detail["embeddings"])[0]
-        calibrated=None
-        if future_mode in self.calibration:
-            f=np.clip(future,1e-6,1-1e-6)
-            calibrated=float(self.calibration[future_mode].predict_proba([[np.log(f/(1-f))]])[0,1])
-        answer=dict(behavior=self.model.classes[scores.argmax()],
-                    behavior_probabilities=dict(zip(self.model.classes,scores.astype(float))),
-                    current_failure_score=float(sum(scores[self.model.classes.index(k)] for k in ("파지 실패","상품 이송 실패"))),
-                    transfer_failure_score=float(scores[self.model.classes.index("상품 이송 실패")]),
-                    future_failure_score=float(future),future_failure_calibrated=calibrated,future_failure_input=future_mode,
-                    vision=dict(roi_found=bool(found[0]),mask_found=bool(detail["mask_found"][0]),
-                                box_xyxy_normalized=detail["boxes"][0].tolist() if found[0] else None,
-                                mask=dict(shape=list(mask.shape),order="row-major",foreground_runs=runs.tolist())),
-                    joints=dict(order=JOINTS,estimate=pose[0].tolist(),reported=effective.tolist(),
-                                interval90=np.c_[pose[0]-radius,pose[0]+radius].tolist()),
-                    posture=dict(kmeans=cluster,gmm=int(posterior.argmax()),gmm_posterior=posterior.tolist(),
-                                 neighbors=[dict(frame_id=str(self.gallery.frame_id.iloc[i]),distance=float(d))
-                                            for i,d in zip(near[0],dist[0])]),
-                    joint_delta=delta.tolist(),next_joints=(point+delta).tolist(),
-                    sensor=dict(available=available.tolist(),model_route="measured" if fully_measured else "camera",
-                                partial_values_used_in_prediction=False),
-                    horizon=self.cfg["observation_horizon"])
-        torch.cuda.synchronize()
-        answer["latency_ms"]=(perf_counter()-started)*1000
-        return answer
 
 
 if __name__=="__main__":

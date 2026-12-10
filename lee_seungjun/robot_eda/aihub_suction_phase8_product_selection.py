@@ -10,9 +10,12 @@ from PIL import Image
 import torch
 from ultralytics import YOLO
 
-from aihub_suction_phase8_roi import build, normalize, normalized_crop
+from aihub_suction_phase8_roi import build
 from aihub_suction_taxonomy_evaluate import (IOU_LEVELS, ap_by_class, greedy_matches, pairwise_iou, rates,
                                             truth_for_scene)
+
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.preprocessing.product import roi_predictions
 
 
 THRESHOLDS = (.10, .15, .20, .25, .30, .40)
@@ -32,15 +35,6 @@ def cohort(previous, output, role):
         rows = rows.merge(manifest, on="sample_id", validate="one_to_one")
         images = run / "images/val"
     return rows.set_index("position"), images
-
-
-def roi_predictions(network, image, boxes, confidence):
-    if not len(boxes):
-        return np.empty(0, dtype=int), np.empty(0, dtype=float)
-    patches = torch.stack([normalized_crop(image, box) for box in boxes]).cuda()
-    with torch.inference_mode(), torch.autocast("cuda", dtype=torch.float16):
-        scores, labels = network(normalize(patches)).float().softmax(1).max(1)
-    return labels.cpu().numpy(), scores.cpu().numpy() * confidence
 
 
 def candidates(previous, output):

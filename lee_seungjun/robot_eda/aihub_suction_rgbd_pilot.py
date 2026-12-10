@@ -13,6 +13,9 @@ from torch.utils.data import DataLoader
 
 from aihub_suction_data import ProductRGBDDataset
 
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.models.product import encoder
+
 
 class PilotDataset(ProductRGBDDataset):
     def __getitem__(self,index):
@@ -20,12 +23,6 @@ class PilotDataset(ProductRGBDDataset):
         row=self.rows.iloc[index]
         return (data["rgb"],data["depth"].astype(np.int32),np.float32(row.grasp_success),np.float32([row.u,row.v]),
                 np.asarray([row.rgb_width,row.rgb_height],np.float32))
-
-
-def encoder(channels):
-    return nn.Sequential(nn.Conv2d(channels,32,5,2,2),nn.BatchNorm2d(32),nn.SiLU(),
-                         nn.Conv2d(32,64,3,2,1),nn.BatchNorm2d(64),nn.SiLU(),
-                         nn.Conv2d(64,96,3,2,1),nn.BatchNorm2d(96),nn.SiLU())
 
 
 class SuctionPilot(nn.Module):

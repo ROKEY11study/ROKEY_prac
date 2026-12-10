@@ -21,7 +21,7 @@ if [[ -e "$out/bag" ]]; then
   echo "Choose an empty output directory to preserve the previous bag." >&2
   exit 2
 fi
-source /opt/ros/jazzy/setup.bash
+source "${ROS_SETUP:-/opt/ros/jazzy/setup.bash}"
 source "$install_dir/setup.bash"
 export ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-73}
 export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST

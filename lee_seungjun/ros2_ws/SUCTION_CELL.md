@@ -44,13 +44,13 @@ MoveIt 계획에는 테이블, 트레이 테두리, 고정 방해 물체와 감�
 
 Ubuntu 24.04·ROS 2 Jazzy에서 ROS 기본 환경, `ros_gz_sim`, `ros_gz_bridge`, `gz_ros2_control`, 두 컨트롤러, MoveIt move_group·OMPL·KDL, RViz2, rosbag2 MCAP, xacro와 colcon을 준비한다. Gazebo Harmonic은 Jazzy의 vendor 패키지로 설치한다. [Gazebo와 ROS 설치](https://gazebosim.org/docs/harmonic/ros_installation/) · [Jazzy gz_ros2_control](https://control.ros.org/jazzy/doc/gz_ros2_control/doc/index.html)
 
-저장소 루트에서 아래 환경을 설정한다. Launch, 관측 노드와 실험 명령은 각각의 셸에서 같은 도메인 설정으로 실행한다.
+저장소 루트에서 아래 환경을 설정한다. Launch, 관측 노드와 실험 명령은 각각의 셸에서 같은 도메인과 새 출력 디렉터리 설정으로 실행한다.
 
 ```bash
 source /opt/ros/jazzy/setup.bash
 export ROS_DOMAIN_ID=73 GZ_PARTITION=rokey_phase10_cell
 export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
-out=/workspace/results/aihub_vision/suction_phase10
+out=$(mktemp -d /workspace/results/aihub_vision/suction_repro.XXXXXX)
 colcon --log-base "$out/build_logs" build --base-paths lee_seungjun/ros2_ws/src \
   --packages-select suction_sim --build-base "$out/build" --install-base "$out/install"
 source "$out/install/setup.bash"
@@ -58,20 +58,23 @@ ros2 launch suction_sim cell.launch.py seed:=410 egl:=true
 ```
 
 ```bash
-model_dir="$PWD/lee_seungjun/robot_eda"
+model_dir="$PWD/lee_seungjun"
 ros2 run suction_sim perception_node --ros-args -p use_sim_time:=true -p enable_ml:=true \
   -p manifest:=/workspace/results/aihub_vision/suction_phase9/phase9_final_manifest.json \
-  -p worker:="$model_dir/aihub_phase10_worker.py" \
-  -p worker_pythonpath:=/workspace/results/aihub_vision/study/runtime:"$model_dir"
-ros2 run suction_sim smoke "$out/smoke"
+  -p worker:="$model_dir/observation_worker.py" \
+  -p worker_python:=/usr/bin/python \
+  -p worker_pythonpath:=/workspace/results/aihub_vision/study/runtime
 ```
 
+센서가 발행되고 팔 컨트롤러가 active가 된 뒤 별도 셸에서 스모크 테스트를 실행한다. 체크포인트 없이 Oracle과 기하 조건만 확인하려면 `enable_ml:=false`로 관측 노드를 실행하고 `episode oracle`, `episode geometry`를 개별 호출한다. 아래 비교 스크립트는 ML 조건도 실행한다.
+
 ```bash
+ros2 run suction_sim smoke "$out/smoke"
 lee_seungjun/ros2_ws/tools/run_suction_comparison.sh "$out/install" "$out/comparison_new" 3
 python3 lee_seungjun/ros2_ws/tools/export_suction_evidence.py "$out/comparison_new"
 ```
 
-별도 DDS 도메인에서 제어기 없이 기록 재생이 가능하다.
+별도 DDS 도메인에서 제어기 없이 기록을 재생할 수 있다. 기록기가 Episode 발행자를 늦게 발견하면 시작 구간이 빠질 수 있다. 궤적 기록 개수와 Episode의 수락 로그를 대조한다.
 
 ```bash
 ROS_DOMAIN_ID=74 ros2 bag play "$out/comparison_new/bag" --clock 30 \

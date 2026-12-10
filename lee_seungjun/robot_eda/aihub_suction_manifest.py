@@ -7,9 +7,11 @@ from pathlib import Path, PurePosixPath
 import re
 import shutil
 import unicodedata
-from zipfile import ZipFile
 
 import pandas as pd
+
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from data.zip_members import open_archive
 
 NAME = re.compile(r"^(?P<prefix>.+?_(?P<cr>CR\d+)_.+_\d+)_(?P<view>\d+)_(?P<date>20\d{6})(?:_img_\d+)?$")
 
@@ -35,7 +37,7 @@ def group(name):
 def inventory(root, path):
     mod = "caption" if path.stem == "SbL" else ("robot" if "Robot_arm" in path.name else "product")
     role = {"T": "train", "V": "val"}.get(path.name[0], "unspecified")
-    with ZipFile(path, metadata_encoding="cp866") as archive:
+    with open_archive(path) as archive:
         return [dict(modality=mod, original_split=role, archive_path=str(path.relative_to(root)),
                      archive_member=entry.filename, member_id=i, kind=PurePosixPath(entry.filename).suffix.lower(),
                      sample_name=logical(entry.filename), crc32=entry.CRC, bytes=entry.file_size,
@@ -68,7 +70,7 @@ def metadata(mod, data):
 
 def parse_archive(root, path, rows):
     records = []
-    with ZipFile(root/path,metadata_encoding="cp866") as archive:
+    with open_archive(root/path) as archive:
         entries=archive.infolist()
         for row in rows:
             try:

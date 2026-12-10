@@ -6,12 +6,14 @@ import numpy as np
 import pandas as pd
 from PIL import Image,ImageDraw
 import torch
-from torch import nn
 from torch.nn import functional as F
 from torch.utils.data import DataLoader
 
 from aihub_suction_data import GraspPoseDataset
 from aihub_suction_yolo import polygons
+
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.models.product import UNetLite
 
 
 class Regions(GraspPoseDataset):
@@ -32,26 +34,6 @@ class Regions(GraspPoseDataset):
         image=np.array(Image.fromarray(rgb).resize((size,size),Image.Resampling.BILINEAR))
         z=np.array(Image.fromarray(depth).resize((size,size),Image.Resampling.NEAREST),dtype=np.float32)
         return image,z,*targets
-
-
-class UNetLite(nn.Module):
-    def __init__(self,n):
-        super().__init__()
-        def block(a,b):
-            return nn.Sequential(nn.Conv2d(a,b,3,padding=1),nn.BatchNorm2d(b),nn.ReLU(),
-                                 nn.Conv2d(b,b,3,padding=1),nn.BatchNorm2d(b),nn.ReLU())
-        self.full=block(n,24)
-        self.mid=block(24,48)
-        self.low=block(48,64)
-        self.up=block(112,48)
-        self.last=nn.Sequential(block(72,24),nn.Conv2d(24,1,1))
-
-    def forward(self,x):
-        first=self.full(x)
-        second=self.mid(F.max_pool2d(first,2))
-        low=self.low(F.max_pool2d(second,2))
-        up=self.up(torch.cat([second,F.interpolate(low,scale_factor=2)],1))
-        return self.last(torch.cat([first,F.interpolate(up,scale_factor=2)],1))[:,0]
 
 
 def run(data,out,epochs,verified=False):

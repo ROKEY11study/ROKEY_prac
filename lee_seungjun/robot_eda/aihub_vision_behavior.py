@@ -6,6 +6,9 @@ from pathlib import Path
 from time import monotonic
 
 import matplotlib
+
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.models.robot import model_for
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
@@ -16,7 +19,6 @@ from sklearn.metrics import (accuracy_score, classification_report, confusion_ma
                              f1_score, precision_recall_fscore_support)
 from sklearn.preprocessing import StandardScaler
 import torch
-from torch import nn
 from torch.nn import functional as F
 
 JOINTS = [f"j{i}" for i in range(1, 7)]
@@ -57,20 +59,6 @@ def raw_input(frame, features, name):
     if fusion:
         parts.insert(0, frame[JOINTS].to_numpy(dtype=np.float32))
     return np.concatenate(parts, axis=1, dtype=np.float32)
-
-
-def model_for(width, classes, config):
-    input_dim = width
-    steps = []
-    for hidden in config.get("widths", [config["width"]] * config["layers"]):
-        steps.append(nn.Linear(input_dim, hidden))
-        if config["norm"]:
-            steps.append(nn.BatchNorm1d(hidden))
-        steps.append(nn.ReLU() if config["activation"] == "relu" else nn.GELU())
-        if config["dropout"]:
-            steps.append(nn.Dropout(config["dropout"]))
-        input_dim = hidden
-    return nn.Sequential(*steps, nn.Linear(input_dim, classes))
 
 
 def loss_for(logits, labels, weights, config):

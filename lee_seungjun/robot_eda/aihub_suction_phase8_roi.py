@@ -6,35 +6,15 @@ from time import perf_counter
 
 import numpy as np
 import pandas as pd
-from PIL import Image, ImageOps
+from PIL import Image
 from sklearn.metrics import f1_score
 import torch
 from torch import nn
 from torch.utils.data import DataLoader, Dataset
-from torchvision.models import resnet18
 
-
-SIZE = 128
-
-
-def normalized_crop(image, xyxy):
-    """Return a normalized instance crop with the same image space at fit and inference."""
-    x1, y1, x2, y2 = xyxy
-    w, h = image.size
-    margin_x, margin_y = .08 * (x2-x1), .08 * (y2-y1)
-    x1, x2 = max(0, int(x1-margin_x)), min(w, int(np.ceil(x2+margin_x)))
-    y1, y2 = max(0, int(y1-margin_y)), min(h, int(np.ceil(y2+margin_y)))
-    if x2 <= x1 or y2 <= y1:
-        raise ValueError("Product region has no pixels")
-    crop = image.crop((x1, y1, x2, y2))
-    resized = ImageOps.pad(crop, (SIZE, SIZE), method=Image.Resampling.BILINEAR, color=(114, 114, 114))
-    return torch.from_numpy(np.array(resized)).permute(2, 0, 1)
-
-
-def normalize(rgb):
-    mean = rgb.new_tensor([.485, .456, .406], dtype=torch.float32)[None, :, None, None]
-    std = rgb.new_tensor([.229, .224, .225], dtype=torch.float32)[None, :, None, None]
-    return (rgb.float()/255-mean)/std
+import _runtime_compat  # Add sibling packages for historical script invocations.
+from runtime.models.product import build
+from runtime.preprocessing.product import SIZE, normalized_crop, normalize
 
 
 class Instances(Dataset):
@@ -62,17 +42,6 @@ class Instances(Dataset):
         width, height = image.size
         box = [a*b for a, b in zip(coords, (width, height, width, height))]
         return normalized_crop(image, box), label
-
-
-def build(names, weights=None):
-    model = resnet18()
-    if weights is not None:
-        model.load_state_dict(torch.load(weights, map_location="cpu", weights_only=True))
-    model.fc = nn.Linear(model.fc.in_features, len(names))
-    model.requires_grad_(False)
-    model.layer4.requires_grad_(True)
-    model.fc.requires_grad_(True)
-    return model.cuda()
 
 
 def run(output, weights, epochs):
