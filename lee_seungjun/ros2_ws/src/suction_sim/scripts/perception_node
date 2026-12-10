@@ -1,0 +1,3 @@
+#!/usr/bin/env python3
+from suction_sim.perception import main
+main()

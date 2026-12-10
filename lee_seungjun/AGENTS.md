@@ -70,3 +70,7 @@ DESIGN.md 29절의 이번 작업은 두 문서의 정합화 및 기존 상태 �
 10차는 ROS 2 Jazzy 및 Gazebo Sim 통합에 해당하며 별도 요청 이후 실행한다.
 
 2026-12-09 13:00 UTC에 9차를 종료했다. 53 Trial과 고정 Test·Holdout 결과를 기록했다. 최종 설정과 검증 체크포인트는 `suction_phase9/phase9_final_manifest.json`에 고정한다. [1~9차 종합 비교](robot_eda/AIHUB_PHASE1_9_COMPARISON.md)
+
+## 37. ROS 2 Jazzy·Gazebo Harmonic 시스템 통합
+
+10차 사용자 지시에 따라 미리 선택한 9차 관측 모델을 동결하고 6축 시뮬레이션 셀을 구축했다. 수락된 제어 명령과 관측 및 결과를 rosbag2에서 구분한다. 실제 하드웨어 제어와 11차 자동 진입은 금지한다. Oracle과 기하 조건은 각 3회 배치에 성공했고, ML은 세 번 모두 대상 검출에서 종료됐다. [10차 연구 보고서](robot_eda/AIHUB_PHASE10_SIMULATION.md) · [1~10차 종합 비교](robot_eda/AIHUB_PHASE1_10_COMPARISON.md)
